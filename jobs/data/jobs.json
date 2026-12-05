@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T17:30:28.639Z",
+ "generatedAt": "2026-12-05T17:44:33.021Z",
  "jobs": [
   {
    "id": "j-30903f10d7",
@@ -221,6 +221,119 @@
     ]
    },
    "excerpt": "Standort: Schlieren\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nImportant: To ensure a smooth review process, please submit all application documents (CV, cover letter) in English only .\n\nThe role\nAs part of our rail-focused team, you will design & implement versatile customer projects that are tailored to customer needs using modern, agile project methods, primarily - but not exclusively - in the rail-sector.\n\nHow you’ll make impact\n- Collaborate closely with customers to understand their business and translate requirements into high quality software. Expect to visit our customers around 2-3 times per week.\n- Engage with deve"
+  },
+  {
+   "id": "j-55fd0b67db",
+   "title": "Full Stack Software Engineer (all genders)",
+   "employer": "PRODYNA",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.prodyna.com/de/jobs/zurich-full-stack",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://www.prodyna.com/de/jobs/zurich-full-stack",
+     "seenAt": "2026-12-05T17:39:22.513Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-05T17:39:22.513Z",
+   "lastSeen": "2026-12-05T17:39:22.513Z",
+   "online": true,
+   "tier": null,
+   "score": 55,
+   "junior": true,
+   "stack": [
+    "java",
+    "spring",
+    "c#",
+    ".net",
+    "typescript",
+    "react"
+   ],
+   "green": [
+    "junior"
+   ],
+   "red": [],
+   "assessment": {
+    "at": "2026-12-05T17:39:37.226Z",
+    "model": "claude-haiku-5-5",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 2,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 3,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 4,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 5,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 6,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 7,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 8,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 9,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 10,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 11,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 12,
+      "answer": "yes",
+      "quote": "PRODYNA Academy: Trainings und Cloud Initiativen oder ein Softwarearchitektenausbildungsprogramm warten auf dich"
+     },
+     {
+      "n": 13,
+      "answer": "unknown",
+      "quote": ""
+     }
+    ]
+   },
+   "excerpt": "Dieser Link führt zurück\nFull Stack Software Engineer (all genders)\nAbteilung\nPRODYNA - Schweiz\nStandort\nZürich\nSeniorität\nJunior\nProfessional\nKategorie\nIT-Consulting & Engineering\nPensum\n100%\nSprache\nDeutsch\nEnglisch\nBist du auf der Suche nach einem Ort, wo positive Einstellung und unglaublicher Teamgeist die Schlüsselwerte sind? Wir validieren und implementieren neue Technologien und schaffen massgeschneiderte Lösungen für unsere Kunden. Wir engagieren uns für eine Kultur der Innovation und der Einbeziehung neuer Technologien. Wir sind mutig, wenn es darum geht, für die beste Lösung einzutreten, und ehrlich zu unseren Kunden oder Kollegen. Wir legen Wert auf Teamwork und Zusammenarbeit und glauben, dass unsere gemeinsamen Anstrengungen für das Erreichen unserer Ziele und der Ziele unserer Kunden unerlässlich sind. Komm in unser Team und lass uns gemeinsam die Zukunft gestalten!\nKomm in unser Team und lass uns gemeinsam die Zukunft gestalten!\nDeine Aufgaben\n- Du entwickelst cloudfähige Softwarelösungen für unsere Kunden, basierend auf Programmiersprachen wie Java, Go, TypeScript oder C#.\n- Du setzt Frameworks und Plattformen wie Angular, React, Spring oder .NET ein, um eine moderne Entwicklungsumgebung aufzubauen\n- Unter Verwendung moderner Technologien treibst du neue Entwicklungen voran oder unterstützt Transformations- und Digitalisierungsprozesse.\n- In technologisch anspruchsvollen Projekten unterstützt du die Entwicklung moderner Geschäftsanwendungen.\n- Als Teil eines a"
   },
   {
    "id": "j-58d04c3cf5",
@@ -1294,6 +1407,43 @@
    "red": [],
    "assessment": null,
    "excerpt": "Salary: CHF 120'000 - 140'000 per year\n\nRequirements:\n- • B.Sc./M.Sc. in Informatik oder einem äquivalenten Abschluss.\n- • Solide Programmiergrundlagen mit Schwerpunkt auf Java und dessen Umfeld.\n- • Nachgewiesene Erfahrung von mindestens 3 Jahren im Full-Stack mit einem starken Fokus auf die Entwicklung robuster und skalierbarer Webanwendungen. Erfahrung mit Frontend-Frameworks wie Angular ist äußerst wünschenswert.\n- • Sprachkenntnisse der deutschen Sprache auf mindestens B2-Niveau, um eine effektive Kommunikation mit Teammitgliedern und Stakeholdern zu gewährleisten.\n\nResponsibilities:\n- • Design und Implementierung neuer Softwarefunktionen\n- • Wartung und Optimierung bestehender Softwarekomponenten, proaktive Identifizierung von Verbesserungsmöglichkeiten und gegebenenfalls Refaktorisierung.\n- • Aktive Teilnahme an Architekturentscheidungen und Beitrag zum Design und zur Weiterentwicklung des Softwaresystems.\n- • Enge Zusammenarbeit mit interdisziplinären Teams, um eine nahtlose Integration und Bereitstellung von Softwareprojekten sicherzustellen.\n- • Übernahme von komplexen Aufgaben im Datenmanagement, Arbeit mit großen Datensätzen und Implementierung effizienter Lösungen für die Datenverarbeitung und -speicherung.\n\nTechnologies:\n- Angular\n- Cloud\n- Frontend\n- Java\n- microservices\n- Docker\n- Java EE\n- Kubernetes\n- Oracle\n- SQL\n- Spring\n- Fullstack\n\nMore:\n\nHaftungsausschluss: Bei diesen Stellenangeboten handelt es sich um aktuelle Möglichkeiten bei unseren Kunden, Schweiz"
+  },
+  {
+   "id": "j-bae8dbb874",
+   "title": "Software-Engineer Low Code",
+   "employer": "ROCKEN",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "unknown",
+   "percent": null,
+   "lang": "de",
+   "url": "",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "",
+     "seenAt": "2026-12-05T17:39:22.513Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-05T17:39:22.513Z",
+   "lastSeen": "2026-12-05T17:39:22.513Z",
+   "online": true,
+   "tier": null,
+   "score": 20,
+   "junior": false,
+   "stack": [
+    "c#",
+    ".net",
+    "sql"
+   ],
+   "green": [
+    "einarbeitung"
+   ],
+   "red": [],
+   "assessment": null,
+   "excerpt": "Software-Engineer Low Code\n\nEin führendes Unternehmen seiner Branche ist im Technologieumfeld tätig. Wir sind darauf spezialisiert, Fachkräfte in diesem Bereich mit den richtigen Unternehmen zu verbinden. Wenn du mehr über das Unternehmen und die Stelle erfahren möchtest, dann bewirb dich jetzt auf die Stelle.\n\nVerantwortung\n\nAktive Entwicklung und kontinuierliche Optimierung bestehender Softwareprodukte sowie Realisierung kundenindividueller Anwendungslösungen innerhalb eines erfahrenen Entwicklungsteams\nKonzeption und Implementierung von Benutzeroberflächen, Geschäftslogiken und funktionalen Erweiterungen mit Schwerpunkt auf der Low-Code-Entwicklungsplattform Uniface\nTechnische Begleitung kundenspezifischer Anforderungen von der Spezifikation über die Entwicklung und Qualitätssicherung bis zur erfolgreichen Abnahme\nUnterstützung des Kundenservices im 3rd-Level-Support sowie systematische Analyse und zeitnahe Behebung komplexer Softwarefehler\n\nQualifikationen\n\nAbgeschlossene IT-nahe Ausbildung oder Studium im Bereich Informatik beziehungsweise Softwareentwicklung\nErfahrung mit Uniface oder Bereitschaft zur Einarbeitung in die Low-Code-Entwicklungsplattform; Kenntnisse in Angular, JavaScript, HTML, .NET, C#, VBA oder weiteren Programmiersprachen von Vorteil\nGute SQL-Kenntnisse, idealerweise im Oracle-Datenbankumfeld, sowie wünschenswerte Erfahrung mit Warenwirtschaftssystemen oder Fachapplikationen der öffentlichen Verwaltung\nSelbstständige, strukturierte und qualitätsorienti"
   },
   {
    "id": "j-300d8782a8",

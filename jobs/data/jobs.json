@@ -1,7 +1,118 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T16:56:21.420Z",
+ "generatedAt": "2026-12-05T17:30:28.639Z",
  "jobs": [
+  {
+   "id": "j-30903f10d7",
+   "title": "Applikationsentwickler & IT-Supporter (m/w) 60-100%",
+   "employer": "myitjob GmbH",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Windisch",
+   "percent": [
+    60,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.myitjob.ch/job/applikationsentwickler-it-supporter-m-w-60-100",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://www.myitjob.ch/job/applikationsentwickler-it-supporter-m-w-60-100",
+     "seenAt": "2026-12-05T17:19:35.694Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-05T17:19:35.694Z",
+   "lastSeen": "2026-12-05T17:19:35.694Z",
+   "online": true,
+   "tier": null,
+   "score": 65,
+   "junior": true,
+   "stack": [
+    "c#",
+    ".net",
+    "typescript",
+    "sql"
+   ],
+   "green": [
+    "teilzeit"
+   ],
+   "red": [],
+   "assessment": {
+    "at": "2026-12-05T17:20:00.499Z",
+    "model": "claude-haiku-5-5",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 2,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 3,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 4,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 5,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 6,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 7,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 8,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 9,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 10,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 11,
+      "answer": "yes",
+      "quote": "Pensum: 60-100%"
+     },
+     {
+      "n": 12,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 13,
+      "answer": "unknown",
+      "quote": ""
+     }
+    ]
+   },
+   "excerpt": "Applikationsentwickler & IT-Supporter (m/w) 60-100% - myitjob GmbH\nApplikationsentwickler & IT-Supporter (m/w) 60-100%\n-\n- PLZ: 5210\n- Aktiv bis: 2026-12-08\nJob Informationen\nArbeitsort: Windisch\nPensum: 60-100%\nAufgaben:\nSchweizer KMU mit über 25 Jahren Erfahrung in faseroptischer Sensorik und taktischen Kommunikationssystemen. Die Stelle verbindet Support/Betrieb (ca. 50%) und Entwicklung (ca. 50%).\nSupport & Betrieb:\n- Ansprechperson im 1st- und 2nd-Level-Support (vor Ort, telefonisch, remote)\n- Betreuung von Clients, Servern, Netzwerk und Microsoft 365\n- Beschaffung, Installation und Verwaltung von Hard- und Software\n- On- und Offboarding von Mitarbeitenden\n- IT-Sicherheit, Backups und Dokumentation\nEntwicklung:\n- Entwicklung interner Applikationen und Tools von der Idee bis zum produktiven Einsatz\n- Automatisierung wiederkehrender Abläufe und Schnittstellen zwischen SAP, M365 und weiteren Systemen\n- Weiterentwicklung bestehender Applikationen im direkten Austausch mit den Anwendenden\nProfil:\n- Ausbildung in Informatik (EFZ Applikations- oder Plattformentwicklung, HF, FH) oder gleichwertige Erfahrung, auch Quereinsteigende mit nachweisbaren Projekten\n- Solide Programmierkenntnisse, z.B. C#/.NET, Python, TypeScript, SQL\n- Erfahrung mit Windows-Umgebungen, Microsoft 365 und Netzwerk-Grundlagen\n- Eigenständige, pragmatische Arbeitsweise\n- Freude am Kontakt mit Menschen, auch ohne IT-Hintergrund\n- Sehr gute Deutschkenntnisse, Englisch von Vorteil\nGeboten werden eine Stelle mi"
+  },
   {
    "id": "j-4d6da682bc",
    "title": "Junior Java Fullstack Engineer (Rail)",
@@ -249,6 +360,113 @@
     ]
    },
    "excerpt": "Young Professional Programm\nIT-Superheld sein, das wär‘s doch: Eine Heldin oder ein Held mit Skills, mit denen man sich von allen anderen abhebt! Unser Young Professional Programm bereitet dich optimal darauf vor!\nDas Young Professional Programm fördert und unterstützt dich auf deinem Weg zum IT-Helden. In einem optimalen Umfeld durchläufst du während rund zwei Jahren sowohl ON- als auch OFF-THE-JOB spannende Herausforderungen und individuelle Weiterbildung. Hast du dein Informatik-Studium in der Tasche und bist bereit für ein Superhelden-Abenteuer? Dann melde dich bei uns!\nAnna Lena Bartels\nSenior Recruiting Specialist\nMaking Visions Work\nLerne uns bei bbv Software Services kennen\nBist du auf der Suche nach einer neuen Herausforderung? Bei bbv Software Services AG zu arbeiten bedeutet ambitionierte Projekte, Teamwork mit erstklassigen Kollegen und unzählige Möglichkeiten, sich weiterzuentwickeln und mitzugestalten.\nFirmenkultur\nRespekt schafft Raum für neues Denken\n«Viele Unternehmen unterschätzen den Wert ‹Respekt› in der Unternehmenskultur», sagt HR-Spezialistin Laila Ulmann. bbv hat sich intensiv mit dem Begriff auseinandergesetzt – und festgestellt, dass gelebter Respekt klare Vorteile im Arbeitsalltag bringt.\nInterview\nGen Z: Neue Erwartungen, alte Vorurteile?\nWas unterscheidet die Gen Z von früheren Generationen in der Arbeitswelt? Mit HR-Leiterin Claudia Schaer, Berufsbildner Florian Bucher und Softwareentwicklerin Ying-Ling Dang diskutieren drei bbv-Mitarbeitende übe"
+  },
+  {
+   "id": "j-a9fc14bc94",
+   "title": "Applikationsentwickler (m/w) 100%",
+   "employer": "yellowshark AG",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Turgi",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://jobs.yellowshark.com/job/sa069043/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://jobs.yellowshark.com/job/sa069043/",
+     "seenAt": "2026-12-05T17:19:35.694Z"
+    }
+   ],
+   "postedAt": "2026-11-09T23:00:00.000Z",
+   "firstSeen": "2026-12-05T17:19:35.694Z",
+   "lastSeen": "2026-12-05T17:19:35.694Z",
+   "online": true,
+   "tier": null,
+   "score": 40,
+   "junior": true,
+   "stack": [
+    "c#",
+    "sql"
+   ],
+   "green": [],
+   "red": [],
+   "assessment": {
+    "at": "2026-12-05T17:20:08.486Z",
+    "model": "claude-haiku-5-5",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 2,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 3,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 4,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 5,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 6,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 7,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 8,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 9,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 10,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 11,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 12,
+      "answer": "yes",
+      "quote": "Vielfältige Weiterbildungsangebote im IT-Sektor"
+     },
+     {
+      "n": 13,
+      "answer": "unknown",
+      "quote": ""
+     }
+    ]
+   },
+   "excerpt": "Unser Kunde sucht eine engagierte Persönlichkeit für die Betreuung und Weiterentwicklung von Softwarelösungen. Die Position bietet die Möglichkeit, in einem modernen Arbeitsumfeld mit Homeoffice-Optionen tätig zu sein. Das Unternehmen legt Wert auf Teamarbeit, Eigeninitiative und eine offene Kommunikationskultur.\nAufgaben\n– Analyse und Umsetzung von Geschäftsprozessen in bestehenden Anwendungen\n– Betreuung und kontinuierliche Weiterentwicklung von Powerbuilder-basierten Softwarelösungen\n– Technischer Support für die Fachbereiche im 2nd und 3rd Level\n– Mitwirkung bei der Optimierung von IT-Prozessen\n– Mitarbeit in einem engagierten IT-Team mit 24 Kolleginnen und Kollegen\n– Durchführung von Systemtests sowie Dokumentation von Änderungen\n– Schulung und Unterstützung der Anwender beim Einsatz der Applikationen\nProfil\n– Abgeschlossene Ausbildung als Applikationsentwickler EFZ oder Abschluss einer IT-Fachhochschule\n– Fundierte Kenntnisse mit C# und SQL\n– Offenheit, sich in Powerbuilder und Powerscript einzuarbeiten\n– Ausgeprägte Fähigkeit, Geschäftsprozesse in Softwarelösungen umzusetzen\n– Sehr gute Deutschkenntnisse\nWissenswertes\n– Arbeitsumgebung auf dem neuesten Stand mit hochwertiger Ausstattung\n– Möglichkeit bis zu zwei Tage pro Woche im Homeoffice zu arbeiten\n– Kollegiales Betriebsklima sowie zeitgemässe Sozial- und Nebenleistungen\n– Vielfältige Weiterbildungsangebote im IT-Sektor\n– Moderne IT-Infrastruktur und neueste Technologien am Arbeitsplatz\n– Mitarbeiterrabatte und Ver"
   },
   {
    "id": "j-5827fae814",
@@ -564,6 +782,46 @@
    "red": [],
    "assessment": null,
    "excerpt": "Wir suchen eine(n) Junior Java Engineer zur Verstärkung unseres Teams."
+  },
+  {
+   "id": "j-0837e563cd",
+   "title": "Applikationsentwickler:in 50–60%",
+   "employer": "Bottstone (Schweiz) AG",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    50,
+    60
+   ],
+   "lang": "de",
+   "url": "https://ictjobs.ch/software-entwicklung/applikationsentwicklerin/?pg=3",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://ictjobs.ch/software-entwicklung/applikationsentwicklerin/?pg=3",
+     "seenAt": "2026-12-05T17:19:35.694Z"
+    }
+   ],
+   "postedAt": "2026-11-19T00:00:00.000Z",
+   "firstSeen": "2026-12-05T17:19:35.694Z",
+   "lastSeen": "2026-12-05T17:19:35.694Z",
+   "online": true,
+   "tier": null,
+   "score": 35,
+   "junior": true,
+   "stack": [
+    "c#"
+   ],
+   "green": [
+    "applikationsentwicklung"
+   ],
+   "red": [
+    "ansprechperson für"
+   ],
+   "assessment": null,
+   "excerpt": "Du entwickelst gerne saubere Schnittstellen, behältst auch bei komplexen Systemlandschaften den Überblick und hast Freude am direkten Kundenkontakt? Dann bist du bei uns genau richtig!\nBottstone ist ein junges, dynamisches Cloud-Software-Unternehmen mit Hauptsitz in Hünenberg und Büros in Baden, Zürich und Mailand. Als zertifizierter Partner der SaaS-Lösung PQFORCE (www.pqforce.com) vereinen wir ein Team aus hochqualifizierten Software-Ingenieur:innen und Berater:innen. PQFORCE ist längst über die Schweiz hinaus international unterwegs und spricht mit einem flexiblen Abo-Modell auch kleinere, aufstrebende Unternehmen an – wir wachsen also mit.Deine Aufgaben:\n\nDu entwickelst und betreust Schnittstellen zwischen den Systemen unserer Kunden und PQFORCE.\nDu stellst Stabilität, Performance und Sicherheit dieser Lösungen sicher.\nDu bist zentrale Ansprechperson für unsere Kunden rund um PQFORCE-Integrationen und arbeitest eng mit deren Applikations- und IT-Verantwortlichen zusammen.\nDu entwickelst bestehende Applikationen im Bereich Schnittstellen- und Datenmanagement weiter.\nDu dokumentierst und testest deine Lösungen sorgfältig\n\nDein Profil:\n\nAbgeschlossene Ausbildung als Informatiker:in Applikationsentwicklung EFZ und erste Berufserfahrung\nFundierte Kenntnisse in C# und sicherer Umgang mit Visual Studio\nErfahrung mit Schnittstellentechnologien wie REST, SOAP, JSON oder XML\nEin grosses Plus: Erfahrung mit PHP, JavaScript, HTML, CSS und Tools wie WebStorm\nSelbstständige, lösungsori"
   },
   {
    "id": "j-f9dcd9fb5f",
@@ -1104,6 +1362,42 @@
    "red": [],
    "assessment": null,
    "excerpt": ""
+  },
+  {
+   "id": "j-62782dfcf2",
+   "title": "Informatiker Webentwicklung / Applikationsentwickler (m/w) 60-100%",
+   "employer": "myitjob GmbH",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Döttingen AG",
+   "percent": [
+    60,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.myitjob.ch/job/informatiker-webentwicklung-applikationsentwickler-m-w-60-100",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://www.myitjob.ch/job/informatiker-webentwicklung-applikationsentwickler-m-w-60-100",
+     "seenAt": "2026-12-05T17:19:35.694Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-05T17:19:35.694Z",
+   "lastSeen": "2026-12-05T17:19:35.694Z",
+   "online": true,
+   "tier": null,
+   "score": 15,
+   "junior": false,
+   "stack": [],
+   "green": [
+    "teilzeit"
+   ],
+   "red": [],
+   "assessment": null,
+   "excerpt": "Informatiker Webentwicklung / Applikationsentwickler (m/w) 60-100%\n-\n- PLZ: 5312\n- Aktiv bis: 2026-12-15\nJob Informationen\nArbeitsort: Döttingen AG\nPensum: 60-100%\nAufgaben:\nIn einem Druck- und Kommunikationsunternehmen entwickelst du die digitale Seite des Unternehmens weiter.\n- Verantwortung für die Weiterentwicklung der Webauftritte\n- Entwicklung von Anwendungen, die den Alltag an den Standorten vereinfachen\n- Begleitung der Lösungen von der Konzeption über die Umsetzung bis zum produktiven Einsatz und laufende Weiterentwicklung\n- Gestalterische Aufgaben ebenso wie Schnittstellen zu bestehenden Systemen\nProfil:\n- Fundierte Kenntnisse in HTML, CSS und JavaScript oder vergleichbaren Webtechnologien\n- Technisches Verständnis und Lust, sich in neue Systeme und Werkzeuge einzuarbeiten\n- Zuverlässigkeit, Verantwortungsbewusstsein sowie selbstständige, lösungsorientierte Arbeitsweise\nGeboten werden ein kleines, motiviertes Team mit kurzen Entscheidungswegen und flachen Hierarchien, ein direkter Draht zur Produktion, abwechslungsreiche Projekte mit Raum für eigene Ideen sowie viel Eigenverantwortung in einem familiären Arbeitsklima.\nBenötigte Skills\n- CSS3\n- HTML5\n- JavaScript\nJob Details\n-\nJob Status\nAktiv\n-\nPensum\nVoll-/Teilzeit"
   },
   {
    "id": "j-db02c97af2",

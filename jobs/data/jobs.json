@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T17:44:33.021Z",
+ "generatedAt": "2026-12-06T10:23:21.820Z",
  "jobs": [
   {
    "id": "j-30903f10d7",
@@ -935,6 +935,39 @@
    ],
    "assessment": null,
    "excerpt": "Du entwickelst gerne saubere Schnittstellen, behältst auch bei komplexen Systemlandschaften den Überblick und hast Freude am direkten Kundenkontakt? Dann bist du bei uns genau richtig!\nBottstone ist ein junges, dynamisches Cloud-Software-Unternehmen mit Hauptsitz in Hünenberg und Büros in Baden, Zürich und Mailand. Als zertifizierter Partner der SaaS-Lösung PQFORCE (www.pqforce.com) vereinen wir ein Team aus hochqualifizierten Software-Ingenieur:innen und Berater:innen. PQFORCE ist längst über die Schweiz hinaus international unterwegs und spricht mit einem flexiblen Abo-Modell auch kleinere, aufstrebende Unternehmen an – wir wachsen also mit.Deine Aufgaben:\n\nDu entwickelst und betreust Schnittstellen zwischen den Systemen unserer Kunden und PQFORCE.\nDu stellst Stabilität, Performance und Sicherheit dieser Lösungen sicher.\nDu bist zentrale Ansprechperson für unsere Kunden rund um PQFORCE-Integrationen und arbeitest eng mit deren Applikations- und IT-Verantwortlichen zusammen.\nDu entwickelst bestehende Applikationen im Bereich Schnittstellen- und Datenmanagement weiter.\nDu dokumentierst und testest deine Lösungen sorgfältig\n\nDein Profil:\n\nAbgeschlossene Ausbildung als Informatiker:in Applikationsentwicklung EFZ und erste Berufserfahrung\nFundierte Kenntnisse in C# und sicherer Umgang mit Visual Studio\nErfahrung mit Schnittstellentechnologien wie REST, SOAP, JSON oder XML\nEin grosses Plus: Erfahrung mit PHP, JavaScript, HTML, CSS und Tools wie WebStorm\nSelbstständige, lösungsori"
+  },
+  {
+   "id": "j-5cd08afc1b",
+   "title": "Junior Mechanical Engineer, RIVR",
+   "employer": "RIVR Technologies AG",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": null,
+   "lang": "de",
+   "url": "https://ch.talent.com/view?id=648832442198529723",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://ch.talent.com/view?id=648832442198529723",
+     "seenAt": "2026-12-06T10:23:21.820Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-06T10:23:21.820Z",
+   "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 35,
+   "junior": true,
+   "stack": [],
+   "green": [
+    "junior"
+   ],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
   },
   {
    "id": "j-f9dcd9fb5f",
@@ -1925,6 +1958,161 @@
    "excerpt": "Wir suchen eine(n) Fullstack Developer - AI & Digital Health - DE zur Verstärkung unseres Teams."
   },
   {
+   "id": "j-cc931176dc",
+   "title": "GCB Tendering Manager (f/m/d)",
+   "employer": "Hitachi Rail",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": null,
+   "lang": "de",
+   "url": "https://ch.talent.com/view?id=647671819311196961",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://ch.talent.com/view?id=647671819311196961",
+     "seenAt": "2026-12-06T10:23:21.820Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-06T10:23:21.820Z",
+   "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-f545796a67",
+   "title": "Operations Support Specialist",
+   "employer": "Lonza",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Visp",
+   "percent": null,
+   "lang": "de",
+   "url": "https://ch.talent.com/view?id=626351650329273011",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://ch.talent.com/view?id=626351650329273011",
+     "seenAt": "2026-12-06T10:23:21.820Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-06T10:23:21.820Z",
+   "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-9c2c055ff7",
+   "title": "Quality Assurance Associate (m/f/d)",
+   "employer": "Hays",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Solothurn",
+   "percent": null,
+   "lang": "de",
+   "url": "https://ch.talent.com/view?id=638681314409844472",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://ch.talent.com/view?id=638681314409844472",
+     "seenAt": "2026-12-06T10:23:21.820Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-06T10:23:21.820Z",
+   "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-52a2b17867",
+   "title": "Robotics Data Collector (Switzerland)",
+   "employer": "CNTXT AI",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": null,
+   "lang": "de",
+   "url": "https://ch.talent.com/view?id=637426721470941269",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://ch.talent.com/view?id=637426721470941269",
+     "seenAt": "2026-12-06T10:23:21.820Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-06T10:23:21.820Z",
+   "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-484513f618",
+   "title": "Sales Development Representative (SDR)",
+   "employer": "Rivero",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": null,
+   "lang": "de",
+   "url": "https://ch.talent.com/view?id=645329385567297544",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://ch.talent.com/view?id=645329385567297544",
+     "seenAt": "2026-12-06T10:23:21.820Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-06T10:23:21.820Z",
+   "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
    "id": "j-a4a6eb991e",
    "title": "Software Engineer",
    "employer": "Defensia Security AG",
@@ -1948,6 +2136,68 @@
    "postedAt": "2026-11-25T10:41:11.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
    "lastSeen": "2026-12-05T16:45:29.702Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-ec4ca484d1",
+   "title": "Software Engineer",
+   "employer": "sizeless",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": null,
+   "lang": "de",
+   "url": "https://ch.talent.com/view?id=637015327414944618",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://ch.talent.com/view?id=637015327414944618",
+     "seenAt": "2026-12-06T10:23:21.820Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-06T10:23:21.820Z",
+   "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-efc6bfae4b",
+   "title": "Technical Support & DevOps Engineer",
+   "employer": "Atfinity",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": null,
+   "lang": "de",
+   "url": "https://ch.talent.com/view?id=648245800223182100",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://ch.talent.com/view?id=648245800223182100",
+     "seenAt": "2026-12-06T10:23:21.820Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-06T10:23:21.820Z",
+   "lastSeen": "2026-12-06T10:23:21.820Z",
    "online": true,
    "tier": null,
    "score": 0,

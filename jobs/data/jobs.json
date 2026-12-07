@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T10:23:21.820Z",
+ "generatedAt": "2026-12-07T09:12:17.039Z",
  "jobs": [
   {
    "id": "j-30903f10d7",
@@ -128,12 +128,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Junior-Java-Fullstack-Engineer--Rail-_JR101025",
-     "seenAt": "2026-12-03T09:10:42.198Z"
+     "seenAt": "2026-12-07T09:12:17.039Z"
     }
    ],
    "postedAt": "2026-11-30T00:00:00.000Z",
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
    "online": true,
    "tier": 2,
    "score": 63,
@@ -221,6 +221,42 @@
     ]
    },
    "excerpt": "Standort: Schlieren\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nImportant: To ensure a smooth review process, please submit all application documents (CV, cover letter) in English only .\n\nThe role\nAs part of our rail-focused team, you will design & implement versatile customer projects that are tailored to customer needs using modern, agile project methods, primarily - but not exclusively - in the rail-sector.\n\nHow you’ll make impact\n- Collaborate closely with customers to understand their business and translate requirements into high quality software. Expect to visit our customers around 2-3 times per week.\n- Engage with deve"
+  },
+  {
+   "id": "j-58d04c3cf5",
+   "title": "(Junior) Software Engineer - Logistik (w/m/d)",
+   "employer": "Digitec Galaxus",
+   "employerId": "digitec-galaxus",
+   "newEmployer": false,
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/ee57320f-fafe-467a-a8b7-e3c3c57a378d/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/ee57320f-fafe-467a-a8b7-e3c3c57a378d/",
+     "seenAt": "2026-12-07T09:10:35.685Z"
+    }
+   ],
+   "postedAt": "2026-12-01T11:55:38.000Z",
+   "firstSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "online": true,
+   "tier": 1,
+   "score": 60,
+   "junior": true,
+   "stack": [],
+   "green": [
+    "junior"
+   ],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
   },
   {
    "id": "j-55fd0b67db",
@@ -336,42 +372,6 @@
    "excerpt": "Dieser Link führt zurück\nFull Stack Software Engineer (all genders)\nAbteilung\nPRODYNA - Schweiz\nStandort\nZürich\nSeniorität\nJunior\nProfessional\nKategorie\nIT-Consulting & Engineering\nPensum\n100%\nSprache\nDeutsch\nEnglisch\nBist du auf der Suche nach einem Ort, wo positive Einstellung und unglaublicher Teamgeist die Schlüsselwerte sind? Wir validieren und implementieren neue Technologien und schaffen massgeschneiderte Lösungen für unsere Kunden. Wir engagieren uns für eine Kultur der Innovation und der Einbeziehung neuer Technologien. Wir sind mutig, wenn es darum geht, für die beste Lösung einzutreten, und ehrlich zu unseren Kunden oder Kollegen. Wir legen Wert auf Teamwork und Zusammenarbeit und glauben, dass unsere gemeinsamen Anstrengungen für das Erreichen unserer Ziele und der Ziele unserer Kunden unerlässlich sind. Komm in unser Team und lass uns gemeinsam die Zukunft gestalten!\nKomm in unser Team und lass uns gemeinsam die Zukunft gestalten!\nDeine Aufgaben\n- Du entwickelst cloudfähige Softwarelösungen für unsere Kunden, basierend auf Programmiersprachen wie Java, Go, TypeScript oder C#.\n- Du setzt Frameworks und Plattformen wie Angular, React, Spring oder .NET ein, um eine moderne Entwicklungsumgebung aufzubauen\n- Unter Verwendung moderner Technologien treibst du neue Entwicklungen voran oder unterstützt Transformations- und Digitalisierungsprozesse.\n- In technologisch anspruchsvollen Projekten unterstützt du die Entwicklung moderner Geschäftsanwendungen.\n- Als Teil eines a"
   },
   {
-   "id": "j-58d04c3cf5",
-   "title": "(Junior) Software Engineer - Logistik (w/m/d)",
-   "employer": "Digitec Galaxus",
-   "employerId": "digitec-galaxus",
-   "newEmployer": false,
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/ee57320f-fafe-467a-a8b7-e3c3c57a378d/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/ee57320f-fafe-467a-a8b7-e3c3c57a378d/",
-     "seenAt": "2026-12-05T16:45:29.702Z"
-    }
-   ],
-   "postedAt": "2026-12-01T11:55:38.000Z",
-   "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
-   "online": true,
-   "tier": 1,
-   "score": 50,
-   "junior": true,
-   "stack": [],
-   "green": [
-    "junior"
-   ],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
    "id": "j-914ab6e5ae",
    "title": "Young Professional Programm",
    "employer": "bbv Software Services",
@@ -386,12 +386,12 @@
     {
      "kind": "company",
      "url": "https://bbv.ch/career/young-professional-programm/",
-     "seenAt": "2026-12-03T09:10:42.198Z"
+     "seenAt": "2026-12-07T09:12:17.039Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
    "online": true,
    "tier": 1,
    "score": 50,
@@ -599,12 +599,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_JgR4JIaJdkH75PnpI6",
-     "seenAt": "2026-12-03T09:10:42.198Z"
+     "seenAt": "2026-12-07T09:12:17.039Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
    "online": true,
    "tier": 1,
    "score": 40,
@@ -707,12 +707,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Innovation-Process-Technology-AG-Graduate-Engineer-im-IT-Consulting-100",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2026-11-13T04:31:36.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -833,12 +833,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/80e2a468-d01d-4471-a939-5b94c425c96b/",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2026-05-28T07:40:49.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -876,12 +876,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/94d06808-e44a-4d3c-abb4-3a00de69f0fb/",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2026-05-12T07:39:53.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -993,7 +993,7 @@
    "postedAt": "2026-11-15T23:00:00.000Z",
    "firstSeen": "2026-12-01T14:19:28.537Z",
    "lastSeen": "2026-12-05T16:45:29.702Z",
-   "online": true,
+   "online": false,
    "tier": null,
    "score": 30,
    "junior": false,
@@ -1025,12 +1025,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Belgrade/Agentic-Software-Engineer_JR101000",
-     "seenAt": "2026-12-03T09:10:42.198Z"
+     "seenAt": "2026-12-07T09:12:17.039Z"
     }
    ],
    "postedAt": "2026-11-11T00:00:00.000Z",
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
    "online": true,
    "tier": 2,
    "score": 28,
@@ -1048,51 +1048,6 @@
    "excerpt": "Standort: Belgrade\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nThe Role\nZühlke is building its AI Factory: a production line for software in which AI agents turn an approved requirement into a verified change. People set the target, agents do the work, people assure the result. No agent approves, merges or deploys. Every quality gate produces evidence, and a named person decides.\nAs an Agentic Software Engineer you join the core team that builds this system, takes it into client projects and pushes it to production. You own the outcome: what you build is used by client teams and delivers the value it was built for. You design "
   },
   {
-   "id": "j-ff9c225fd6",
-   "title": "Fullstack Software Engineer – Java / Angular",
-   "employer": "ti&m",
-   "employerId": "ti-and-m",
-   "newEmployer": false,
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://career.ti8m.com/offene-stellen/fullstack-software-engineer-java-angular/1dea5df8-d261-4edf-9339-f7513956122a",
-   "original": true,
-   "sources": [
-    {
-     "kind": "company",
-     "url": "https://career.ti8m.com/offene-stellen/fullstack-software-engineer-java-angular/1dea5df8-d261-4edf-9339-f7513956122a",
-     "seenAt": "2026-12-03T09:10:42.198Z"
-    },
-    {
-     "kind": "company",
-     "url": "https://career.ti8m.com/offene-stellen/fullstack-software-engineer-java-angular/88cc2da4-7d74-484d-9286-5d1931f0a4f9",
-     "seenAt": "2026-12-03T09:10:42.198Z"
-    }
-   ],
-   "postedAt": "2025-05-28T06:33:56.000Z",
-   "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
-   "online": true,
-   "tier": 2,
-   "score": 28,
-   "junior": false,
-   "stack": [
-    "java",
-    "spring boot",
-    "spring",
-    "kanban",
-    "scrum"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Aufgaben\n- Die Chance, die digitale Zukunft verschiedenster Branchen aktiv mitzugestalten\n- Spannende, agil geführte Projekte rund um moderne Web-Lösungen\n- Abwechslungsreiche Aufgaben von der Analyse über das Design bis hin zur Umsetzung komplexer Anforderungen\n- Aktive Mitwirkung bei smarten, technischen Lösungskonzepten für innovative Applikationen\n- Verantwortung über den gesamten Software-Lifecycle – von der Idee bis zum Release\n- Flexible Arbeitszeiten und die Möglichkeit, remote zu arbeiten\n- Attraktive Weiterentwicklung – fachlich wie persönlich, ganz nach deinem Stil\n- Ein motiviertes, selbstorganisiertes Team, das Zusammenhalt grossschreibt\n- Flache Hierarchien und direkte Wege\n\nAnforderungen\n- Mindestens 5 Jahre Praxiserfahrung in der Entwicklung moderner Web-Applikationen\n- Fundiertes Know-how im Java-Umfeld (Spring, Spring Boot, RESTful Services, JPA, Hibernate)\n- Mehrjährige Erfahrung mit Angular\n- Ein (Fach-)Hochschulabschluss in Informatik\n- Tiefes Verständnis für Software-Entwicklungs-Best-Practices (UML, Scrum, Kanban, Test- Driven Development)\n- Sehr gute Deutsch- und Englischkenntnisse\n- Eine strukturierte und effiziente Arbeitsweise, mit der du Herausforderungen zielgerichtet löst\n- Flexibilität, hohe Einsatzbereitschaft und Freude am Austausch mit Kunden und Kolleginnen\n- Bevorzugt: Erfahrung mit modernen KI-gestützten Entwicklungswerkzeugen wie Claude Code, Cursor, GitHub Copilot oder ähnlich\n\nBenefits\nDu erweiterst und verbesserst unsere bestehenden Pr"
-  },
-  {
    "id": "j-500f66bf9a",
    "title": "Java Fullstack Engineer",
    "employer": "Zühlke",
@@ -1107,12 +1062,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Java-Fullstack-Engineer_JR100937",
-     "seenAt": "2026-12-03T09:10:42.198Z"
+     "seenAt": "2026-12-07T09:12:17.039Z"
     }
    ],
    "postedAt": "2026-09-28T00:00:00.000Z",
    "firstSeen": "2026-09-28T13:22:29.547Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
    "online": true,
    "tier": 2,
    "score": 28,
@@ -1131,49 +1086,6 @@
    "excerpt": "Standort: Schlieren\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nJob Description\nImportant: To ensure a smooth review process, please submit all application documents (CV, cover letter) in English only .\n\nThe role\nAs part of a team, you will design & implement versatile customer projects in the web and enterprise environment that are tailored to customer needs using modern, agile project methods.\nHow you’ll make impact\n- Collaborate closely with customers to understand their business and translate requirements into high quality software. Expect to visit our customers around 2-3 times per week.\n- Engage with developers on your t"
   },
   {
-   "id": "j-21fa4213d6",
-   "title": "Professional Software Engineer Java/Spring Boot",
-   "employer": "ti&m",
-   "employerId": "ti-and-m",
-   "newEmployer": false,
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://career.ti8m.com/offene-stellen/professional-software-engineer-java-spring-boot/925ca7a6-1461-407d-997e-8ac0cb5e0079",
-   "original": true,
-   "sources": [
-    {
-     "kind": "company",
-     "url": "https://career.ti8m.com/offene-stellen/professional-software-engineer-java-spring-boot/925ca7a6-1461-407d-997e-8ac0cb5e0079",
-     "seenAt": "2026-12-03T09:10:42.198Z"
-    }
-   ],
-   "postedAt": "2025-09-17T14:27:11.000Z",
-   "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
-   "online": true,
-   "tier": 2,
-   "score": 28,
-   "junior": false,
-   "stack": [
-    "java",
-    "spring boot",
-    "spring",
-    "react",
-    "docker",
-    "git",
-    "kanban",
-    "scrum"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Aufgaben\n- Unterstützung bei der Analyse, Konzeption und der Umsetzung von komplexen Projekten im Bereich Java-basierter Server und Weblösungen\n- Umsetzung von Kundenanforderungen innerhalb von Java-Projekten - vom Lösungsdesign über das Unit-Testing bis hin zum Deployment der Komponenten\n- Mitarbeit bei technischen Lösungskonzepten sowie Abwicklung von Beratungsmandaten im Java -Umfeld\n- Konzeption und Implementation von CI/CD-Pipelines\n\nAnforderungen\n- (Fach-)Hochschulabschluss Stufe FH/UNI\n- Mehrjährige Erfahrung in der Umsetzung von Java/Spring Boot-basierten Lösungen unter Einsatz von REST, JPA und Hibernate.\n- Mehrjährige Erfahrungen in gängigen Entwicklungstools (Git, maven, CI/CD, Docker, Kubernetes von Vorteil)\n- Erfahrung in der Anwendung von Best Practices in der SW-Entwicklung (u.a. Unit Testing, Test-Driven Development, Vorgehensmodelle wie Scrum, Kanban, SAFe)\n- Idealerweise Kenntnisse von Web-Technologien wie Bsp. Angular und React sind erwünscht\n- Analytisches Denkvermögen und gute Kommunikationsfähigkeit in Deutsch und Englisch\n- Reisebereitschaft Grossraum Bern\n- Bevorzugt: Erfahrung mit modernen KI-gestützten Entwicklungswerkzeugen wie Claude Code, Cursor, GitHub Copilot oder ähnlich\n\nBenefits\nIm Rahmen unserer sehr guten Projektelage suchen dich als unseren zukünftigen Professional oder Senior Software Engineer Java / Spring Boot für unsere Bärner Niederlassung.\n\nIn unseren Projekten haben wir bereits der Öffentlichkeit den Einblick in den schweizerischen "
-  },
-  {
    "id": "j-aea6a48ca2",
    "title": "React Frontend Engineer",
    "employer": "Zühlke",
@@ -1188,12 +1100,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Sofia/React-Frontend-Engineer_JR100976-2",
-     "seenAt": "2026-12-03T09:10:42.198Z"
+     "seenAt": "2026-12-07T09:12:17.039Z"
     }
    ],
    "postedAt": "2026-10-09T00:00:00.000Z",
    "firstSeen": "2026-10-09T09:00:01.274Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
    "online": true,
    "tier": 2,
    "score": 28,
@@ -1225,12 +1137,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/TekkMinds-Schweiz-AG-Cloud-Software-Engineer-mwd",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2026-11-21T15:37:50.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -1268,12 +1180,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Scalera-AG-DevOps--Cloud-Software-Engineer-50-100",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2026-08-28T11:46:17.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -1303,12 +1215,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/riok-GmbH-Full-Stack-Software-Engineer",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2026-11-26T07:01:14.000Z",
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -1325,45 +1237,6 @@
    "red": [],
    "assessment": null,
    "excerpt": "Salary: CHF 60'000 - 100'000 per year\n\nRequirements:\n- Erfahrung in der Entwicklung von Anwendungen im Frontend und Backend.\n- Ein Gespür für Design, Layout und Interaktion sowie der Wunsch, unstimmige Benutzeroberflächen zu verbessern.\n- Freude daran, selbstständig zu lernen, sich in neue Themen einzuarbeiten und Lösungen zu finden.\n- Eigeninitiative und Verlässlichkeit: dranbleiben, nachfragen und offen kommunizieren.\n- Sehr gute Deutschkenntnisse für den Austausch im Team und mit Kunden.\n\nResponsibilities:\n- Anwendungen im Frontend und Backend mit Technologien wie .NET, Angular oder React entwickeln.\n- Anforderungen in durchdachte, intuitive Benutzeroberflächen umsetzen.\n- Direkt mit dem Team und den Kunden zusammenarbeiten und eigene Ideen einbringen.\n- Technische Entscheidungen mitgestalten, Code reviewen und die Arbeitsweise weiterentwickeln.\n- Neben Kundenprojekten an Open-Source-Projekten und eigenen Produkten wie Mapperly und Kreya mitarbeiten können.\n\nTechnologies:\n- API\n- Angular\n- Backend\n- Frontend\n- React\n- ASP.NET\n- C#\n- JavaScript\n- UX UI Design\n- Fullstack\n\nMore:\n\nDu entwickelst gerne durch den ganzen Stack, eignest dir selbstständig Neues an und hast ein Auge für gute Benutzeroberflächen? Dann möchte riok dich kennenlernen.\n\nBei riok wird individuelle Software entwickelt – von der Datenbank über die API bis zur Benutzeroberfläche. Gesucht wird eine engagierte Person, die mitdenkt, Verantwortung übernimmt und technisch überzeugende, benutzerfreundliche Softwa"
-  },
-  {
-   "id": "j-dcbb86a3f3",
-   "title": "Cloud-native Software Engineer",
-   "employer": "ti&m",
-   "employerId": "ti-and-m",
-   "newEmployer": false,
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://career.ti8m.com/offene-stellen/cloud-native-software-engineer/6e62b0ca-d94a-48ef-a05e-9b2332650125",
-   "original": true,
-   "sources": [
-    {
-     "kind": "company",
-     "url": "https://career.ti8m.com/offene-stellen/cloud-native-software-engineer/6e62b0ca-d94a-48ef-a05e-9b2332650125",
-     "seenAt": "2026-12-03T09:10:42.198Z"
-    }
-   ],
-   "postedAt": "2025-01-16T22:00:00.000Z",
-   "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
-   "online": true,
-   "tier": 2,
-   "score": 23,
-   "junior": false,
-   "stack": [
-    "java",
-    "c#"
-   ],
-   "green": [
-    "coaching"
-   ],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Aufgaben\n- Du bist massgeblich bei der Implementierung und Ausarbeitung von Lösungsarchitekturen auf Basis von Cloud-Technologien beteiligt\n- Du berätst unsere Kunden und Projekte beim Einsatz von Cloud-Technologien\n- Du unterstützt unsere Kunden bei der Analyse, Konzeption, Umsetzung und Integration von Cloud-Projekten und -Lösungen\n- Du hinterfragst den Status quo und bringst Verbesserungsvorschläge für die heute bestehenden Cloud-Umgebungen ein\n- Du trägst massgeblich zur Verbreitung des Cloud-Spirits und -Know-how im Unternehmen und bei Kunden bei. Dabei motivierst, berätst, coachst und unterstützt du mithilfe der agilen Prinzipien um alle beteiligten Mitarbeiter, unsere Kunden zum Erfolg zu führen\n- Du hast die Möglichkeit, dich durch interne Coachings und externe Schulungen im Cloud-Bereich aus- und weiterzubilden\n\nAnforderungen\n- Hohes Interesse, Cloud-Native Apps zu bauen und Neues zu lernen\n- Erfahrung in der Applikations-Entwicklung in Java oder C#\n- Erfahrung mit Microservice Architektur und event driven architecture\n- Erfahrung mit Container Orchestration wie z.B. Kubernetes\n- Profunde Kenntnisse von Software Engineering-Methoden und Vorgehensweisen wie z.B. DDD, agile Architektur, Arc42, ATAM, DevOps, Event Storming\n- Erfahrung im Entwerfen von Schnittstellen und deren Autorisierung (OpenAPI, OAuth2, OpenID Connect, Active Directory)\n- Hohes Interesse dich ständig weiterzubilden, um technologisch auf dem Laufenden zu bleiben\n- Als Mitarbeiter eines IT-Anbieters s"
   },
   {
    "id": "j-646e78eb67",
@@ -1385,12 +1258,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Sofia/Advanced-Software-Java-Engineer_JR100974-2",
-     "seenAt": "2026-12-03T09:10:42.198Z"
+     "seenAt": "2026-12-07T09:12:17.039Z"
     }
    ],
    "postedAt": "2026-10-12T00:00:00.000Z",
    "firstSeen": "2026-09-28T13:22:29.547Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
    "online": true,
    "tier": 2,
    "score": 23,
@@ -1420,12 +1293,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Java-Full-Stack-Engineer",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2026-10-01T12:06:58.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 20,
@@ -1440,6 +1313,48 @@
    "red": [],
    "assessment": null,
    "excerpt": "Salary: CHF 120'000 - 140'000 per year\n\nRequirements:\n- • B.Sc./M.Sc. in Informatik oder einem äquivalenten Abschluss.\n- • Solide Programmiergrundlagen mit Schwerpunkt auf Java und dessen Umfeld.\n- • Nachgewiesene Erfahrung von mindestens 3 Jahren im Full-Stack mit einem starken Fokus auf die Entwicklung robuster und skalierbarer Webanwendungen. Erfahrung mit Frontend-Frameworks wie Angular ist äußerst wünschenswert.\n- • Sprachkenntnisse der deutschen Sprache auf mindestens B2-Niveau, um eine effektive Kommunikation mit Teammitgliedern und Stakeholdern zu gewährleisten.\n\nResponsibilities:\n- • Design und Implementierung neuer Softwarefunktionen\n- • Wartung und Optimierung bestehender Softwarekomponenten, proaktive Identifizierung von Verbesserungsmöglichkeiten und gegebenenfalls Refaktorisierung.\n- • Aktive Teilnahme an Architekturentscheidungen und Beitrag zum Design und zur Weiterentwicklung des Softwaresystems.\n- • Enge Zusammenarbeit mit interdisziplinären Teams, um eine nahtlose Integration und Bereitstellung von Softwareprojekten sicherzustellen.\n- • Übernahme von komplexen Aufgaben im Datenmanagement, Arbeit mit großen Datensätzen und Implementierung effizienter Lösungen für die Datenverarbeitung und -speicherung.\n\nTechnologies:\n- Angular\n- Cloud\n- Frontend\n- Java\n- microservices\n- Docker\n- Java EE\n- Kubernetes\n- Oracle\n- SQL\n- Spring\n- Fullstack\n\nMore:\n\nHaftungsausschluss: Bei diesen Stellenangeboten handelt es sich um aktuelle Möglichkeiten bei unseren Kunden, Schweiz"
+  },
+  {
+   "id": "j-63c224f8ca",
+   "title": "Java Software Engineer Fullstack (Angular/Spring/Quarkus)",
+   "employer": "Akros AG",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/014cffac-b284-4919-80ce-a6e2003047c0/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/014cffac-b284-4919-80ce-a6e2003047c0/",
+     "seenAt": "2026-12-07T09:10:35.685Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/530da96e-bd94-41ec-8ca8-5f659e64b5f5/",
+     "seenAt": "2026-12-07T09:10:35.685Z"
+    }
+   ],
+   "postedAt": "2025-12-13T09:55:57.000Z",
+   "firstSeen": "2026-09-28T12:27:53.283Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "online": true,
+   "tier": null,
+   "score": 20,
+   "junior": false,
+   "stack": [
+    "java",
+    "spring"
+   ],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": "Wir suchen eine(n) Java Software Engineer Fullstack (Angular / Spring / Quarkus) zur Verstärkung unseres Teams."
   },
   {
    "id": "j-bae8dbb874",
@@ -1493,12 +1408,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Fullstack-Software-Engineer--Focus-Frontend-Angular-_JR101027",
-     "seenAt": "2026-12-03T09:10:42.198Z"
+     "seenAt": "2026-12-07T09:12:17.039Z"
     }
    ],
    "postedAt": "2026-11-30T00:00:00.000Z",
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
    "online": true,
    "tier": 2,
    "score": 18,
@@ -1527,12 +1442,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Porto/Java-and-React-Software-Engineer_JR100891",
-     "seenAt": "2026-12-03T09:10:42.198Z"
+     "seenAt": "2026-12-07T09:12:17.039Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-10-04T09:00:01.231Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
    "online": true,
    "tier": 2,
    "score": 18,
@@ -1583,6 +1498,42 @@
    "excerpt": "Informatiker Webentwicklung / Applikationsentwickler (m/w) 60-100%\n-\n- PLZ: 5312\n- Aktiv bis: 2026-12-15\nJob Informationen\nArbeitsort: Döttingen AG\nPensum: 60-100%\nAufgaben:\nIn einem Druck- und Kommunikationsunternehmen entwickelst du die digitale Seite des Unternehmens weiter.\n- Verantwortung für die Weiterentwicklung der Webauftritte\n- Entwicklung von Anwendungen, die den Alltag an den Standorten vereinfachen\n- Begleitung der Lösungen von der Konzeption über die Umsetzung bis zum produktiven Einsatz und laufende Weiterentwicklung\n- Gestalterische Aufgaben ebenso wie Schnittstellen zu bestehenden Systemen\nProfil:\n- Fundierte Kenntnisse in HTML, CSS und JavaScript oder vergleichbaren Webtechnologien\n- Technisches Verständnis und Lust, sich in neue Systeme und Werkzeuge einzuarbeiten\n- Zuverlässigkeit, Verantwortungsbewusstsein sowie selbstständige, lösungsorientierte Arbeitsweise\nGeboten werden ein kleines, motiviertes Team mit kurzen Entscheidungswegen und flachen Hierarchien, ein direkter Draht zur Produktion, abwechslungsreiche Projekte mit Raum für eigene Ideen sowie viel Eigenverantwortung in einem familiären Arbeitsklima.\nBenötigte Skills\n- CSS3\n- HTML5\n- JavaScript\nJob Details\n-\nJob Status\nAktiv\n-\nPensum\nVoll-/Teilzeit"
   },
   {
+   "id": "j-47068332f9",
+   "title": "Professional Software Engineer (.NET, Web, AI)",
+   "employer": "VZ VermögensZentrum",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/cea139c6-f583-40cd-a538-e3c8b226c7d5/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/cea139c6-f583-40cd-a538-e3c8b226c7d5/",
+     "seenAt": "2026-12-07T09:10:35.685Z"
+    }
+   ],
+   "postedAt": "2026-12-03T05:00:00.000Z",
+   "firstSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "online": true,
+   "tier": null,
+   "score": 15,
+   "junior": false,
+   "stack": [
+    ".net"
+   ],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
    "id": "j-db02c97af2",
    "title": "Software Engineer - ERP Integrations",
    "employer": "BLP Digital AG",
@@ -1597,12 +1548,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/BLP-Digital-AG-Software-Engineer---ERP-Integrations",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2026-10-01T22:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 15,
@@ -1632,12 +1583,12 @@
     {
      "kind": "company",
      "url": "https://jobs.stadt-zuerich.ch/job/Software-Entwicklerin/1378064957/",
-     "seenAt": "2026-12-03T09:10:42.198Z"
+     "seenAt": "2026-12-07T09:12:17.039Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-03T09:10:42.198Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
    "online": true,
    "tier": 1,
    "score": 15,
@@ -1672,7 +1623,7 @@
    "postedAt": "2026-11-17T12:47:28.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
    "lastSeen": "2026-12-05T16:45:29.702Z",
-   "online": true,
+   "online": false,
    "tier": null,
    "score": 10,
    "junior": false,
@@ -1725,12 +1676,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/38e9d8e4-864e-4dad-8b7c-3da5d27a4f40/",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2026-11-30T04:07:20.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 10,
@@ -1740,48 +1691,6 @@
    "red": [],
    "assessment": null,
    "excerpt": "Wir suchen eine(n) Fullstack Software Engineer mit DevOps Mindset (a) (80-100%) zur Verstärkung unseres Teams."
-  },
-  {
-   "id": "j-63c224f8ca",
-   "title": "Java Software Engineer Fullstack (Angular/Spring/Quarkus)",
-   "employer": "Akros AG",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/014cffac-b284-4919-80ce-a6e2003047c0/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/014cffac-b284-4919-80ce-a6e2003047c0/",
-     "seenAt": "2026-12-05T16:45:29.702Z"
-    },
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/530da96e-bd94-41ec-8ca8-5f659e64b5f5/",
-     "seenAt": "2026-12-05T16:45:29.702Z"
-    }
-   ],
-   "postedAt": "2025-12-13T09:55:57.000Z",
-   "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
-   "online": true,
-   "tier": null,
-   "score": 10,
-   "junior": false,
-   "stack": [
-    "java",
-    "spring"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Wir suchen eine(n) Java Software Engineer Fullstack (Angular / Spring / Quarkus) zur Verstärkung unseres Teams."
   },
   {
    "id": "j-9e4d97e176",
@@ -1807,7 +1716,7 @@
    "postedAt": "2026-11-13T09:03:26.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
    "lastSeen": "2026-12-05T16:45:29.702Z",
-   "online": true,
+   "online": false,
    "tier": null,
    "score": 10,
    "junior": false,
@@ -1815,6 +1724,40 @@
     "c#",
     ".net"
    ],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-d503f9edfc",
+   "title": "Software Entwickler*in",
+   "employer": "Stadt Zürich – Organisation und Informatik",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/71a419c2-ec48-419f-9b9f-a3c694e56eaa/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/71a419c2-ec48-419f-9b9f-a3c694e56eaa/",
+     "seenAt": "2026-12-07T09:10:35.685Z"
+    }
+   ],
+   "postedAt": "2026-11-23T04:03:15.000Z",
+   "firstSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "online": true,
+   "tier": null,
+   "score": 10,
+   "junior": false,
+   "stack": [],
    "green": [],
    "red": [],
    "assessment": null,
@@ -1835,12 +1778,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2026-10-08T22:00:00.000Z",
    "firstSeen": "2026-10-10T09:00:00.463Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -1852,42 +1795,6 @@
    "red": [],
    "assessment": null,
    "excerpt": "Salary: CHF ? - ? per year\n\nRequirements:\n- Im Auftrag unseres Kunden, einer Privatbank in Zürich, suchen wir derzeit einen erfahrenen Fullstack Engineer mit Fokus Frontend für ein langfristiges Projekt mit Start nach Vereinbarung (rolling contract).\n- Für eine erfolgreiche Bewerbung bringen Sie idealerweise folgende Kenntnisse und Erfahrungen mit:\n- Erfahrung in allen Phasen der Softwareentwicklung: Analyse, Design, Implementierung, Testing und Deployment – idealerweise in agilen Teams oder DevOps-Strukturen\n- Entwicklung von Webanwendungen mit Angular, SCSS und Microservice-Architekturen auf Basis von Kotlin und Java\n- Vertraut mit dem Bankenumfeld, speziell E-Banking, und gutem Verständnis von Investmentprozessen\n- Sehr gute Deutsch- und Englischkenntnisse\n\nResponsibilities:\n- Als Fullstack Engineer hättest du folgende Verantwortungsbereiche:\n- Aktive Beteiligung an der Wartung und Weiterentwicklung produktiver Systeme durch die Übernahme von Second- und Third-Level-Support – inklusive Analyse und Behebung technischer Störungen\n- Entwicklung, Pflege und Optimierung automatisierter Abläufe in den Bereichen Build, Test und Deployment unter Einsatz moderner CI/CD-Tools zur Förderung von Effizienz und Softwarequalität\n- Verantwortung für alle Phasen des Softwareentwicklungszyklus – von der Bedarfsaufnahme über Architekturentscheidungen bis zur Implementierung, Qualitätssicherung, Auslieferung und dem laufenden Betrieb\n- Design und Implementierung funktionsübergreifender Softwa"
-  },
-  {
-   "id": "j-47068332f9",
-   "title": "Professional Software Engineer (.NET, Web, AI)",
-   "employer": "VZ VermögensZentrum",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/cea139c6-f583-40cd-a538-e3c8b226c7d5/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/cea139c6-f583-40cd-a538-e3c8b226c7d5/",
-     "seenAt": "2026-12-05T16:45:29.702Z"
-    }
-   ],
-   "postedAt": "2026-12-03T05:00:00.000Z",
-   "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
-   "online": true,
-   "tier": null,
-   "score": 5,
-   "junior": false,
-   "stack": [
-    ".net"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
   },
   {
    "id": "j-9e809df9eb",
@@ -1904,12 +1811,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Intonate-Software-Engineer",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2025-11-13T23:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -1947,7 +1854,7 @@
    "postedAt": "2026-11-29T05:00:00.000Z",
    "firstSeen": "2026-10-04T09:00:01.231Z",
    "lastSeen": "2026-12-05T16:45:29.702Z",
-   "online": true,
+   "online": false,
    "tier": null,
    "score": 0,
    "junior": false,
@@ -2130,12 +2037,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/f96ec3c4-ff64-4558-934f-7c9fd4fcb5b9/",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-07T09:10:35.685Z"
     }
    ],
    "postedAt": "2026-11-25T10:41:11.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
    "online": true,
    "tier": null,
    "score": 0,

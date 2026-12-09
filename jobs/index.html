@@ -81,6 +81,7 @@ a{color:var(--lake)}
 .pill.t3{background:var(--bg-2);color:var(--muted)}
 .pill.t0{background:var(--sign-soft);color:var(--sign-ink)}
 .pill.newco{background:var(--coral-soft);color:var(--coral)}
+.pill.other{background:var(--lake-soft);color:var(--lake)}
 .pill.orig{background:var(--sign-soft);color:var(--sign-ink)}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .pill.t0, :root:not([data-theme="light"]) .pill.orig{color:var(--sign)} }
 :root[data-theme="dark"] .pill.t0, :root[data-theme="dark"] .pill.orig{color:var(--sign)}
@@ -174,7 +175,7 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
   .top nav a[data-nav],.top nav #mapLink{display:none}
   .screen{padding:20px 0 96px}
   .btn.small{min-height:40px} .card .acts .btn,.acts .btn{min-height:44px}
-  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:6;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+  .tabbar{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:6;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
   .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;text-decoration:none;color:var(--muted);font-size:.72rem;font-weight:600;border-radius:10px}
   .tabbar a .i{font-size:1.15rem;line-height:1}
   .tabbar a.on{color:var(--lake);background:var(--lake-soft)}
@@ -197,6 +198,7 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
   <nav>
     <a class="btn small" href="#today" data-nav="today">Today</a>
     <a class="btn small" href="#board" data-nav="board">Board</a>
+    <a class="btn small" href="#other" data-nav="other">Other jobs</a>
     <a class="btn small" href="#reference" data-nav="reference">Reference</a>
     <a class="btn small" href="#report" data-nav="report">RAV</a>
     <a class="btn small" href="#settings" data-nav="settings" aria-label="Your details">You</a>
@@ -208,6 +210,7 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
 <nav class="tabbar" aria-label="Sections">
   <a href="#today" data-nav="today"><span class="i">☀</span>Today</a>
   <a href="#board" data-nav="board"><span class="i">▦</span>Board</a>
+  <a href="#other" data-nav="other"><span class="i">◇</span>Other</a>
   <a href="#reference" data-nav="reference"><span class="i">☰</span>Reference</a>
   <a href="#report" data-nav="report"><span class="i">▤</span>RAV</a>
   <a href="#settings" data-nav="settings"><span class="i">☺</span>You</a>
@@ -237,6 +240,15 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
   <details class="fold" id="nopeFold"><summary>Not for me (<span id="nopeCount">0</span>)</summary><div id="nopeList"></div></details>
 </div></section>
 
+<!-- OTHER JOBS: outside IT, for now and alongside school (9 December 2026) -->
+<section class="screen" id="other"><div class="wrap narrow">
+  <div class="eyebrow" id="otherStamp"></div>
+  <h1>Other jobs</h1>
+  <p class="lede">Jobs outside IT that fit what you have done: office and admin, quality, safety, hygiene and documentation. Calm, careful work with little customer contact. Adverts that only offer 100% are left out. Prepare one and it moves to your board like any other card.</p>
+  <div class="sect" id="otherSort"></div>
+  <p class="sync" id="sync4"></p>
+</div></section>
+
 <!-- JOB DETAIL -->
 <section class="screen" id="job"><div class="wrap narrow"><div id="jobBox"></div><p class="sync" id="sync3"></p></div></section>
 
@@ -244,13 +256,13 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
 <section class="screen" id="reference"><div class="wrap narrow">
   <div class="eyebrow">Reference</div>
   <h1>What we look for</h1>
-  <p class="lede">A junior developer seat in a team that teaches, at an employer whose work you would gladly explain to a friend, in or near Zürich. 80 to 100 percent now, able to go to 60 percent from August 2027 if you start school.</p>
+  <p class="lede">A junior developer seat in a team that teaches, at an employer whose work you would gladly explain to a friend, in or near Zürich. 70 to 80 percent now is best, 50 to 60 percent is fine, and able to go to 50 percent from August 2027 if you start school. Adverts that only offer 100% are left out. Jobs outside IT are on <a href="#other">Other jobs</a>.</p>
   <h4>Titles that match</h4>
   <div class="chips"><span class="chip">Junior Software Engineer</span><span class="chip">Junior Softwareentwickler/in</span><span class="chip">Applikationsentwickler/in</span><span class="chip">Software Engineer, Berufseinsteiger</span><span class="chip">Graduate Software Engineer</span><span class="chip">Young Professional</span><span class="chip">Trainee Informatik</span><span class="chip">Full Stack Developer (junior)</span><span class="chip">Java / .NET / C# Entwickler/in</span><span class="chip">Test Automation Engineer</span><span class="chip">QA Engineer</span><span class="chip">Data Engineer (junior)</span></div>
   <h4>Titles we skip</h4>
   <div class="chips"><span class="chip">Senior</span><span class="chip">Lead</span><span class="chip">Architekt</span><span class="chip">Consultant</span><span class="chip">Application Manager</span><span class="chip">Applikationsverantwortliche/r</span><span class="chip">Support</span><span class="chip">System Engineer</span><span class="chip">SOC / Security Analyst</span><span class="chip">Product Owner</span><span class="chip">Business Analyst</span></div>
   <h4>Green flags in an advert</h4>
-  <div class="chips"><span class="chip good">Junior</span><span class="chip good">Berufseinsteiger</span><span class="chip good">Lernende (they train apprentices)</span><span class="chip good">Mentor, Götti, Buddy</span><span class="chip good">Onboarding-Programm</span><span class="chip good">Code Reviews</span><span class="chip good">Scrum-Team</span><span class="chip good">Teilzeit, 60 to 100%</span><span class="chip good">Weiterbildung unterstützt</span><span class="chip good">Pair Programming</span></div>
+  <div class="chips"><span class="chip good">Junior</span><span class="chip good">Berufseinsteiger</span><span class="chip good">Lernende (they train apprentices)</span><span class="chip good">Mentor, Götti, Buddy</span><span class="chip good">Onboarding-Programm</span><span class="chip good">Code Reviews</span><span class="chip good">Scrum-Team</span><span class="chip good">Teilzeit, 50 to 80%</span><span class="chip good">Weiterbildung unterstützt</span><span class="chip good">Pair Programming</span></div>
   <h4>Red flags</h4>
   <div class="chips"><span class="chip hot">dynamisches Umfeld / dynamic environment</span><span class="chip hot">Allrounder</span><span class="chip hot">selbständig und eigenverantwortlich (as the lead trait)</span><span class="chip hot">Hands-on-Mentalität</span><span class="chip hot">Start-up-Mentalität</span><span class="chip hot">you'll own / sole</span><span class="chip hot">single point of contact</span><span class="chip hot">Pikett / on-call</span><span class="chip hot">the previous person left</span></div>
   <h4>Your thirteen questions</h4>
@@ -265,7 +277,7 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
     <li>Would I be glad to explain to a friend what the product does?</li>
     <li>Does the company have Swiss or European roots and take privacy and security seriously?</li>
     <li>Is the title one I grow into, rather than one I must defend?</li>
-    <li>Can this job go to 60 percent from August 2027, if I start school?</li>
+    <li>Can this job go to 50 percent from August 2027, if I start school?</li>
     <li>Does the company support Weiterbildung, with what money and what stay clause?</li>
     <li>How long has the team lead led this team, and how does feedback from a junior reach them?</li>
   </ol>
@@ -313,7 +325,7 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
   var STATUS=['New','Preparing','Ready','Applied','Interview','Offer','Rejected','Closed','Not for me'];
   var COLS=[{k:'New',c:'new',l:'New'},{k:'Preparing',c:'prep',l:'Preparing'},{k:'Ready',c:'ready',l:'Ready to send'},{k:'Applied',c:'applied',l:'Applied'},{k:'Interview',c:'interview',l:'Interview'},{k:'Closed',c:'closed',l:'Closed'}];
   function colOf(s){ if(s==='Offer'||s==='Rejected'||s==='Closed') return 'Closed'; return COLS.some(function(c){return c.k===s;})?s:'New'; }
-  var Q=['Will at least two people know the systems I work on?','Is there a named person responsible for my development?','Does someone review my code or my work every week?','Is my scope bounded at the start?','Is the release rhythm closer to monthly than weekly?','Are technical decisions made together?','Can someone see my workload and rebalance it, with no solo on-call?','Would I be glad to explain what the product does?','Swiss or European roots, privacy and security taken seriously?','A title I grow into, not one I must defend?','Can it go to 60 percent from August 2027?','Weiterbildung supported, with what stay clause?','How long has the team lead led the team, and how does feedback reach them?'];
+  var Q=['Will at least two people know the systems I work on?','Is there a named person responsible for my development?','Does someone review my code or my work every week?','Is my scope bounded at the start?','Is the release rhythm closer to monthly than weekly?','Are technical decisions made together?','Can someone see my workload and rebalance it, with no solo on-call?','Would I be glad to explain what the product does?','Swiss or European roots, privacy and security taken seriously?','A title I grow into, not one I must defend?','Can it go to 50 percent from August 2027?','Weiterbildung supported, with what stay clause?','How long has the team lead led the team, and how does feedback reach them?'];
 
   // ---- theme
   var tbtn=document.getElementById('theme');
@@ -407,7 +419,7 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
     var changed=id!==screen; screen=id; screens.forEach(function(s){ s.classList.toggle('active',s.id===id); });
     document.querySelectorAll('[data-nav]').forEach(function(a){ a.classList.toggle('on',a.dataset.nav===id); });
     if(changed) window.scrollTo(0,0);
-    if(id==='today') renderToday(); if(id==='board') renderBoard(); if(id==='job') renderJob(arg); if(id==='report') renderReport();
+    if(id==='today') renderToday(); if(id==='board') renderBoard(); if(id==='other') renderOther(); if(id==='job') renderJob(arg); if(id==='report') renderReport();
     if(id==='board'&&arg){ var c=document.querySelector('.card[data-id="'+CSS.escape(arg)+'"]'); if(c){ c.classList.add('hl'); setTimeout(function(){ c.scrollIntoView({block:'center'}); },60); setTimeout(function(){ c.classList.remove('hl'); },2500); } }
     try{ localStorage.setItem('masha-jobs-last',location.hash); }catch(e){}
   }
@@ -418,7 +430,7 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
   // ---- cards
   function cardFor(c,compact){
     var card=el('div','card'); card.dataset.id=c.id;
-    var head=el('div'); head.appendChild(tierPill(c)); if(c.original) head.appendChild(el('span','pill orig','original posting')); if(c.gone) head.appendChild(el('span','pill t3','posting gone')); if(c.online===false&&!c.gone) head.appendChild(el('span','pill t3','no longer listed'));
+    var head=el('div'); head.appendChild(c.track==='other'?el('span','pill other','other job'):tierPill(c)); if(c.original) head.appendChild(el('span','pill orig','original posting')); if(c.gone) head.appendChild(el('span','pill t3','posting gone')); if(c.online===false&&!c.gone) head.appendChild(el('span','pill t3','no longer listed'));
     card.appendChild(head);
     card.appendChild(el('div','co',c.employer||'Unknown employer'));
     card.appendChild(el('div','ti',c.title||''));
@@ -450,7 +462,7 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
   var tab=null;
   function renderBoard(){
     var cols=document.getElementById('cols'), tabs=document.getElementById('tabs'); cols.textContent=''; tabs.textContent='';
-    var cards=allCards().filter(function(c){ return c.status!=='Not for me'; });
+    var cards=allCards().filter(function(c){ return c.status!=='Not for me'&&!(c.status==='New'&&c.track==='other'); }); // new other jobs live on their own screen until she picks one
     cards.sort(function(a,b){ return (b.score||0)-(a.score||0); });
     if(!tab) tab=COLS[0].k;
     COLS.forEach(function(cd){
@@ -473,14 +485,20 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
   function renderToday(){
     document.getElementById('todayDate').textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
     var cards=allCards();
-    var news=cards.filter(function(c){ return c.status==='New'&&!c.gone&&c.online!==false; }).sort(function(a,b){ return (b.score||0)-(a.score||0); });
+    var news=cards.filter(function(c){ return c.status==='New'&&!c.gone&&c.online!==false&&c.track!=='other'; }).sort(function(a,b){ return (b.score||0)-(a.score||0); });
     section('toSort','To sort',news,jobs.length?'Nothing new to sort.':'No results loaded yet.',5);
+    var on=otherNew().length; if(on){ var oa=el('a','btn small quiet more',on+(on===1?' other job':' other jobs')+' to sort ›'); oa.href='#other'; document.getElementById('toSort').appendChild(oa); }
     section('toSend','To send',cards.filter(function(c){ return c.status==='Ready'; }),'Nothing waiting to be sent.',5);
     var follow=cards.filter(function(c){ return c.status==='Applied'&&c.app&&c.app.AppliedAt&&daysSince(c.app.AppliedAt)>14; });
     section('toFollow','To follow up',follow,'No application older than two weeks without an answer.',5);
     var w=cards.filter(function(c){ return c.status==='Preparing'; }); var ws=document.getElementById('waiting'); ws.textContent=''; var wh=el('h3'); wh.appendChild(el('span',null,'Being prepared')); wh.appendChild(el('span','pill t3',String(w.length))); ws.appendChild(wh);
     ws.appendChild(el('p','small muted',w.length?w.map(function(c){ return c.employer; }).join(', ')+'. Harry\'s tool writes the CV, the letter and the email as Google Docs, usually by the next morning.':'Nothing in preparation.'));
     renderMetric();
+  }
+  function otherNew(){ return allCards().filter(function(c){ return c.track==='other'&&c.status==='New'&&!c.gone&&c.online!==false; }).sort(function(a,b){ return (b.score||0)-(a.score||0); }); }
+  function renderOther(){
+    section('otherSort','To sort',otherNew(),jobs.length?'No other jobs to sort right now. New ones come with the next run.':'No results loaded yet.',200);
+    document.getElementById('otherStamp').textContent=jobsAt?'Results from '+new Date(jobsAt).toLocaleString('de-CH',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):(jobsErr?'Results could not be loaded ('+jobsErr+')':'Loading results');
   }
   function renderMetric(){
     var m=document.getElementById('metric'); m.textContent='';
@@ -499,19 +517,21 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
     var box=document.getElementById('jobBox'); box.textContent='';
     var c=allCards().filter(function(x){ return x.id===id; })[0]; if(!c){ box.appendChild(el('p',null,'This card is not here any more.')); var b=el('a','btn','Back to the board'); b.href='#board'; box.appendChild(b); return; }
     var d=el('div','detail'); var head=el('div','head'); var left=el('div');
-    var pl=el('div'); pl.appendChild(tierPill(c)); if(c.original) pl.appendChild(el('span','pill orig','original posting')); pl.appendChild(el('span','pill ok',c.status)); left.appendChild(pl);
+    var pl=el('div'); pl.appendChild(c.track==='other'?el('span','pill other','other job'):tierPill(c)); if(c.original) pl.appendChild(el('span','pill orig','original posting')); pl.appendChild(el('span','pill ok',c.status)); left.appendChild(pl);
     left.appendChild(el('h2',null,c.title||'')); left.appendChild(el('div','co',c.employer||'')); head.appendChild(left);
-    var back=el('a','btn small','‹ Board'); back.href='#board:'+c.id; head.appendChild(back); d.appendChild(head);
+    var fromOther=c.track==='other'&&c.status==='New'; // a new other job lives on its own screen, not on the board
+    var back=el('a','btn small',fromOther?'‹ Other jobs':'‹ Board'); back.href=fromOther?'#other':'#board:'+c.id; head.appendChild(back); d.appendChild(head);
     var kv=el('dl','kv');
     function kvRow(k,v,link){ if(!v) return; kv.appendChild(el('dt',null,k)); var dd=el('dd'); if(link){ var a=el('a',null,v.length>70?v.slice(0,70)+'…':v); a.href=v; a.target='_blank'; a.rel='noopener'; dd.appendChild(a); } else dd.textContent=v; kv.appendChild(dd); }
     kvRow('Place',c.place); kvRow('Percent',pct(c.percent)); kvRow('Posting',c.url,true); if(c.postedAt) kvRow('Posted',fmtDate(c.postedAt)); if(c.firstSeen) kvRow('First seen',fmtDate(c.firstSeen)); if(c.online===false) kvRow('Online','no longer listed (last seen '+fmtDate(c.lastSeen)+')');
-    if(typeof c.score==='number') kvRow('Fit score',Math.round(c.score)+' of 100 (junior signal, stack, flags, tier)');
+    if(typeof c.score==='number') kvRow('Fit score',Math.round(c.score)+' of 100 ('+(c.track==='other'?'hours, an easy start, careful work, little customer contact':'junior signal, stack, flags, tier')+')');
     d.appendChild(kv);
     if(c.sources&&c.sources.length){ d.appendChild(el('h4',null,'Seen on')); var ch=el('div','chips'); c.sources.forEach(function(s){ var a=el('a','chip',s.kind==='company'?'the company\'s page':s.kind==='manual'?'added by you':s.kind); a.href=s.url; a.target='_blank'; a.rel='noopener'; ch.appendChild(a); }); d.appendChild(ch); }
     if((c.green&&c.green.length)||(c.red&&c.red.length)){ d.appendChild(el('h4',null,'Flags')); var fl=el('div','chips'); (c.green||[]).forEach(function(g){ fl.appendChild(el('span','chip good',g)); }); (c.red||[]).forEach(function(r){ fl.appendChild(el('span','chip hot',r)); }); d.appendChild(fl); }
     if(c.assessment&&c.assessment.answers&&c.assessment.answers.length){ d.appendChild(el('h4',null,'Your thirteen questions, read from the advert')); var ol=el('ul','qs');
       c.assessment.answers.forEach(function(a){ var li=el('li'); li.appendChild(el('span','a '+(a.answer||'unknown'),a.answer==='yes'?'✓':(a.answer==='no'?'✗':'?'))); var t=el('div',null,(a.n)+'. '+(Q[a.n-1]||'')); if(a.quote) t.appendChild(el('span','quote','"'+a.quote+'"')); li.appendChild(t); ol.appendChild(li); }); d.appendChild(ol);
       d.appendChild(el('p','small muted','Read by a model from the advert text. A quote is the advert\'s own words; "?" means the advert does not say. Ask the rest in the interview.')); }
+    else if(c.track==='other') d.appendChild(el('p','small muted','A job outside IT: the thirteen questions are about a developer team, so they are not read for this one. Ask about the hours, the training and who checks your work.'));
     else d.appendChild(el('p','small muted','The thirteen questions have not been read against this advert yet; the interview asks them.'));
     // her note and status
     d.appendChild(el('h4',null,'Your note'));
@@ -522,10 +542,11 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
     function commit(){ clearTimeout(tmr); tmr=null; var v=ta.value; if(v===((row(c.id)||{}).Note||'')) return; enqueue(c.id,{Note:v}); }
     flushNote=function(){ if(tmr) commit(); };
     ta.addEventListener('input',function(){ clearTimeout(tmr); tmr=setTimeout(commit,1000); }); ta.addEventListener('blur',commit);
+    if(!c.gone&&!c.excerpt&&(c.status==='New'||c.status==='Preparing')) d.appendChild(el('p','small muted','The tool cannot read this advert itself (jobs.ch does not allow it), so it cannot write the documents from it yet. Open the posting, copy the whole advert text and send it to Claude or Harry; the CV and letter follow from that.'));
     d.appendChild(el('h4',null,'Move it'));
     var acts=el('div','acts');
     var s=c.status;
-    if(s==='New'){ acts.appendChild(actBtn('Prepare my application','primary',function(){ enqueue(c.id,{Status:'Preparing'}); renderJob(idArg); })); acts.appendChild(actBtn('Not for me','',function(){ enqueue(c.id,{Status:'Not for me'}); go('#board'); })); }
+    if(s==='New'){ acts.appendChild(actBtn('Prepare my application','primary',function(){ enqueue(c.id,{Status:'Preparing'}); renderJob(idArg); })); acts.appendChild(actBtn('Not for me','',function(){ enqueue(c.id,{Status:'Not for me'}); go(fromOther?'#other':'#board'); })); }
     if(s==='Preparing'){ acts.appendChild(el('span','small muted','Harry\'s tool is writing the CV, the letter and the email as Google Docs. ')); acts.appendChild(actBtn('Back to new','',function(){ enqueue(c.id,{Status:'New'}); renderJob(idArg); })); acts.appendChild(actBtn('Not for me','',function(){ enqueue(c.id,{Status:'Not for me'}); go('#board'); })); }
     if(s==='Ready'){ var links=docLinks(c,false); if(links.length){ var dl=el('div','docs'); links.forEach(function(a){ dl.appendChild(a); }); acts.appendChild(dl); acts.appendChild(el('p','small muted','Your CV, letter and email text are Google Docs in the shared folder. Read them, change anything that does not sound like you, then in each Doc choose File, Download, PDF and attach the two PDFs to your email.')); } else { acts.appendChild(el('p','small muted','The documents are marked ready but their links have not arrived yet. Pull to refresh in a moment.')); } acts.appendChild(actBtn('I have applied','good',function(){ go('#job:'+c.id+':applied'); })); acts.appendChild(actBtn('Not for me','',function(){ enqueue(c.id,{Status:'Not for me'}); go('#board'); })); }
     if(s==='Applied'){ acts.appendChild(actBtn('Interview','good',function(){ enqueue(c.id,{Status:'Interview'}); renderJob(idArg); })); acts.appendChild(actBtn('Rejected','',function(){ enqueue(c.id,{Status:'Rejected'}); renderJob(idArg); })); acts.appendChild(actBtn('Closed, no answer','',function(){ enqueue(c.id,{Status:'Closed'}); renderJob(idArg); })); }
@@ -588,10 +609,10 @@ details.fold summary{cursor:pointer;color:var(--muted);font-size:.9rem}
 
   try{ localStorage.removeItem('masha-jobs-contact.v1'); }catch(e){} // the contact block lived on the device before the Google Docs flow; nothing reads it now
 
-  function renderSync(){ var q=st.queue.length,p=st.parked.length,msg=''; if(fetchError&&!st.fetchedAt) msg='Could not reach the shared document. What you do here is kept and sent later.'; else if(fetchError) msg='Could not refresh from the shared document just now; showing the last copy.'; else if(q) msg=lastError?'Not saved yet, will retry.':'Saving'; else if(p) msg=p+(p===1?' change could not be saved.':' changes could not be saved.'); ['sync1','sync2','sync3'].forEach(function(i){ var e=document.getElementById(i); if(e) e.textContent=msg; }); }
+  function renderSync(){ var q=st.queue.length,p=st.parked.length,msg=''; if(fetchError&&!st.fetchedAt) msg='Could not reach the shared document. What you do here is kept and sent later.'; else if(fetchError) msg='Could not refresh from the shared document just now; showing the last copy.'; else if(q) msg=lastError?'Not saved yet, will retry.':'Saving'; else if(p) msg=p+(p===1?' change could not be saved.':' changes could not be saved.'); ['sync1','sync2','sync3','sync4'].forEach(function(i){ var e=document.getElementById(i); if(e) e.textContent=msg; }); }
   var noteState=null, flushNote=null; // set by renderJob: refresh the note's state line without rebuilding the box; send a pending note now
   function editingJob(){ var a=document.activeElement; return !!(a&&a.closest&&a.closest('#jobBox')&&(a.tagName==='TEXTAREA'||a.tagName==='INPUT'||a.tagName==='SELECT')); }
-  function renderAll(){ if(screen==='today') renderToday(); if(screen==='board') renderBoard(); if(screen==='job'){ if(editingJob()){ if(noteState) noteState(); } else { var h=(location.hash||'').slice(1).split(':'); if(h[0]==='job') renderJob(h.slice(1).join(':')); } } if(screen==='report') renderReport(); renderSync(); }
+  function renderAll(){ if(screen==='today') renderToday(); if(screen==='board') renderBoard(); if(screen==='other') renderOther(); if(screen==='job'){ if(editingJob()){ if(noteState) noteState(); } else { var h=(location.hash||'').slice(1).split(':'); if(h[0]==='job') renderJob(h.slice(1).join(':')); } } if(screen==='report') renderReport(); renderSync(); }
 
   // ---- service worker and the "new version" notice
   var toast=document.getElementById('toast');

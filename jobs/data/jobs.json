@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T09:34:22.230Z",
+ "generatedAt": "2026-12-09T10:00:00.934Z",
  "jobs": [
   {
    "id": "j-30903f10d7",
@@ -228,6 +228,7 @@
    "employer": "Digitec Galaxus",
    "employerId": "digitec-galaxus",
    "newEmployer": false,
+   "track": "it",
    "place": "Zürich",
    "percent": [
     80,
@@ -240,12 +241,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/ee57320f-fafe-467a-a8b7-e3c3c57a378d/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T10:00:00.934Z"
     }
    ],
    "postedAt": "2026-12-01T11:55:38.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
    "online": true,
    "tier": 1,
    "score": 60,
@@ -377,6 +378,7 @@
    "employer": "bbv Software Services",
    "employerId": "bbv-software-services",
    "newEmployer": false,
+   "track": "it",
    "place": "Zürich",
    "percent": null,
    "lang": "de",
@@ -386,12 +388,12 @@
     {
      "kind": "company",
      "url": "https://bbv.ch/career/young-professional-programm/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": 1,
    "score": 50,
@@ -475,11 +477,82 @@
    "excerpt": "Young Professional Programm\nIT-Superheld sein, das wär‘s doch: Eine Heldin oder ein Held mit Skills, mit denen man sich von allen anderen abhebt! Unser Young Professional Programm bereitet dich optimal darauf vor!\nDas Young Professional Programm fördert und unterstützt dich auf deinem Weg zum IT-Helden. In einem optimalen Umfeld durchläufst du während rund zwei Jahren sowohl ON- als auch OFF-THE-JOB spannende Herausforderungen und individuelle Weiterbildung. Hast du dein Informatik-Studium in der Tasche und bist bereit für ein Superhelden-Abenteuer? Dann melde dich bei uns!\nAnna Lena Bartels\nSenior Recruiting Specialist\nMaking Visions Work\nLerne uns bei bbv Software Services kennen\nBist du auf der Suche nach einer neuen Herausforderung? Bei bbv Software Services AG zu arbeiten bedeutet ambitionierte Projekte, Teamwork mit erstklassigen Kollegen und unzählige Möglichkeiten, sich weiterzuentwickeln und mitzugestalten.\nFirmenkultur\nRespekt schafft Raum für neues Denken\n«Viele Unternehmen unterschätzen den Wert ‹Respekt› in der Unternehmenskultur», sagt HR-Spezialistin Laila Ulmann. bbv hat sich intensiv mit dem Begriff auseinandergesetzt – und festgestellt, dass gelebter Respekt klare Vorteile im Arbeitsalltag bringt.\nInterview\nGen Z: Neue Erwartungen, alte Vorurteile?\nWas unterscheidet die Gen Z von früheren Generationen in der Arbeitswelt? Mit HR-Leiterin Claudia Schaer, Berufsbildner Florian Bucher und Softwareentwicklerin Ying-Ling Dang diskutieren drei bbv-Mitarbeitende übe"
   },
   {
+   "id": "j-9877b03a52",
+   "title": "Administration 60%: Ruhepol mit Überblick gesucht",
+   "employer": "TEAMGOLD AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Wallisellen",
+   "percent": [
+    60,
+    60
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/4af629a8-20e1-4e69-8eee-46657c4b972a/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/4af629a8-20e1-4e69-8eee-46657c4b972a/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-12-04T08:33:15.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": true,
+   "tier": null,
+   "score": 45,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-a931db5a50",
+   "title": "Assistent:in Backoffice Mandatsleitung Bewirtschaftung",
+   "employer": "Equans Switzerland Facility Management AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Schlieren",
+   "percent": [
+    40,
+    60
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/36de7310-80f2-4835-b2e2-ec883eeb2a69/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/36de7310-80f2-4835-b2e2-ec883eeb2a69/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-11-10T15:33:21.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": true,
+   "tier": null,
+   "score": 45,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
    "id": "j-d38af50855",
    "title": "Full-Stack Softwareentwickler:in (m/w/d) 80%-100%, Zürich, unbefristet 07.12.2026 | KOF Institut",
    "employer": "ETH Zürich",
    "employerId": "eth-zuerich",
    "newEmployer": false,
+   "track": "it",
    "place": "Zürich",
    "percent": [
     80,
@@ -492,12 +565,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-09T09:34:22.230Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": 1,
    "score": 45,
@@ -591,6 +664,7 @@
    "employer": "Gericke AG",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Regensdorf",
    "percent": [
     80,
@@ -603,12 +677,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/121558ba-bbc7-4523-b468-b0a4231f455d/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T10:00:00.934Z"
     }
    ],
    "postedAt": "2026-12-08T12:25:41.000Z",
    "firstSeen": "2026-12-09T09:34:22.230Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
    "online": true,
    "tier": null,
    "score": 45,
@@ -617,6 +691,111 @@
    "green": [
     "junior"
    ],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-3626d936af",
+   "title": "Sachbearbeiter:in Debitorenbuchhaltung",
+   "employer": "Universität Zürich",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    40,
+    40
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/c70774d8-bbcc-4e5d-8b23-4f65e2068230/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/c70774d8-bbcc-4e5d-8b23-4f65e2068230/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-12-08T03:03:08.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": true,
+   "tier": null,
+   "score": 45,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-2b711e9d3a",
+   "title": "Sachbearbeiter*in Repräsentation",
+   "employer": "",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    60,
+    60
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/a2bc128c-ad3f-438b-9fbf-bb681002aebe/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/a2bc128c-ad3f-438b-9fbf-bb681002aebe/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-11-13T18:03:19.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": true,
+   "tier": null,
+   "score": 45,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-c1882b280d",
+   "title": "Sachbearbeiter*in Verkehrslenkung Event",
+   "employer": "Stadt Zürich – Dienstabteilung Verkehr",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    60,
+    80
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/fed0f281-0b10-4bea-9fe2-56301b62f349/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/fed0f281-0b10-4bea-9fe2-56301b62f349/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-11-13T18:03:19.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": true,
+   "tier": null,
+   "score": 45,
+   "junior": false,
+   "stack": [],
+   "green": [],
    "red": [],
    "assessment": null,
    "excerpt": ""
@@ -734,6 +913,7 @@
    "employer": "ETH Zürich",
    "employerId": "eth-zuerich",
    "newEmployer": false,
+   "track": "it",
    "place": "Zürich",
    "percent": [
     80,
@@ -746,12 +926,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_JgR4JIaJdkH75PnpI6",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": 1,
    "score": 40,
@@ -842,6 +1022,7 @@
    "employer": "Innovation Process Technology AG",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Zürich",
    "percent": [
     100,
@@ -854,12 +1035,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Innovation-Process-Technology-AG-Graduate-Engineer-im-IT-Consulting-100",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": "2026-11-13T04:31:36.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -943,105 +1124,258 @@
    "excerpt": "Salary: CHF 85'000 - 100'000 per year\n\nRequirements:\n- Erfolgreich abgeschlossenes Studium in Informatik oder Wirtschaftsinformatik\n- Erste technische Praxiserfahrung ist ein Plus, sei es durch einen Job oder durch Studienprojekte\n- Du gehst mit Biss an Herausforderungen, die andere lieber liegen lassen\n- Professionelles Auftreten und sehr gute Deutsch- und Englischkenntnisse\n- Bereitschaft, 1 bis 3 Mal pro Woche vor Ort beim Kunden zu arbeiten (Zürich, Bern, Luzern, Basel)\n-\n\nResponsibilities:\n- Du arbeitest in einem Projektteam beim Kunden, gemeinsam mit dessen Mitarbeitenden und weiteren ipt’lern\n- Du entwickelst hands-on individuelle Lösungen rund um Cloud, API Management, Fullstack Applikationen oder Datenplattformen\n- Dabei arbeitest du mit führenden Technologien wie Microsoft Azure, AWS, Confluent oder Databricks\n- Dein erstes ipt-Projekt suchen wir gemeinsam mit dir, passend zu deinen Interessen und Stärken\n-\n\nTechnologies:\n- API\n- AWS\n- Azure\n- Cloud\n- Databricks\n- Fullstack\n- REST\n- Backend\n- Frontend\n- Java\n- Kafka\n- Security\n\nMore:\n\nDu hast gerade dein Studium abgeschlossen und schon zehn Jahre Erfahrung als Senior Engineer? Just kidding. We hire for attitude and train for skills. Du bringst Drive, Freude am Kundenkontakt, ein Herz für Tech und den Kopf für komplexe Probleme mit - den Rest bringen wir dir bei. Wer 'wir' sind? Eine Schweizer IT-Consulting-Firma mit über 270 Mitarbeitenden. Seit 1996 entwickeln wir gemeinsam mit unseren Kunden in der Deutschschweiz "
   },
   {
-   "id": "j-621431f38f",
-   "title": "Junior .NET Engineer",
-   "employer": "Elca informatique SA",
+   "id": "j-493001f71c",
+   "title": "Kaufmännische Sachbearbeiterin (80 - 100 %)",
+   "employer": "ELPAG Elektrotechnik AG",
    "employerId": null,
    "newEmployer": true,
-   "place": "Zurich",
+   "track": "other",
+   "place": "Winterthur",
    "percent": [
-    100,
+    80,
     100
    ],
    "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/12349cb2-b736-41fa-bf83-dc1588c16261/",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/afa17d7f-6787-4f9e-a649-3e0942b99b39/",
    "original": false,
    "sources": [
     {
      "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/12349cb2-b736-41fa-bf83-dc1588c16261/",
-     "seenAt": "2026-10-05T09:00:00.788Z"
-    },
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/42e11be1-9d62-44c1-86b4-05ecccf26582/",
-     "seenAt": "2026-10-15T09:00:01.108Z"
-    },
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/51195d99-d493-46c6-bd67-534225dd3332/",
-     "seenAt": "2026-10-19T09:00:01.119Z"
-    },
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/d0fb8366-10a6-4171-8cef-400336a5f074/",
-     "seenAt": "2026-10-21T09:00:00.618Z"
-    },
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/80e2a468-d01d-4471-a939-5b94c425c96b/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/afa17d7f-6787-4f9e-a649-3e0942b99b39/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
     }
    ],
-   "postedAt": "2026-05-28T07:40:49.000Z",
-   "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "postedAt": "2026-12-04T12:33:17.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
    "online": true,
    "tier": null,
    "score": 40,
-   "junior": true,
-   "stack": [
-    ".net"
-   ],
-   "green": [
-    "junior"
-   ],
+   "junior": false,
+   "stack": [],
+   "green": [],
    "red": [],
    "assessment": null,
-   "excerpt": "Wir suchen eine(n) Junior .NET Engineer zur Verstärkung unseres Teams."
+   "excerpt": ""
   },
   {
-   "id": "j-0b08fe373f",
-   "title": "Junior Java Engineer",
-   "employer": "Elca informatique SA",
+   "id": "j-43f109feda",
+   "title": "Sachbearbeiter Finanz- und Rechnungswesen 80-100% (a) temporär, Zürich Nord",
+   "employer": "Freestar-People AG",
    "employerId": null,
    "newEmployer": true,
-   "place": "Zurich",
+   "track": "other",
+   "place": "Zürich",
    "percent": [
-    100,
+    80,
     100
    ],
    "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/771b6597-48f9-4ff3-a191-28a8061b2530/",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/08157acd-bc10-476a-98a2-58e8cbff1b2b/",
    "original": false,
    "sources": [
     {
      "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/771b6597-48f9-4ff3-a191-28a8061b2530/",
-     "seenAt": "2026-10-15T09:00:01.108Z"
-    },
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/94d06808-e44a-4d3c-abb4-3a00de69f0fb/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/08157acd-bc10-476a-98a2-58e8cbff1b2b/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
     }
    ],
-   "postedAt": "2026-05-12T07:39:53.000Z",
-   "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "postedAt": "2026-11-18T17:33:26.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
    "online": true,
    "tier": null,
    "score": 40,
-   "junior": true,
-   "stack": [
-    "java"
-   ],
-   "green": [
-    "junior"
-   ],
+   "junior": false,
+   "stack": [],
+   "green": [],
    "red": [],
    "assessment": null,
-   "excerpt": "Wir suchen eine(n) Junior Java Engineer zur Verstärkung unseres Teams."
+   "excerpt": ""
+  },
+  {
+   "id": "j-578aa6e827",
+   "title": "Sachbearbeiter:in Projektadministration - Bau & Immobilien 80 - 100% (all genders)",
+   "employer": "Swiss Prime Site Management AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/f9521fd7-62e7-43da-afa8-7c92f1315ba1/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/f9521fd7-62e7-43da-afa8-7c92f1315ba1/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-11-23T13:12:58.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": true,
+   "tier": null,
+   "score": 40,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-5aefe8c279",
+   "title": "Sachbearbeiter:in Zentrale Dienste",
+   "employer": "BEP Baugenossenschaft des eidgenössischen Personals",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    70,
+    80
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/e5105f61-4619-46b0-ad54-942e8b803478/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/e5105f61-4619-46b0-ad54-942e8b803478/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-12-01T13:37:56.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": true,
+   "tier": null,
+   "score": 40,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-4f458cec6d",
+   "title": "Sachbearbeiter/in Bauamt 80 – 100 %",
+   "employer": "Stadt Dietikon",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Dietikon",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/8fafdb0c-d9a3-4112-b0c0-5c00569cacb6/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/8fafdb0c-d9a3-4112-b0c0-5c00569cacb6/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-11-25T11:54:00.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": true,
+   "tier": null,
+   "score": 40,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-3430bd0717",
+   "title": "Sachbearbeiter/in mit Entwicklungsmöglichkeit zum/zur Mandatsleiter:in 80% - 100%",
+   "employer": "Graf Treuhand AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Uster",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/b4c23242-5ff6-4307-b372-06855e297d90/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/b4c23242-5ff6-4307-b372-06855e297d90/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-11-26T09:03:21.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": true,
+   "tier": null,
+   "score": 40,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-172d09926c",
+   "title": "Sachbearbeiter/-in Persönliche Ausrüstung Retablierung",
+   "employer": "Schweizer Armee - Logistikbasis der Armee LBA",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Hinwil",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://jobs.admin.ch/offene-stellen/sachbearbeiter-in-persoenliche-ausruestung-retablierung/0721999f-7b78-48c0-8666-16eb01984e4c",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsadmin",
+     "url": "https://jobs.admin.ch/offene-stellen/sachbearbeiter-in-persoenliche-ausruestung-retablierung/0721999f-7b78-48c0-8666-16eb01984e4c",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/6de8b175-21bd-4333-b3df-a1bff1bb9c2e/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-11-08T23:00:00.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": true,
+   "tier": null,
+   "score": 38,
+   "junior": true,
+   "stack": [],
+   "green": [
+    "selbständig"
+   ],
+   "red": [
+    "kundenkontakt"
+   ],
+   "assessment": null,
+   "excerpt": "Aufgaben\n- Instandhaltungsarbeiten an Armeematerial und Textilien vornehmen\n- Die Neuausrüstung der Rekruten und Kaderschulen mit Armeetextilien und Armeematerial verantworten\n- Textilien austauschen sowie Verantwortung für die Retablierung der Mannschafts- und Offizierausrüstungen übernehmen\n- Angehörige der Armee am Schalter bezüglich Abgabe, Rücknahme, Umtausch und Umrüstung von Armeetextilien kundenorientiert bedienen\n- Truppen mit Verbrauchsmaterial versorgen\n\nAnforderungen\n- Abgeschlossene Berufslehre als Detailhandelsfachmann/-frau EFZ im technischen oder handwerklichen Bereich\n- Physisch und körperlich belastbar sowie speditive und selbständige Arbeitsweise\n- Führerausweis der Kategorien B und Staplerausweis von Vorteil\n- Dienstleistungsorientierte Arbeitsweise im Kundenkontakt/Kundenberatung\n- Mündliche und schriftliche Kenntnisse in einer zweiten Amtssprache von Vorteil\n\nArbeitgeber\nDie Logistikbasis der Schweizer Armee (LBA) ist für die Truppe da. Sie erbringt sämtliche logistische Leistungen für die Schweizer Armee und bewirtschaftet mit ihren rund 3'500 Mitarbeitenden und 12'000 Milizangehörigen das Material, die Systeme und die Infrastrukturen der Schweizer Armee. Ob in der Werkstatt oder im Büro, ob drinnen oder draussen: Die LBA bietet schweizweit ein breites Spektrum an Arbeitsplätzen. Bei uns ist für alle etwas dabei.\n\nDie Schweizer Armee beschäftigt über 9'000 Mitarbeitende in vier militärischen und rund 200 zivilen Berufen – und dies an 110 Standorten schw"
   },
   {
    "id": "j-0837e563cd",
@@ -1163,6 +1497,7 @@
    "employer": "Zühlke",
    "employerId": "zuehlke",
    "newEmployer": false,
+   "track": "it",
    "place": "Schlieren",
    "percent": null,
    "lang": "en",
@@ -1172,12 +1507,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Belgrade/Agentic-Software-Engineer_JR101000",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": "2026-11-11T00:00:00.000Z",
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": 2,
    "score": 28,
@@ -1238,6 +1573,7 @@
    "employer": "Zühlke",
    "employerId": "zuehlke",
    "newEmployer": false,
+   "track": "it",
    "place": "Schlieren",
    "percent": null,
    "lang": "en",
@@ -1247,12 +1583,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Sofia/React-Frontend-Engineer_JR100976-2",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": "2026-10-09T00:00:00.000Z",
    "firstSeen": "2026-10-09T09:00:01.274Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": 2,
    "score": 28,
@@ -1275,6 +1611,7 @@
    "employer": "TekkMinds Schweiz AG",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Zürich",
    "percent": null,
    "lang": "de",
@@ -1284,12 +1621,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/TekkMinds-Schweiz-AG-Cloud-Software-Engineer-mwd",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": "2026-11-21T15:37:50.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -1353,6 +1690,7 @@
    "employer": "riok GmbH",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Remote (Schweiz)",
    "percent": null,
    "lang": "de",
@@ -1362,12 +1700,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/riok-GmbH-Full-Stack-Software-Engineer",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": "2026-11-26T07:01:14.000Z",
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -1391,6 +1729,7 @@
    "employer": "Zühlke",
    "employerId": "zuehlke",
    "newEmployer": false,
+   "track": "it",
    "place": "Schlieren",
    "percent": null,
    "lang": "en",
@@ -1405,12 +1744,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Sofia/Advanced-Software-Java-Engineer_JR100974-2",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": "2026-10-12T00:00:00.000Z",
    "firstSeen": "2026-09-28T13:22:29.547Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": 2,
    "score": 23,
@@ -1431,6 +1770,7 @@
    "employer": "Rockstar Recruiting AG",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Zürich",
    "percent": null,
    "lang": "de",
@@ -1440,12 +1780,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Java-Full-Stack-Engineer",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": "2026-10-01T12:06:58.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": null,
    "score": 20,
@@ -1467,6 +1807,7 @@
    "employer": "Akros AG",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Zürich",
    "percent": [
     80,
@@ -1479,17 +1820,17 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/014cffac-b284-4919-80ce-a6e2003047c0/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T10:00:00.934Z"
     },
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/530da96e-bd94-41ec-8ca8-5f659e64b5f5/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T10:00:00.934Z"
     }
    ],
    "postedAt": "2025-12-13T09:55:57.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
    "online": true,
    "tier": null,
    "score": 20,
@@ -1580,6 +1921,7 @@
    "employer": "Zühlke",
    "employerId": "zuehlke",
    "newEmployer": false,
+   "track": "it",
    "place": "Schlieren",
    "percent": null,
    "lang": "de",
@@ -1589,12 +1931,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Porto/Java-and-React-Software-Engineer_JR100891",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-10-04T09:00:01.231Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": 2,
    "score": 18,
@@ -1650,6 +1992,7 @@
    "employer": "VZ VermögensZentrum",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Zürich",
    "percent": [
     80,
@@ -1662,12 +2005,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/cea139c6-f583-40cd-a538-e3c8b226c7d5/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T10:00:00.934Z"
     }
    ],
    "postedAt": "2026-12-03T05:00:00.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
    "online": true,
    "tier": null,
    "score": 15,
@@ -1686,6 +2029,7 @@
    "employer": "BLP Digital AG",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Zürich",
    "percent": null,
    "lang": "en",
@@ -1695,12 +2039,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/BLP-Digital-AG-Software-Engineer---ERP-Integrations",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": "2026-10-01T22:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": null,
    "score": 15,
@@ -1721,6 +2065,7 @@
    "employer": "ITech Consult AG",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Zürich",
    "percent": [
     80,
@@ -1733,12 +2078,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/366166c5-c725-421f-9f66-6647138eb47b/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T10:00:00.934Z"
     }
    ],
    "postedAt": "2026-12-07T12:03:17.000Z",
    "firstSeen": "2026-12-09T09:34:22.230Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
    "online": true,
    "tier": null,
    "score": 15,
@@ -1757,6 +2102,7 @@
    "employer": "Stadt Zürich OIZ",
    "employerId": "stadt-zuerich-oiz",
    "newEmployer": false,
+   "track": "it",
    "place": "Zürich",
    "percent": null,
    "lang": "de",
@@ -1766,12 +2112,12 @@
     {
      "kind": "company",
      "url": "https://jobs.stadt-zuerich.ch/job/Software-Entwicklerin/1378064957/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": 1,
    "score": 15,
@@ -1788,6 +2134,7 @@
    "employer": "Mercedes-Benz Automobil AG (Merbag)",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Schlieren",
    "percent": [
     80,
@@ -1800,12 +2147,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/1c79a4fc-1094-4022-95b8-5bd9dc0ae523/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T10:00:00.934Z"
     }
    ],
    "postedAt": "2026-11-17T12:47:28.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
    "online": true,
    "tier": null,
    "score": 10,
@@ -1822,6 +2169,7 @@
    "employer": "Consult & Pepper AG",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Zürich",
    "percent": [
     80,
@@ -1864,12 +2212,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/d685dca6-2ac4-4df1-8252-0e7d6729f2e7/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T10:00:00.934Z"
     }
    ],
    "postedAt": "2026-12-07T04:08:16.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
    "online": true,
    "tier": null,
    "score": 10,
@@ -1957,6 +2305,7 @@
    "employer": "Rockstar Recruiting AG",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Zürich",
    "percent": null,
    "lang": "de",
@@ -1966,12 +2315,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": "2026-10-08T22:00:00.000Z",
    "firstSeen": "2026-10-10T09:00:00.463Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -1990,6 +2339,7 @@
    "employer": "Intonate",
    "employerId": null,
    "newEmployer": true,
+   "track": "it",
    "place": "Zürich",
    "percent": null,
    "lang": "en",
@@ -1999,12 +2349,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Intonate-Software-Engineer",
-     "seenAt": "2026-12-09T09:34:22.230Z"
+     "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
    "postedAt": "2025-11-13T23:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -2082,84 +2432,6 @@
    "red": [],
    "assessment": null,
    "excerpt": ""
-  },
-  {
-   "id": "j-380a4cc9dc",
-   "title": "IT Software Engineer Backend WMS (m/w/d)",
-   "employer": "Planzer",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Dietikon",
-   "percent": [
-    100,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/45297798-ecc4-4d08-9593-7c546bb4543a/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/45297798-ecc4-4d08-9593-7c546bb4543a/",
-     "seenAt": "2026-10-19T09:00:01.119Z"
-    },
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/d4c478b6-c181-4ba5-bc3f-526c1bbda07f/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
-    }
-   ],
-   "postedAt": "2026-12-06T05:16:42.000Z",
-   "firstSeen": "2026-10-09T09:00:01.274Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
-   "online": true,
-   "tier": null,
-   "score": 0,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Wir suchen eine(n) IT Software Engineer Backend WMS (m/w/d) zur Verstärkung unseres Teams."
-  },
-  {
-   "id": "j-35319eef94",
-   "title": "IT Software Engineer Frontend WMS (m/w/d)",
-   "employer": "Planzer",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Dietikon",
-   "percent": [
-    100,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/4b24dfeb-4571-4ff8-981b-49beb3b33b88/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/4b24dfeb-4571-4ff8-981b-49beb3b33b88/",
-     "seenAt": "2026-10-19T09:00:01.119Z"
-    },
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/997bfed7-6e05-4721-8976-619123231980/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
-    }
-   ],
-   "postedAt": "2026-12-06T05:16:45.000Z",
-   "firstSeen": "2026-10-09T09:00:01.274Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
-   "online": true,
-   "tier": null,
-   "score": 0,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Wir suchen eine(n) IT Software Engineer Frontend WMS (m/w/d) zur Verstärkung unseres Teams."
   },
   {
    "id": "j-f545796a67",
@@ -2286,40 +2558,6 @@
    "excerpt": ""
   },
   {
-   "id": "j-a4a6eb991e",
-   "title": "Software Engineer",
-   "employer": "Defensia Security AG",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Zurich",
-   "percent": [
-    100,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/f96ec3c4-ff64-4558-934f-7c9fd4fcb5b9/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/f96ec3c4-ff64-4558-934f-7c9fd4fcb5b9/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
-    }
-   ],
-   "postedAt": "2026-11-25T10:41:11.000Z",
-   "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
-   "online": true,
-   "tier": null,
-   "score": 0,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
    "id": "j-ec4ca484d1",
    "title": "Software Engineer",
    "employer": "sizeless",
@@ -2340,40 +2578,6 @@
    "postedAt": null,
    "firstSeen": "2026-12-06T10:23:21.820Z",
    "lastSeen": "2026-12-06T10:23:21.820Z",
-   "online": true,
-   "tier": null,
-   "score": 0,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-f2522ed5fe",
-   "title": "Software Engineer (m/f) - 100%",
-   "employer": "AutoForm Development GmbH",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Zürich",
-   "percent": [
-    100,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/e602ec15-aea6-4aba-adb1-322fb2f0e231/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/e602ec15-aea6-4aba-adb1-322fb2f0e231/",
-     "seenAt": "2026-12-09T09:34:22.230Z"
-    }
-   ],
-   "postedAt": "2026-12-08T09:34:13.000Z",
-   "firstSeen": "2026-12-09T09:34:22.230Z",
-   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 0,

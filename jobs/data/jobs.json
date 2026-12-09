@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-07T09:12:17.039Z",
+ "generatedAt": "2026-12-09T09:34:22.230Z",
  "jobs": [
   {
    "id": "j-30903f10d7",
@@ -134,7 +134,7 @@
    "postedAt": "2026-11-30T00:00:00.000Z",
    "firstSeen": "2026-12-01T14:19:28.537Z",
    "lastSeen": "2026-12-07T09:12:17.039Z",
-   "online": true,
+   "online": false,
    "tier": 2,
    "score": 63,
    "junior": true,
@@ -240,12 +240,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/ee57320f-fafe-467a-a8b7-e3c3c57a378d/",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-12-01T11:55:38.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": 1,
    "score": 60,
@@ -386,12 +386,12 @@
     {
      "kind": "company",
      "url": "https://bbv.ch/career/young-professional-programm/",
-     "seenAt": "2026-12-07T09:12:17.039Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T09:12:17.039Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": 1,
    "score": 50,
@@ -473,6 +473,153 @@
     ]
    },
    "excerpt": "Young Professional Programm\nIT-Superheld sein, das wär‘s doch: Eine Heldin oder ein Held mit Skills, mit denen man sich von allen anderen abhebt! Unser Young Professional Programm bereitet dich optimal darauf vor!\nDas Young Professional Programm fördert und unterstützt dich auf deinem Weg zum IT-Helden. In einem optimalen Umfeld durchläufst du während rund zwei Jahren sowohl ON- als auch OFF-THE-JOB spannende Herausforderungen und individuelle Weiterbildung. Hast du dein Informatik-Studium in der Tasche und bist bereit für ein Superhelden-Abenteuer? Dann melde dich bei uns!\nAnna Lena Bartels\nSenior Recruiting Specialist\nMaking Visions Work\nLerne uns bei bbv Software Services kennen\nBist du auf der Suche nach einer neuen Herausforderung? Bei bbv Software Services AG zu arbeiten bedeutet ambitionierte Projekte, Teamwork mit erstklassigen Kollegen und unzählige Möglichkeiten, sich weiterzuentwickeln und mitzugestalten.\nFirmenkultur\nRespekt schafft Raum für neues Denken\n«Viele Unternehmen unterschätzen den Wert ‹Respekt› in der Unternehmenskultur», sagt HR-Spezialistin Laila Ulmann. bbv hat sich intensiv mit dem Begriff auseinandergesetzt – und festgestellt, dass gelebter Respekt klare Vorteile im Arbeitsalltag bringt.\nInterview\nGen Z: Neue Erwartungen, alte Vorurteile?\nWas unterscheidet die Gen Z von früheren Generationen in der Arbeitswelt? Mit HR-Leiterin Claudia Schaer, Berufsbildner Florian Bucher und Softwareentwicklerin Ying-Ling Dang diskutieren drei bbv-Mitarbeitende übe"
+  },
+  {
+   "id": "j-d38af50855",
+   "title": "Full-Stack Softwareentwickler:in (m/w/d) 80%-100%, Zürich, unbefristet 07.12.2026 | KOF Institut",
+   "employer": "ETH Zürich",
+   "employerId": "eth-zuerich",
+   "newEmployer": false,
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
+   "original": true,
+   "sources": [
+    {
+     "kind": "company",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
+     "seenAt": "2026-12-09T09:34:22.230Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "online": true,
+   "tier": 1,
+   "score": 45,
+   "junior": false,
+   "stack": [
+    "react",
+    "docker",
+    "git"
+   ],
+   "green": [
+    "weiterbildung",
+    "im team"
+   ],
+   "red": [],
+   "assessment": {
+    "at": "2026-12-09T09:37:03.269Z",
+    "model": "claude-haiku-5-5",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 2,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 3,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 4,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 5,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 6,
+      "answer": "no",
+      "quote": "Du übernimmst die technische Verantwortung"
+     },
+     {
+      "n": 7,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 8,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 9,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 10,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 11,
+      "answer": "no",
+      "quote": "Unbefristete Anstellung mit 80–100 %"
+     },
+     {
+      "n": 12,
+      "answer": "yes",
+      "quote": "Umfangreiche interne Weiterbildungsmöglichkeiten unterstützen Dich in Deiner fachlichen und persönlichen Entwicklung."
+     },
+     {
+      "n": 13,
+      "answer": "unknown",
+      "quote": ""
+     }
+    ]
+   },
+   "excerpt": "chevron_left\nÜbersicht\nFull-Stack Softwareentwickler:in (m/w/d)\n80%-100%, Zürich, unbefristet\nprint\nDrucken\nDie ETH Zürich ist eine der weltweit führenden technisch-naturwissenschaftlichen Hochschulen und bietet spannende Arbeitsplätze in Lehre, Forschung und unterstützenden Funktionen. Das KOF Institut (Departement D-MTEC) an der ETH Zürich – ist das führende akademische Institut der Schweiz für angewandte Wirtschaftsforschung in der Schweiz. Das KOF verbindet unabhängige, politikrelevante Forschung mit regelmässigen Konjunkturumfragen, Wirtschaftsanalysen und Prognosen. Es bietet ein kooperatives Forschungsumfeld, in dem sich akademische Forschung und angewandte Wirtschaftswissenschaft gegenseitig bereichern.\nUnser kleines, spezialisiertes IT-Team ist direkt in die KOF eingebettet. Im Fachbereich «Digitale Systeme und Transformation» entwickeln und betreiben wir massgeschneiderte Anwendungen und Dateninfrastrukturen. Sie bilden die Grundlage für die Erhebung und Analyse Schweizer Wirtschaftsdaten.\nProjekthintergrund\nWir suchen ab sofort oder nach Vereinbarung eine:n Full-Stack-Softwareentwickler:in, die oder der selbstständig und lösungsorientiert unsere Umfrage- und Prognoseanwendungen modernisiert und weiterentwickelt. Du übernimmst die technische Verantwortung, von der Anforderungsklärung über Konzeption und Umsetzung bis zu Wartung und Weiterentwicklung. Übergreifende Architekturentscheidungen und Prioritäten stimmst Du mit dem Team ab. Dein Schwerpunkt liegt auf der So"
+  },
+  {
+   "id": "j-f40207e74b",
+   "title": "Junior Software Engineer 80-100% - Schwerpunkt Applikationsbetreuung, Integration und Weiterentwicklung",
+   "employer": "Gericke AG",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Regensdorf",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/121558ba-bbc7-4523-b468-b0a4231f455d/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/121558ba-bbc7-4523-b468-b0a4231f455d/",
+     "seenAt": "2026-12-09T09:34:22.230Z"
+    }
+   ],
+   "postedAt": "2026-12-08T12:25:41.000Z",
+   "firstSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "online": true,
+   "tier": null,
+   "score": 45,
+   "junior": true,
+   "stack": [],
+   "green": [
+    "junior"
+   ],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
   },
   {
    "id": "j-a9fc14bc94",
@@ -599,12 +746,12 @@
     {
      "kind": "company",
      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_JgR4JIaJdkH75PnpI6",
-     "seenAt": "2026-12-07T09:12:17.039Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-07T09:12:17.039Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": 1,
    "score": 40,
@@ -707,12 +854,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Innovation-Process-Technology-AG-Graduate-Engineer-im-IT-Consulting-100",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-11-13T04:31:36.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -833,12 +980,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/80e2a468-d01d-4471-a939-5b94c425c96b/",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-05-28T07:40:49.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -876,12 +1023,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/94d06808-e44a-4d3c-abb4-3a00de69f0fb/",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-05-12T07:39:53.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 40,
@@ -1025,12 +1172,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Belgrade/Agentic-Software-Engineer_JR101000",
-     "seenAt": "2026-12-07T09:12:17.039Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-11-11T00:00:00.000Z",
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-07T09:12:17.039Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": 2,
    "score": 28,
@@ -1068,7 +1215,7 @@
    "postedAt": "2026-09-28T00:00:00.000Z",
    "firstSeen": "2026-09-28T13:22:29.547Z",
    "lastSeen": "2026-12-07T09:12:17.039Z",
-   "online": true,
+   "online": false,
    "tier": 2,
    "score": 28,
    "junior": false,
@@ -1100,12 +1247,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Sofia/React-Frontend-Engineer_JR100976-2",
-     "seenAt": "2026-12-07T09:12:17.039Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-10-09T00:00:00.000Z",
    "firstSeen": "2026-10-09T09:00:01.274Z",
-   "lastSeen": "2026-12-07T09:12:17.039Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": 2,
    "score": 28,
@@ -1137,12 +1284,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/TekkMinds-Schweiz-AG-Cloud-Software-Engineer-mwd",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-11-21T15:37:50.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -1186,7 +1333,7 @@
    "postedAt": "2026-08-28T11:46:17.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
    "lastSeen": "2026-12-07T09:10:35.685Z",
-   "online": true,
+   "online": false,
    "tier": null,
    "score": 25,
    "junior": false,
@@ -1215,12 +1362,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/riok-GmbH-Full-Stack-Software-Engineer",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-11-26T07:01:14.000Z",
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 25,
@@ -1258,12 +1405,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Sofia/Advanced-Software-Java-Engineer_JR100974-2",
-     "seenAt": "2026-12-07T09:12:17.039Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-10-12T00:00:00.000Z",
    "firstSeen": "2026-09-28T13:22:29.547Z",
-   "lastSeen": "2026-12-07T09:12:17.039Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": 2,
    "score": 23,
@@ -1293,12 +1440,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Java-Full-Stack-Engineer",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-10-01T12:06:58.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 20,
@@ -1332,17 +1479,17 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/014cffac-b284-4919-80ce-a6e2003047c0/",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     },
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/530da96e-bd94-41ec-8ca8-5f659e64b5f5/",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2025-12-13T09:55:57.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 20,
@@ -1414,7 +1561,7 @@
    "postedAt": "2026-11-30T00:00:00.000Z",
    "firstSeen": "2026-12-01T14:19:28.537Z",
    "lastSeen": "2026-12-07T09:12:17.039Z",
-   "online": true,
+   "online": false,
    "tier": 2,
    "score": 18,
    "junior": false,
@@ -1442,12 +1589,12 @@
     {
      "kind": "company",
      "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Porto/Java-and-React-Software-Engineer_JR100891",
-     "seenAt": "2026-12-07T09:12:17.039Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-10-04T09:00:01.231Z",
-   "lastSeen": "2026-12-07T09:12:17.039Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": 2,
    "score": 18,
@@ -1515,12 +1662,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/cea139c6-f583-40cd-a538-e3c8b226c7d5/",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-12-03T05:00:00.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 15,
@@ -1548,12 +1695,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/BLP-Digital-AG-Software-Engineer---ERP-Integrations",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-10-01T22:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 15,
@@ -1567,6 +1714,42 @@
    "red": [],
    "assessment": null,
    "excerpt": "Salary: CHF 90'000 - 120'000 per year\n\nRequirements:\n- Bachelor's degree or higher in computer science or a related field (or equivalent experience).\n- 3 years of experience in technical role, ideally linked to integrations and/or ERP systems\n- Proficiency in English, on top proficiency in German is preferred.\n- Experience with Go, Java, REST/SOAP, and SQL.\n- Ideally, professional experience in a client-facing role.\n-\n\nResponsibilities:\n- Collaborate with internal and external stakeholders to enable seamless ERP integration.\n- Work on our standard API’s using Go and Java, including further development and task execution.\n- Design and implement interfaces for diverse protocols (REST, SOAP, direct DB access, file transfers).\n- Translate and map incoming EDI and e-invoice formats to our standards.\n- Explore new ERP systems and determine optimal communication methods.\n- Document new interfaces and features.\n- Work with existing customers and maintain their interfaces.\n\nTechnologies:\n- AI\n- API\n- ERP\n- Java\n- REST\n- SOAP\n- SQL\n- Git\n- GitHub\n- Golang\n- MySQL\n\nMore:\n\nblp is a high-performance ETH and HSG spin-off redefining ERP automation with AI. We solve real enterprise problems with cutting-edge tech and a strong sense of ownership. Our solution is in production across 40+ countries, used by 20'000+ daily active users, automating 70'000+ processes every day.\n\nOur AI-driven ERP automation is transforming finance, procurement, logistics, sales, and more. As one of Switzerland's fa"
+  },
+  {
+   "id": "j-3feca0780b",
+   "title": "Software Engineer Java / Kotlin",
+   "employer": "ITech Consult AG",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/366166c5-c725-421f-9f66-6647138eb47b/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/366166c5-c725-421f-9f66-6647138eb47b/",
+     "seenAt": "2026-12-09T09:34:22.230Z"
+    }
+   ],
+   "postedAt": "2026-12-07T12:03:17.000Z",
+   "firstSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "online": true,
+   "tier": null,
+   "score": 15,
+   "junior": false,
+   "stack": [
+    "java"
+   ],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
   },
   {
    "id": "j-2b13bafaa6",
@@ -1583,12 +1766,12 @@
     {
      "kind": "company",
      "url": "https://jobs.stadt-zuerich.ch/job/Software-Entwicklerin/1378064957/",
-     "seenAt": "2026-12-07T09:12:17.039Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": null,
    "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-07T09:12:17.039Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": 1,
    "score": 15,
@@ -1617,13 +1800,13 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/1c79a4fc-1094-4022-95b8-5bd9dc0ae523/",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-11-17T12:47:28.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
-   "online": false,
+   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "online": true,
    "tier": null,
    "score": 10,
    "junior": false,
@@ -1677,11 +1860,16 @@
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/38e9d8e4-864e-4dad-8b7c-3da5d27a4f40/",
      "seenAt": "2026-12-07T09:10:35.685Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/d685dca6-2ac4-4df1-8252-0e7d6729f2e7/",
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
-   "postedAt": "2026-11-30T04:07:20.000Z",
+   "postedAt": "2026-12-07T04:08:16.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 10,
@@ -1753,7 +1941,7 @@
    "postedAt": "2026-11-23T04:03:15.000Z",
    "firstSeen": "2026-12-07T09:10:35.685Z",
    "lastSeen": "2026-12-07T09:10:35.685Z",
-   "online": true,
+   "online": false,
    "tier": null,
    "score": 10,
    "junior": false,
@@ -1778,12 +1966,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-10-08T22:00:00.000Z",
    "firstSeen": "2026-10-10T09:00:00.463Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -1811,12 +1999,12 @@
     {
      "kind": "swissdevjobs",
      "url": "https://swissdevjobs.ch/jobs/Intonate-Software-Engineer",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2025-11-13T23:00:00.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 5,
@@ -1894,6 +2082,84 @@
    "red": [],
    "assessment": null,
    "excerpt": ""
+  },
+  {
+   "id": "j-380a4cc9dc",
+   "title": "IT Software Engineer Backend WMS (m/w/d)",
+   "employer": "Planzer",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Dietikon",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/45297798-ecc4-4d08-9593-7c546bb4543a/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/45297798-ecc4-4d08-9593-7c546bb4543a/",
+     "seenAt": "2026-10-19T09:00:01.119Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/d4c478b6-c181-4ba5-bc3f-526c1bbda07f/",
+     "seenAt": "2026-12-09T09:34:22.230Z"
+    }
+   ],
+   "postedAt": "2026-12-06T05:16:42.000Z",
+   "firstSeen": "2026-10-09T09:00:01.274Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": "Wir suchen eine(n) IT Software Engineer Backend WMS (m/w/d) zur Verstärkung unseres Teams."
+  },
+  {
+   "id": "j-35319eef94",
+   "title": "IT Software Engineer Frontend WMS (m/w/d)",
+   "employer": "Planzer",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Dietikon",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/4b24dfeb-4571-4ff8-981b-49beb3b33b88/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/4b24dfeb-4571-4ff8-981b-49beb3b33b88/",
+     "seenAt": "2026-10-19T09:00:01.119Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/997bfed7-6e05-4721-8976-619123231980/",
+     "seenAt": "2026-12-09T09:34:22.230Z"
+    }
+   ],
+   "postedAt": "2026-12-06T05:16:45.000Z",
+   "firstSeen": "2026-10-09T09:00:01.274Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": "Wir suchen eine(n) IT Software Engineer Frontend WMS (m/w/d) zur Verstärkung unseres Teams."
   },
   {
    "id": "j-f545796a67",
@@ -2037,12 +2303,12 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/f96ec3c4-ff64-4558-934f-7c9fd4fcb5b9/",
-     "seenAt": "2026-12-07T09:10:35.685Z"
+     "seenAt": "2026-12-09T09:34:22.230Z"
     }
    ],
    "postedAt": "2026-11-25T10:41:11.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 0,
@@ -2074,6 +2340,40 @@
    "postedAt": null,
    "firstSeen": "2026-12-06T10:23:21.820Z",
    "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-f2522ed5fe",
+   "title": "Software Engineer (m/f) - 100%",
+   "employer": "AutoForm Development GmbH",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/e602ec15-aea6-4aba-adb1-322fb2f0e231/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/e602ec15-aea6-4aba-adb1-322fb2f0e231/",
+     "seenAt": "2026-12-09T09:34:22.230Z"
+    }
+   ],
+   "postedAt": "2026-12-08T09:34:13.000Z",
+   "firstSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:34:22.230Z",
    "online": true,
    "tier": null,
    "score": 0,

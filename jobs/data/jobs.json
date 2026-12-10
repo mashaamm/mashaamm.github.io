@@ -1,118 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T10:00:00.934Z",
+ "generatedAt": "2026-12-10T09:17:11.446Z",
  "jobs": [
-  {
-   "id": "j-30903f10d7",
-   "title": "Applikationsentwickler & IT-Supporter (m/w) 60-100%",
-   "employer": "myitjob GmbH",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Windisch",
-   "percent": [
-    60,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.myitjob.ch/job/applikationsentwickler-it-supporter-m-w-60-100",
-   "original": false,
-   "sources": [
-    {
-     "kind": "manual",
-     "url": "https://www.myitjob.ch/job/applikationsentwickler-it-supporter-m-w-60-100",
-     "seenAt": "2026-12-05T17:19:35.694Z"
-    }
-   ],
-   "postedAt": null,
-   "firstSeen": "2026-12-05T17:19:35.694Z",
-   "lastSeen": "2026-12-05T17:19:35.694Z",
-   "online": true,
-   "tier": null,
-   "score": 65,
-   "junior": true,
-   "stack": [
-    "c#",
-    ".net",
-    "typescript",
-    "sql"
-   ],
-   "green": [
-    "teilzeit"
-   ],
-   "red": [],
-   "assessment": {
-    "at": "2026-12-05T17:20:00.499Z",
-    "model": "claude-haiku-5-5",
-    "answers": [
-     {
-      "n": 1,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 2,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 3,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 4,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 5,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 6,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 7,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 8,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 9,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 10,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 11,
-      "answer": "yes",
-      "quote": "Pensum: 60-100%"
-     },
-     {
-      "n": 12,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 13,
-      "answer": "unknown",
-      "quote": ""
-     }
-    ]
-   },
-   "excerpt": "Applikationsentwickler & IT-Supporter (m/w) 60-100% - myitjob GmbH\nApplikationsentwickler & IT-Supporter (m/w) 60-100%\n-\n- PLZ: 5210\n- Aktiv bis: 2026-12-08\nJob Informationen\nArbeitsort: Windisch\nPensum: 60-100%\nAufgaben:\nSchweizer KMU mit über 25 Jahren Erfahrung in faseroptischer Sensorik und taktischen Kommunikationssystemen. Die Stelle verbindet Support/Betrieb (ca. 50%) und Entwicklung (ca. 50%).\nSupport & Betrieb:\n- Ansprechperson im 1st- und 2nd-Level-Support (vor Ort, telefonisch, remote)\n- Betreuung von Clients, Servern, Netzwerk und Microsoft 365\n- Beschaffung, Installation und Verwaltung von Hard- und Software\n- On- und Offboarding von Mitarbeitenden\n- IT-Sicherheit, Backups und Dokumentation\nEntwicklung:\n- Entwicklung interner Applikationen und Tools von der Idee bis zum produktiven Einsatz\n- Automatisierung wiederkehrender Abläufe und Schnittstellen zwischen SAP, M365 und weiteren Systemen\n- Weiterentwicklung bestehender Applikationen im direkten Austausch mit den Anwendenden\nProfil:\n- Ausbildung in Informatik (EFZ Applikations- oder Plattformentwicklung, HF, FH) oder gleichwertige Erfahrung, auch Quereinsteigende mit nachweisbaren Projekten\n- Solide Programmierkenntnisse, z.B. C#/.NET, Python, TypeScript, SQL\n- Erfahrung mit Windows-Umgebungen, Microsoft 365 und Netzwerk-Grundlagen\n- Eigenständige, pragmatische Arbeitsweise\n- Freude am Kontakt mit Menschen, auch ohne IT-Hintergrund\n- Sehr gute Deutschkenntnisse, Englisch von Vorteil\nGeboten werden eine Stelle mi"
-  },
   {
    "id": "j-4d6da682bc",
    "title": "Junior Java Fullstack Engineer (Rail)",
@@ -220,44 +109,120 @@
      }
     ]
    },
+   "track": "it",
    "excerpt": "Standort: Schlieren\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nImportant: To ensure a smooth review process, please submit all application documents (CV, cover letter) in English only .\n\nThe role\nAs part of our rail-focused team, you will design & implement versatile customer projects that are tailored to customer needs using modern, agile project methods, primarily - but not exclusively - in the rail-sector.\n\nHow you’ll make impact\n- Collaborate closely with customers to understand their business and translate requirements into high quality software. Expect to visit our customers around 2-3 times per week.\n- Engage with deve"
   },
   {
-   "id": "j-58d04c3cf5",
-   "title": "(Junior) Software Engineer - Logistik (w/m/d)",
-   "employer": "Digitec Galaxus",
-   "employerId": "digitec-galaxus",
-   "newEmployer": false,
-   "track": "it",
-   "place": "Zürich",
+   "id": "j-30903f10d7",
+   "title": "Applikationsentwickler & IT-Supporter (m/w) 60-100%",
+   "employer": "myitjob GmbH",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Windisch",
    "percent": [
-    80,
+    60,
     100
    ],
    "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/ee57320f-fafe-467a-a8b7-e3c3c57a378d/",
+   "url": "https://www.myitjob.ch/job/applikationsentwickler-it-supporter-m-w-60-100",
    "original": false,
    "sources": [
     {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/ee57320f-fafe-467a-a8b7-e3c3c57a378d/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
+     "kind": "manual",
+     "url": "https://www.myitjob.ch/job/applikationsentwickler-it-supporter-m-w-60-100",
+     "seenAt": "2026-12-05T17:19:35.694Z"
     }
    ],
-   "postedAt": "2026-12-01T11:55:38.000Z",
-   "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "postedAt": null,
+   "firstSeen": "2026-12-05T17:19:35.694Z",
+   "lastSeen": "2026-12-05T17:19:35.694Z",
    "online": true,
-   "tier": 1,
-   "score": 60,
+   "tier": null,
+   "score": 55,
    "junior": true,
-   "stack": [],
+   "stack": [
+    "c#",
+    ".net",
+    "typescript",
+    "sql"
+   ],
    "green": [
-    "junior"
+    "teilzeit"
    ],
    "red": [],
-   "assessment": null,
-   "excerpt": ""
+   "assessment": {
+    "at": "2026-12-05T17:20:00.499Z",
+    "model": "claude-haiku-5-5",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 2,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 3,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 4,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 5,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 6,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 7,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 8,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 9,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 10,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 11,
+      "answer": "yes",
+      "quote": "Pensum: 60-100%"
+     },
+     {
+      "n": 12,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 13,
+      "answer": "unknown",
+      "quote": ""
+     }
+    ]
+   },
+   "track": "it",
+   "excerpt": "Applikationsentwickler & IT-Supporter (m/w) 60-100% - myitjob GmbH\nApplikationsentwickler & IT-Supporter (m/w) 60-100%\n-\n- PLZ: 5210\n- Aktiv bis: 2026-12-08\nJob Informationen\nArbeitsort: Windisch\nPensum: 60-100%\nAufgaben:\nSchweizer KMU mit über 25 Jahren Erfahrung in faseroptischer Sensorik und taktischen Kommunikationssystemen. Die Stelle verbindet Support/Betrieb (ca. 50%) und Entwicklung (ca. 50%).\nSupport & Betrieb:\n- Ansprechperson im 1st- und 2nd-Level-Support (vor Ort, telefonisch, remote)\n- Betreuung von Clients, Servern, Netzwerk und Microsoft 365\n- Beschaffung, Installation und Verwaltung von Hard- und Software\n- On- und Offboarding von Mitarbeitenden\n- IT-Sicherheit, Backups und Dokumentation\nEntwicklung:\n- Entwicklung interner Applikationen und Tools von der Idee bis zum produktiven Einsatz\n- Automatisierung wiederkehrender Abläufe und Schnittstellen zwischen SAP, M365 und weiteren Systemen\n- Weiterentwicklung bestehender Applikationen im direkten Austausch mit den Anwendenden\nProfil:\n- Ausbildung in Informatik (EFZ Applikations- oder Plattformentwicklung, HF, FH) oder gleichwertige Erfahrung, auch Quereinsteigende mit nachweisbaren Projekten\n- Solide Programmierkenntnisse, z.B. C#/.NET, Python, TypeScript, SQL\n- Erfahrung mit Windows-Umgebungen, Microsoft 365 und Netzwerk-Grundlagen\n- Eigenständige, pragmatische Arbeitsweise\n- Freude am Kontakt mit Menschen, auch ohne IT-Hintergrund\n- Sehr gute Deutschkenntnisse, Englisch von Vorteil\nGeboten werden eine Stelle mi"
   },
   {
    "id": "j-55fd0b67db",
@@ -370,7 +335,45 @@
      }
     ]
    },
+   "track": "it",
    "excerpt": "Dieser Link führt zurück\nFull Stack Software Engineer (all genders)\nAbteilung\nPRODYNA - Schweiz\nStandort\nZürich\nSeniorität\nJunior\nProfessional\nKategorie\nIT-Consulting & Engineering\nPensum\n100%\nSprache\nDeutsch\nEnglisch\nBist du auf der Suche nach einem Ort, wo positive Einstellung und unglaublicher Teamgeist die Schlüsselwerte sind? Wir validieren und implementieren neue Technologien und schaffen massgeschneiderte Lösungen für unsere Kunden. Wir engagieren uns für eine Kultur der Innovation und der Einbeziehung neuer Technologien. Wir sind mutig, wenn es darum geht, für die beste Lösung einzutreten, und ehrlich zu unseren Kunden oder Kollegen. Wir legen Wert auf Teamwork und Zusammenarbeit und glauben, dass unsere gemeinsamen Anstrengungen für das Erreichen unserer Ziele und der Ziele unserer Kunden unerlässlich sind. Komm in unser Team und lass uns gemeinsam die Zukunft gestalten!\nKomm in unser Team und lass uns gemeinsam die Zukunft gestalten!\nDeine Aufgaben\n- Du entwickelst cloudfähige Softwarelösungen für unsere Kunden, basierend auf Programmiersprachen wie Java, Go, TypeScript oder C#.\n- Du setzt Frameworks und Plattformen wie Angular, React, Spring oder .NET ein, um eine moderne Entwicklungsumgebung aufzubauen\n- Unter Verwendung moderner Technologien treibst du neue Entwicklungen voran oder unterstützt Transformations- und Digitalisierungsprozesse.\n- In technologisch anspruchsvollen Projekten unterstützt du die Entwicklung moderner Geschäftsanwendungen.\n- Als Teil eines a"
+  },
+  {
+   "id": "j-58d04c3cf5",
+   "title": "(Junior) Software Engineer - Logistik (w/m/d)",
+   "employer": "Digitec Galaxus",
+   "employerId": "digitec-galaxus",
+   "newEmployer": false,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/ee57320f-fafe-467a-a8b7-e3c3c57a378d/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/ee57320f-fafe-467a-a8b7-e3c3c57a378d/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-12-01T11:55:38.000Z",
+   "firstSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": false,
+   "tier": 1,
+   "score": 50,
+   "junior": true,
+   "stack": [],
+   "green": [
+    "junior"
+   ],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
   },
   {
    "id": "j-914ab6e5ae",
@@ -477,330 +480,6 @@
    "excerpt": "Young Professional Programm\nIT-Superheld sein, das wär‘s doch: Eine Heldin oder ein Held mit Skills, mit denen man sich von allen anderen abhebt! Unser Young Professional Programm bereitet dich optimal darauf vor!\nDas Young Professional Programm fördert und unterstützt dich auf deinem Weg zum IT-Helden. In einem optimalen Umfeld durchläufst du während rund zwei Jahren sowohl ON- als auch OFF-THE-JOB spannende Herausforderungen und individuelle Weiterbildung. Hast du dein Informatik-Studium in der Tasche und bist bereit für ein Superhelden-Abenteuer? Dann melde dich bei uns!\nAnna Lena Bartels\nSenior Recruiting Specialist\nMaking Visions Work\nLerne uns bei bbv Software Services kennen\nBist du auf der Suche nach einer neuen Herausforderung? Bei bbv Software Services AG zu arbeiten bedeutet ambitionierte Projekte, Teamwork mit erstklassigen Kollegen und unzählige Möglichkeiten, sich weiterzuentwickeln und mitzugestalten.\nFirmenkultur\nRespekt schafft Raum für neues Denken\n«Viele Unternehmen unterschätzen den Wert ‹Respekt› in der Unternehmenskultur», sagt HR-Spezialistin Laila Ulmann. bbv hat sich intensiv mit dem Begriff auseinandergesetzt – und festgestellt, dass gelebter Respekt klare Vorteile im Arbeitsalltag bringt.\nInterview\nGen Z: Neue Erwartungen, alte Vorurteile?\nWas unterscheidet die Gen Z von früheren Generationen in der Arbeitswelt? Mit HR-Leiterin Claudia Schaer, Berufsbildner Florian Bucher und Softwareentwicklerin Ying-Ling Dang diskutieren drei bbv-Mitarbeitende übe"
   },
   {
-   "id": "j-9877b03a52",
-   "title": "Administration 60%: Ruhepol mit Überblick gesucht",
-   "employer": "TEAMGOLD AG",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "other",
-   "place": "Wallisellen",
-   "percent": [
-    60,
-    60
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/4af629a8-20e1-4e69-8eee-46657c4b972a/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/4af629a8-20e1-4e69-8eee-46657c4b972a/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-12-04T08:33:15.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 45,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-a931db5a50",
-   "title": "Assistent:in Backoffice Mandatsleitung Bewirtschaftung",
-   "employer": "Equans Switzerland Facility Management AG",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "other",
-   "place": "Schlieren",
-   "percent": [
-    40,
-    60
-   ],
-   "lang": "en",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/36de7310-80f2-4835-b2e2-ec883eeb2a69/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/36de7310-80f2-4835-b2e2-ec883eeb2a69/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-11-10T15:33:21.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 45,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-d38af50855",
-   "title": "Full-Stack Softwareentwickler:in (m/w/d) 80%-100%, Zürich, unbefristet 07.12.2026 | KOF Institut",
-   "employer": "ETH Zürich",
-   "employerId": "eth-zuerich",
-   "newEmployer": false,
-   "track": "it",
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
-   "original": true,
-   "sources": [
-    {
-     "kind": "company",
-     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
-     "seenAt": "2026-12-09T09:56:43.330Z"
-    }
-   ],
-   "postedAt": null,
-   "firstSeen": "2026-12-09T09:34:22.230Z",
-   "lastSeen": "2026-12-09T09:56:43.330Z",
-   "online": true,
-   "tier": 1,
-   "score": 45,
-   "junior": false,
-   "stack": [
-    "react",
-    "docker",
-    "git"
-   ],
-   "green": [
-    "weiterbildung",
-    "im team"
-   ],
-   "red": [],
-   "assessment": {
-    "at": "2026-12-09T09:37:03.269Z",
-    "model": "claude-haiku-5-5",
-    "answers": [
-     {
-      "n": 1,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 2,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 3,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 4,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 5,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 6,
-      "answer": "no",
-      "quote": "Du übernimmst die technische Verantwortung"
-     },
-     {
-      "n": 7,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 8,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 9,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 10,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 11,
-      "answer": "no",
-      "quote": "Unbefristete Anstellung mit 80–100 %"
-     },
-     {
-      "n": 12,
-      "answer": "yes",
-      "quote": "Umfangreiche interne Weiterbildungsmöglichkeiten unterstützen Dich in Deiner fachlichen und persönlichen Entwicklung."
-     },
-     {
-      "n": 13,
-      "answer": "unknown",
-      "quote": ""
-     }
-    ]
-   },
-   "excerpt": "chevron_left\nÜbersicht\nFull-Stack Softwareentwickler:in (m/w/d)\n80%-100%, Zürich, unbefristet\nprint\nDrucken\nDie ETH Zürich ist eine der weltweit führenden technisch-naturwissenschaftlichen Hochschulen und bietet spannende Arbeitsplätze in Lehre, Forschung und unterstützenden Funktionen. Das KOF Institut (Departement D-MTEC) an der ETH Zürich – ist das führende akademische Institut der Schweiz für angewandte Wirtschaftsforschung in der Schweiz. Das KOF verbindet unabhängige, politikrelevante Forschung mit regelmässigen Konjunkturumfragen, Wirtschaftsanalysen und Prognosen. Es bietet ein kooperatives Forschungsumfeld, in dem sich akademische Forschung und angewandte Wirtschaftswissenschaft gegenseitig bereichern.\nUnser kleines, spezialisiertes IT-Team ist direkt in die KOF eingebettet. Im Fachbereich «Digitale Systeme und Transformation» entwickeln und betreiben wir massgeschneiderte Anwendungen und Dateninfrastrukturen. Sie bilden die Grundlage für die Erhebung und Analyse Schweizer Wirtschaftsdaten.\nProjekthintergrund\nWir suchen ab sofort oder nach Vereinbarung eine:n Full-Stack-Softwareentwickler:in, die oder der selbstständig und lösungsorientiert unsere Umfrage- und Prognoseanwendungen modernisiert und weiterentwickelt. Du übernimmst die technische Verantwortung, von der Anforderungsklärung über Konzeption und Umsetzung bis zu Wartung und Weiterentwicklung. Übergreifende Architekturentscheidungen und Prioritäten stimmst Du mit dem Team ab. Dein Schwerpunkt liegt auf der So"
-  },
-  {
-   "id": "j-f40207e74b",
-   "title": "Junior Software Engineer 80-100% - Schwerpunkt Applikationsbetreuung, Integration und Weiterentwicklung",
-   "employer": "Gericke AG",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "it",
-   "place": "Regensdorf",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/121558ba-bbc7-4523-b468-b0a4231f455d/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/121558ba-bbc7-4523-b468-b0a4231f455d/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-12-08T12:25:41.000Z",
-   "firstSeen": "2026-12-09T09:34:22.230Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 45,
-   "junior": true,
-   "stack": [],
-   "green": [
-    "junior"
-   ],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-3626d936af",
-   "title": "Sachbearbeiter:in Debitorenbuchhaltung",
-   "employer": "Universität Zürich",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "other",
-   "place": "Zürich",
-   "percent": [
-    40,
-    40
-   ],
-   "lang": "en",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/c70774d8-bbcc-4e5d-8b23-4f65e2068230/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/c70774d8-bbcc-4e5d-8b23-4f65e2068230/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-12-08T03:03:08.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 45,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-2b711e9d3a",
-   "title": "Sachbearbeiter*in Repräsentation",
-   "employer": "",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "other",
-   "place": "Zürich",
-   "percent": [
-    60,
-    60
-   ],
-   "lang": "en",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/a2bc128c-ad3f-438b-9fbf-bb681002aebe/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/a2bc128c-ad3f-438b-9fbf-bb681002aebe/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-11-13T18:03:19.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 45,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-c1882b280d",
-   "title": "Sachbearbeiter*in Verkehrslenkung Event",
-   "employer": "Stadt Zürich – Dienstabteilung Verkehr",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "other",
-   "place": "Zürich",
-   "percent": [
-    60,
-    80
-   ],
-   "lang": "en",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/fed0f281-0b10-4bea-9fe2-56301b62f349/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/fed0f281-0b10-4bea-9fe2-56301b62f349/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-11-13T18:03:19.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 45,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
    "id": "j-a9fc14bc94",
    "title": "Applikationsentwickler (m/w) 100%",
    "employer": "yellowshark AG",
@@ -905,116 +584,8 @@
      }
     ]
    },
-   "excerpt": "Unser Kunde sucht eine engagierte Persönlichkeit für die Betreuung und Weiterentwicklung von Softwarelösungen. Die Position bietet die Möglichkeit, in einem modernen Arbeitsumfeld mit Homeoffice-Optionen tätig zu sein. Das Unternehmen legt Wert auf Teamarbeit, Eigeninitiative und eine offene Kommunikationskultur.\nAufgaben\n– Analyse und Umsetzung von Geschäftsprozessen in bestehenden Anwendungen\n– Betreuung und kontinuierliche Weiterentwicklung von Powerbuilder-basierten Softwarelösungen\n– Technischer Support für die Fachbereiche im 2nd und 3rd Level\n– Mitwirkung bei der Optimierung von IT-Prozessen\n– Mitarbeit in einem engagierten IT-Team mit 24 Kolleginnen und Kollegen\n– Durchführung von Systemtests sowie Dokumentation von Änderungen\n– Schulung und Unterstützung der Anwender beim Einsatz der Applikationen\nProfil\n– Abgeschlossene Ausbildung als Applikationsentwickler EFZ oder Abschluss einer IT-Fachhochschule\n– Fundierte Kenntnisse mit C# und SQL\n– Offenheit, sich in Powerbuilder und Powerscript einzuarbeiten\n– Ausgeprägte Fähigkeit, Geschäftsprozesse in Softwarelösungen umzusetzen\n– Sehr gute Deutschkenntnisse\nWissenswertes\n– Arbeitsumgebung auf dem neuesten Stand mit hochwertiger Ausstattung\n– Möglichkeit bis zu zwei Tage pro Woche im Homeoffice zu arbeiten\n– Kollegiales Betriebsklima sowie zeitgemässe Sozial- und Nebenleistungen\n– Vielfältige Weiterbildungsangebote im IT-Sektor\n– Moderne IT-Infrastruktur und neueste Technologien am Arbeitsplatz\n– Mitarbeiterrabatte und Ver"
-  },
-  {
-   "id": "j-5827fae814",
-   "title": "Full Stack Software Engineer – Discovery Services (m/w/d) 80%, Zürich, unbefristet 23.11.2026 | ETH-Bibliothek",
-   "employer": "ETH Zürich",
-   "employerId": "eth-zuerich",
-   "newEmployer": false,
    "track": "it",
-   "place": "Zürich",
-   "percent": [
-    80,
-    80
-   ],
-   "lang": "de",
-   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_JgR4JIaJdkH75PnpI6",
-   "original": true,
-   "sources": [
-    {
-     "kind": "company",
-     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_JgR4JIaJdkH75PnpI6",
-     "seenAt": "2026-12-09T09:56:43.330Z"
-    }
-   ],
-   "postedAt": null,
-   "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-09T09:56:43.330Z",
-   "online": true,
-   "tier": 1,
-   "score": 40,
-   "junior": false,
-   "stack": [
-    "typescript",
-    "docker",
-    "git"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": {
-    "at": "2026-12-03T09:13:42.877Z",
-    "model": "claude-haiku-5-5",
-    "answers": [
-     {
-      "n": 1,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 2,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 3,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 4,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 5,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 6,
-      "answer": "no",
-      "quote": "Technische Lösungen verantworten"
-     },
-     {
-      "n": 7,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 8,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 9,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 10,
-      "answer": "no",
-      "quote": "Wir suchen eine erfahrene und engagierte Persönlichkeit"
-     },
-     {
-      "n": 11,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 12,
-      "answer": "unknown",
-      "quote": ""
-     },
-     {
-      "n": 13,
-      "answer": "unknown",
-      "quote": ""
-     }
-    ]
-   },
-   "excerpt": "chevron_left\nÜbersicht\nFull Stack Software Engineer – Discovery Services (m/w/d)\n80%, Zürich, unbefristet\nprint\nDrucken\nDie  ETH-Bibliothek , fördert Wissen, unterstützt Forschung und Lehre und macht als vertrauenswürdige Institution die Welt von gestern, heute und morgen für dich besser begreifbar. Unser Team Discovery and API Management in der Gruppe Digital Business Solutions entwickelt und betreut die dafür notwendigen Systeme.\nAuf den 1. März 2027 oder nach Vereinbarung suchen wir eine:n Full Stack Software Engineer – Discovery Services (m/w/d) mit einem 80 % Pensum.\nStellenbeschreibung\nWir suchen eine erfahrene und engagierte Persönlichkeit, die in einem kleinen Team technische Verantwortung für zwei zentrale Services übernimmt: das Suchportal «ETH swisscovery» und den Resource Information Bus, die API-Drehscheibe der ETH-Bibliothek.\nDeine Aufgaben\n- Suchportal weiterentwickeln : Du entwickelst ETH-spezifische Komponenten unseres Suchportals mit Angular und TypeScript. Ein Schwerpunkt ist die Einführung der neuen Plattformgeneration Primo Next Discovery Experience (NDE) im Jahr 2027, mit Anpassungen für die Bibliotheks- und Forschungssicht. Du integrierst Hersteller-Releases, koordinierst technische Anpassungen mit dem nationalen Bibliotheksverbund SLSP und betreust bis zur Ablösung im Sommer 2027 die bestehende AngularJS-Lösung.\n- Backend und Schnittstellen gestalten : Du betreibst und erweiterst den Resource Information Bus auf Basis von Node.js und Express. Du entwic"
+   "excerpt": "Unser Kunde sucht eine engagierte Persönlichkeit für die Betreuung und Weiterentwicklung von Softwarelösungen. Die Position bietet die Möglichkeit, in einem modernen Arbeitsumfeld mit Homeoffice-Optionen tätig zu sein. Das Unternehmen legt Wert auf Teamarbeit, Eigeninitiative und eine offene Kommunikationskultur.\nAufgaben\n– Analyse und Umsetzung von Geschäftsprozessen in bestehenden Anwendungen\n– Betreuung und kontinuierliche Weiterentwicklung von Powerbuilder-basierten Softwarelösungen\n– Technischer Support für die Fachbereiche im 2nd und 3rd Level\n– Mitwirkung bei der Optimierung von IT-Prozessen\n– Mitarbeit in einem engagierten IT-Team mit 24 Kolleginnen und Kollegen\n– Durchführung von Systemtests sowie Dokumentation von Änderungen\n– Schulung und Unterstützung der Anwender beim Einsatz der Applikationen\nProfil\n– Abgeschlossene Ausbildung als Applikationsentwickler EFZ oder Abschluss einer IT-Fachhochschule\n– Fundierte Kenntnisse mit C# und SQL\n– Offenheit, sich in Powerbuilder und Powerscript einzuarbeiten\n– Ausgeprägte Fähigkeit, Geschäftsprozesse in Softwarelösungen umzusetzen\n– Sehr gute Deutschkenntnisse\nWissenswertes\n– Arbeitsumgebung auf dem neuesten Stand mit hochwertiger Ausstattung\n– Möglichkeit bis zu zwei Tage pro Woche im Homeoffice zu arbeiten\n– Kollegiales Betriebsklima sowie zeitgemässe Sozial- und Nebenleistungen\n– Vielfältige Weiterbildungsangebote im IT-Sektor\n– Moderne IT-Infrastruktur und neueste Technologien am Arbeitsplatz\n– Mitarbeiterrabatte und Ver"
   },
   {
    "id": "j-17d1c2acfc",
@@ -1124,298 +695,219 @@
    "excerpt": "Salary: CHF 85'000 - 100'000 per year\n\nRequirements:\n- Erfolgreich abgeschlossenes Studium in Informatik oder Wirtschaftsinformatik\n- Erste technische Praxiserfahrung ist ein Plus, sei es durch einen Job oder durch Studienprojekte\n- Du gehst mit Biss an Herausforderungen, die andere lieber liegen lassen\n- Professionelles Auftreten und sehr gute Deutsch- und Englischkenntnisse\n- Bereitschaft, 1 bis 3 Mal pro Woche vor Ort beim Kunden zu arbeiten (Zürich, Bern, Luzern, Basel)\n-\n\nResponsibilities:\n- Du arbeitest in einem Projektteam beim Kunden, gemeinsam mit dessen Mitarbeitenden und weiteren ipt’lern\n- Du entwickelst hands-on individuelle Lösungen rund um Cloud, API Management, Fullstack Applikationen oder Datenplattformen\n- Dabei arbeitest du mit führenden Technologien wie Microsoft Azure, AWS, Confluent oder Databricks\n- Dein erstes ipt-Projekt suchen wir gemeinsam mit dir, passend zu deinen Interessen und Stärken\n-\n\nTechnologies:\n- API\n- AWS\n- Azure\n- Cloud\n- Databricks\n- Fullstack\n- REST\n- Backend\n- Frontend\n- Java\n- Kafka\n- Security\n\nMore:\n\nDu hast gerade dein Studium abgeschlossen und schon zehn Jahre Erfahrung als Senior Engineer? Just kidding. We hire for attitude and train for skills. Du bringst Drive, Freude am Kundenkontakt, ein Herz für Tech und den Kopf für komplexe Probleme mit - den Rest bringen wir dir bei. Wer 'wir' sind? Eine Schweizer IT-Consulting-Firma mit über 270 Mitarbeitenden. Seit 1996 entwickeln wir gemeinsam mit unseren Kunden in der Deutschschweiz "
   },
   {
-   "id": "j-493001f71c",
-   "title": "Kaufmännische Sachbearbeiterin (80 - 100 %)",
-   "employer": "ELPAG Elektrotechnik AG",
+   "id": "j-621431f38f",
+   "title": "Junior .NET Engineer",
+   "employer": "Elca informatique SA",
    "employerId": null,
    "newEmployer": true,
-   "track": "other",
-   "place": "Winterthur",
+   "track": "it",
+   "place": "Zurich",
    "percent": [
-    80,
+    100,
     100
    ],
    "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/afa17d7f-6787-4f9e-a649-3e0942b99b39/",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/12349cb2-b736-41fa-bf83-dc1588c16261/",
    "original": false,
    "sources": [
     {
      "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/afa17d7f-6787-4f9e-a649-3e0942b99b39/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-12-04T12:33:17.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 40,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-43f109feda",
-   "title": "Sachbearbeiter Finanz- und Rechnungswesen 80-100% (a) temporär, Zürich Nord",
-   "employer": "Freestar-People AG",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "other",
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/08157acd-bc10-476a-98a2-58e8cbff1b2b/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/08157acd-bc10-476a-98a2-58e8cbff1b2b/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-11-18T17:33:26.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 40,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-578aa6e827",
-   "title": "Sachbearbeiter:in Projektadministration - Bau & Immobilien 80 - 100% (all genders)",
-   "employer": "Swiss Prime Site Management AG",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "other",
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "en",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/f9521fd7-62e7-43da-afa8-7c92f1315ba1/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/f9521fd7-62e7-43da-afa8-7c92f1315ba1/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-11-23T13:12:58.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 40,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-5aefe8c279",
-   "title": "Sachbearbeiter:in Zentrale Dienste",
-   "employer": "BEP Baugenossenschaft des eidgenössischen Personals",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "other",
-   "place": "Zürich",
-   "percent": [
-    70,
-    80
-   ],
-   "lang": "en",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/e5105f61-4619-46b0-ad54-942e8b803478/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/e5105f61-4619-46b0-ad54-942e8b803478/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-12-01T13:37:56.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 40,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-4f458cec6d",
-   "title": "Sachbearbeiter/in Bauamt 80 – 100 %",
-   "employer": "Stadt Dietikon",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "other",
-   "place": "Dietikon",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "en",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/8fafdb0c-d9a3-4112-b0c0-5c00569cacb6/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/8fafdb0c-d9a3-4112-b0c0-5c00569cacb6/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-11-25T11:54:00.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 40,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-3430bd0717",
-   "title": "Sachbearbeiter/in mit Entwicklungsmöglichkeit zum/zur Mandatsleiter:in 80% - 100%",
-   "employer": "Graf Treuhand AG",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "other",
-   "place": "Uster",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "en",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/b4c23242-5ff6-4307-b372-06855e297d90/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/b4c23242-5ff6-4307-b372-06855e297d90/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-11-26T09:03:21.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 40,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-172d09926c",
-   "title": "Sachbearbeiter/-in Persönliche Ausrüstung Retablierung",
-   "employer": "Schweizer Armee - Logistikbasis der Armee LBA",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "other",
-   "place": "Hinwil",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://jobs.admin.ch/offene-stellen/sachbearbeiter-in-persoenliche-ausruestung-retablierung/0721999f-7b78-48c0-8666-16eb01984e4c",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsadmin",
-     "url": "https://jobs.admin.ch/offene-stellen/sachbearbeiter-in-persoenliche-ausruestung-retablierung/0721999f-7b78-48c0-8666-16eb01984e4c",
-     "seenAt": "2026-12-09T10:00:00.934Z"
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/12349cb2-b736-41fa-bf83-dc1588c16261/",
+     "seenAt": "2026-10-05T09:00:00.788Z"
     },
     {
      "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/6de8b175-21bd-4333-b3df-a1bff1bb9c2e/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/42e11be1-9d62-44c1-86b4-05ecccf26582/",
+     "seenAt": "2026-10-15T09:00:01.108Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/51195d99-d493-46c6-bd67-534225dd3332/",
+     "seenAt": "2026-10-19T09:00:01.119Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/d0fb8366-10a6-4171-8cef-400336a5f074/",
+     "seenAt": "2026-10-21T09:00:00.618Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/80e2a468-d01d-4471-a939-5b94c425c96b/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
     }
    ],
-   "postedAt": "2026-11-08T23:00:00.000Z",
-   "firstSeen": "2026-12-09T09:56:43.330Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "postedAt": "2026-05-28T07:40:49.000Z",
+   "firstSeen": "2026-09-28T12:27:53.283Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
    "online": true,
    "tier": null,
-   "score": 38,
+   "score": 40,
    "junior": true,
-   "stack": [],
+   "stack": [
+    ".net"
+   ],
    "green": [
-    "selbständig"
+    "junior"
    ],
-   "red": [
-    "kundenkontakt"
-   ],
+   "red": [],
    "assessment": null,
-   "excerpt": "Aufgaben\n- Instandhaltungsarbeiten an Armeematerial und Textilien vornehmen\n- Die Neuausrüstung der Rekruten und Kaderschulen mit Armeetextilien und Armeematerial verantworten\n- Textilien austauschen sowie Verantwortung für die Retablierung der Mannschafts- und Offizierausrüstungen übernehmen\n- Angehörige der Armee am Schalter bezüglich Abgabe, Rücknahme, Umtausch und Umrüstung von Armeetextilien kundenorientiert bedienen\n- Truppen mit Verbrauchsmaterial versorgen\n\nAnforderungen\n- Abgeschlossene Berufslehre als Detailhandelsfachmann/-frau EFZ im technischen oder handwerklichen Bereich\n- Physisch und körperlich belastbar sowie speditive und selbständige Arbeitsweise\n- Führerausweis der Kategorien B und Staplerausweis von Vorteil\n- Dienstleistungsorientierte Arbeitsweise im Kundenkontakt/Kundenberatung\n- Mündliche und schriftliche Kenntnisse in einer zweiten Amtssprache von Vorteil\n\nArbeitgeber\nDie Logistikbasis der Schweizer Armee (LBA) ist für die Truppe da. Sie erbringt sämtliche logistische Leistungen für die Schweizer Armee und bewirtschaftet mit ihren rund 3'500 Mitarbeitenden und 12'000 Milizangehörigen das Material, die Systeme und die Infrastrukturen der Schweizer Armee. Ob in der Werkstatt oder im Büro, ob drinnen oder draussen: Die LBA bietet schweizweit ein breites Spektrum an Arbeitsplätzen. Bei uns ist für alle etwas dabei.\n\nDie Schweizer Armee beschäftigt über 9'000 Mitarbeitende in vier militärischen und rund 200 zivilen Berufen – und dies an 110 Standorten schw"
+   "excerpt": "Wir suchen eine(n) Junior .NET Engineer zur Verstärkung unseres Teams."
   },
   {
-   "id": "j-0837e563cd",
-   "title": "Applikationsentwickler:in 50–60%",
-   "employer": "Bottstone (Schweiz) AG",
+   "id": "j-0b08fe373f",
+   "title": "Junior Java Engineer",
+   "employer": "Elca informatique SA",
    "employerId": null,
    "newEmployer": true,
-   "place": "Zürich",
+   "track": "it",
+   "place": "Zurich",
    "percent": [
-    50,
-    60
+    100,
+    100
    ],
    "lang": "de",
-   "url": "https://ictjobs.ch/software-entwicklung/applikationsentwicklerin/?pg=3",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/771b6597-48f9-4ff3-a191-28a8061b2530/",
    "original": false,
    "sources": [
     {
-     "kind": "manual",
-     "url": "https://ictjobs.ch/software-entwicklung/applikationsentwicklerin/?pg=3",
-     "seenAt": "2026-12-05T17:19:35.694Z"
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/771b6597-48f9-4ff3-a191-28a8061b2530/",
+     "seenAt": "2026-10-15T09:00:01.108Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/94d06808-e44a-4d3c-abb4-3a00de69f0fb/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
     }
    ],
-   "postedAt": "2026-11-19T00:00:00.000Z",
-   "firstSeen": "2026-12-05T17:19:35.694Z",
-   "lastSeen": "2026-12-05T17:19:35.694Z",
+   "postedAt": "2026-05-12T07:39:53.000Z",
+   "firstSeen": "2026-09-28T12:27:53.283Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
    "online": true,
    "tier": null,
-   "score": 35,
+   "score": 40,
    "junior": true,
    "stack": [
-    "c#"
+    "java"
    ],
    "green": [
-    "applikationsentwicklung"
+    "junior"
    ],
-   "red": [
-    "ansprechperson für"
-   ],
+   "red": [],
    "assessment": null,
-   "excerpt": "Du entwickelst gerne saubere Schnittstellen, behältst auch bei komplexen Systemlandschaften den Überblick und hast Freude am direkten Kundenkontakt? Dann bist du bei uns genau richtig!\nBottstone ist ein junges, dynamisches Cloud-Software-Unternehmen mit Hauptsitz in Hünenberg und Büros in Baden, Zürich und Mailand. Als zertifizierter Partner der SaaS-Lösung PQFORCE (www.pqforce.com) vereinen wir ein Team aus hochqualifizierten Software-Ingenieur:innen und Berater:innen. PQFORCE ist längst über die Schweiz hinaus international unterwegs und spricht mit einem flexiblen Abo-Modell auch kleinere, aufstrebende Unternehmen an – wir wachsen also mit.Deine Aufgaben:\n\nDu entwickelst und betreust Schnittstellen zwischen den Systemen unserer Kunden und PQFORCE.\nDu stellst Stabilität, Performance und Sicherheit dieser Lösungen sicher.\nDu bist zentrale Ansprechperson für unsere Kunden rund um PQFORCE-Integrationen und arbeitest eng mit deren Applikations- und IT-Verantwortlichen zusammen.\nDu entwickelst bestehende Applikationen im Bereich Schnittstellen- und Datenmanagement weiter.\nDu dokumentierst und testest deine Lösungen sorgfältig\n\nDein Profil:\n\nAbgeschlossene Ausbildung als Informatiker:in Applikationsentwicklung EFZ und erste Berufserfahrung\nFundierte Kenntnisse in C# und sicherer Umgang mit Visual Studio\nErfahrung mit Schnittstellentechnologien wie REST, SOAP, JSON oder XML\nEin grosses Plus: Erfahrung mit PHP, JavaScript, HTML, CSS und Tools wie WebStorm\nSelbstständige, lösungsori"
+   "excerpt": "Wir suchen eine(n) Junior Java Engineer zur Verstärkung unseres Teams."
+  },
+  {
+   "id": "j-d38af50855",
+   "title": "Full-Stack Softwareentwickler:in (m/w/d) 80%-100%, Zürich, unbefristet 07.12.2026 | KOF Institut",
+   "employer": "ETH Zürich",
+   "employerId": "eth-zuerich",
+   "newEmployer": false,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
+   "original": true,
+   "sources": [
+    {
+     "kind": "company",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc",
+     "seenAt": "2026-12-09T09:56:43.330Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
+   "online": true,
+   "tier": 1,
+   "score": 35,
+   "junior": false,
+   "stack": [
+    "react",
+    "docker",
+    "git"
+   ],
+   "green": [
+    "weiterbildung",
+    "im team"
+   ],
+   "red": [],
+   "assessment": {
+    "at": "2026-12-09T09:37:03.269Z",
+    "model": "claude-haiku-5-5",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 2,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 3,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 4,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 5,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 6,
+      "answer": "no",
+      "quote": "Du übernimmst die technische Verantwortung"
+     },
+     {
+      "n": 7,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 8,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 9,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 10,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 11,
+      "answer": "no",
+      "quote": "Unbefristete Anstellung mit 80–100 %"
+     },
+     {
+      "n": 12,
+      "answer": "yes",
+      "quote": "Umfangreiche interne Weiterbildungsmöglichkeiten unterstützen Dich in Deiner fachlichen und persönlichen Entwicklung."
+     },
+     {
+      "n": 13,
+      "answer": "unknown",
+      "quote": ""
+     }
+    ]
+   },
+   "excerpt": "chevron_left\nÜbersicht\nFull-Stack Softwareentwickler:in (m/w/d)\n80%-100%, Zürich, unbefristet\nprint\nDrucken\nDie ETH Zürich ist eine der weltweit führenden technisch-naturwissenschaftlichen Hochschulen und bietet spannende Arbeitsplätze in Lehre, Forschung und unterstützenden Funktionen. Das KOF Institut (Departement D-MTEC) an der ETH Zürich – ist das führende akademische Institut der Schweiz für angewandte Wirtschaftsforschung in der Schweiz. Das KOF verbindet unabhängige, politikrelevante Forschung mit regelmässigen Konjunkturumfragen, Wirtschaftsanalysen und Prognosen. Es bietet ein kooperatives Forschungsumfeld, in dem sich akademische Forschung und angewandte Wirtschaftswissenschaft gegenseitig bereichern.\nUnser kleines, spezialisiertes IT-Team ist direkt in die KOF eingebettet. Im Fachbereich «Digitale Systeme und Transformation» entwickeln und betreiben wir massgeschneiderte Anwendungen und Dateninfrastrukturen. Sie bilden die Grundlage für die Erhebung und Analyse Schweizer Wirtschaftsdaten.\nProjekthintergrund\nWir suchen ab sofort oder nach Vereinbarung eine:n Full-Stack-Softwareentwickler:in, die oder der selbstständig und lösungsorientiert unsere Umfrage- und Prognoseanwendungen modernisiert und weiterentwickelt. Du übernimmst die technische Verantwortung, von der Anforderungsklärung über Konzeption und Umsetzung bis zu Wartung und Weiterentwicklung. Übergreifende Architekturentscheidungen und Prioritäten stimmst Du mit dem Team ab. Dein Schwerpunkt liegt auf der So"
   },
   {
    "id": "j-5cd08afc1b",
@@ -1448,48 +940,747 @@
    ],
    "red": [],
    "assessment": null,
+   "track": "it",
    "excerpt": ""
   },
   {
-   "id": "j-f9dcd9fb5f",
-   "title": "Full-Stack Developer (PHP/Laravel & React), 80 - 100 % (m/w/d)",
-   "employer": "Konova AG",
+   "id": "j-f40207e74b",
+   "title": "Junior Software Engineer 80-100% - Schwerpunkt Applikationsbetreuung, Integration und Weiterentwicklung",
+   "employer": "Gericke AG",
    "employerId": null,
    "newEmployer": true,
-   "place": "Zug",
+   "track": "it",
+   "place": "Regensdorf",
    "percent": [
     80,
     100
    ],
    "lang": "de",
-   "url": "https://swissdevjobs.ch/jobs/Konova-AG-Full-Stack-Developer-PHPLaravel--React-80---100--mwd",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/121558ba-bbc7-4523-b468-b0a4231f455d/",
    "original": false,
    "sources": [
     {
-     "kind": "swissdevjobs",
-     "url": "https://swissdevjobs.ch/jobs/Konova-AG-Full-Stack-Developer-PHPLaravel--React-80---100--mwd",
-     "seenAt": "2026-12-05T16:45:29.702Z"
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/121558ba-bbc7-4523-b468-b0a4231f455d/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
     }
    ],
-   "postedAt": "2026-11-15T23:00:00.000Z",
-   "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
-   "online": false,
+   "postedAt": "2026-12-08T12:25:41.000Z",
+   "firstSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
    "tier": null,
-   "score": 30,
-   "junior": false,
-   "stack": [
-    "typescript",
-    "react",
-    "docker",
-    "git"
-   ],
+   "score": 35,
+   "junior": true,
+   "stack": [],
    "green": [
-    "code review"
+    "junior"
    ],
    "red": [],
    "assessment": null,
-   "excerpt": "Salary: CHF 85'000 - 120'000 per year\n\nRequirements:\n- Mindestens 3 Jahre Erfahrung in der professionellen Softwareentwicklung, idealerweise im Full-Stack-Bereich\n- Fundierte praktische Erfahrung mit PHP und React in produktiven Anwendungen\n- Gute Kenntnisse in Laravel oder einem vergleichbaren PHP-Framework\n- Sicherer Umgang mit JavaScript, REST-APIs und relationalen Datenbanken\n- Erfahrung mit automatisierten Tests, Git, Docker und CI/CD-Prozessen\n- Verständnis für saubere Softwarearchitektur, wartbaren Code und sicherheitsbewusste Entwicklung\n- Interesse daran, KI-gestützte Tools sinnvoll und verantwortungsbewusst im Entwicklungsalltag einzusetzen\n- Selbstständige, lösungsorientierte und kommunikative Arbeitsweise sowie Freude an der Zusammenarbeit in einem kleinen Team\n- Gute Deutschkenntnisse und Wohnsitz in der Schweiz\n\nResponsibilities:\n- Konzeption, Entwicklung und Weiterentwicklung unserer SaaS-Plattform mit PHP/Laravel und React\n- Umsetzung innovativer Funktionen, beispielsweise KI-Integrationen, Online-Kollaboration und intelligente Datenauswertung\n- Mitarbeit bei technischen Entscheidungen und der Spezifikation neuer Features in enger Zusammenarbeit mit den Produktverantwortlichen\n- Entwicklung und Optimierung von REST-APIs, Datenbankmodellen und Geschäftslogik\n- Entwicklung benutzerfreundlicher, performanter und wartbarer Benutzeroberflächen mit React\n- Sicherheitsbewusste Entwicklung, gegenseitige Code Reviews sowie Schreiben und Pflegen automatisierter Tests\n- "
+   "excerpt": ""
+  },
+  {
+   "id": "j-9877b03a52",
+   "title": "Administration 60%: Ruhepol mit Überblick gesucht",
+   "employer": "TEAMGOLD AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Wallisellen",
+   "percent": [
+    60,
+    60
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/4af629a8-20e1-4e69-8eee-46657c4b972a/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/4af629a8-20e1-4e69-8eee-46657c4b972a/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-04T08:33:15.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-a931db5a50",
+   "title": "Assistent:in Backoffice Mandatsleitung Bewirtschaftung",
+   "employer": "Equans Switzerland Facility Management AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Schlieren",
+   "percent": [
+    40,
+    60
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/36de7310-80f2-4835-b2e2-ec883eeb2a69/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/36de7310-80f2-4835-b2e2-ec883eeb2a69/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-10T15:33:21.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-9be3fa4723",
+   "title": "H&S Officer / Spezialist*in Arbeitssicherheit & Gesundheitsschutz 100%",
+   "employer": "ORS SERVICE AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/b9f82e14-b23c-4f8f-ac9e-35c3f6a5fae2/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/b9f82e14-b23c-4f8f-ac9e-35c3f6a5fae2/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/a9e51623-7359-4a28-9a95-45b95b6c51c4/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-16T19:02:33.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-493001f71c",
+   "title": "Kaufmännische Sachbearbeiterin (80 - 100 %)",
+   "employer": "ELPAG Elektrotechnik AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Winterthur",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/afa17d7f-6787-4f9e-a649-3e0942b99b39/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/afa17d7f-6787-4f9e-a649-3e0942b99b39/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-04T12:33:17.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-16c1110da1",
+   "title": "Mitarbeiter:in Qualitätskontrolle und -Sicherung QK/QS",
+   "employer": "Frike Chemicals AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Wetzikon",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/284ad39d-3399-42ff-9252-b21c0ef64759/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/284ad39d-3399-42ff-9252-b21c0ef64759/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-20T10:32:00.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-bd85e35218",
+   "title": "Operator/in Reinraum",
+   "employer": "Workmanagement AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/ee20d998-fc58-4fb0-a368-238f548aafe9/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/ee20d998-fc58-4fb0-a368-238f548aafe9/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-09T09:33:08.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-143f93a749",
+   "title": "Qualitätsprüfer temporär 100% (w/m/d)",
+   "employer": "Burckhardt Compression AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Winterthur",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/0c36c00a-2728-4d0c-95b7-4bfcaad1fa16/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/0c36c00a-2728-4d0c-95b7-4bfcaad1fa16/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-04T14:29:54.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-9c2c055ff7",
+   "title": "Quality Assurance Associate (m/f/d)",
+   "employer": "Hays",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Solothurn",
+   "percent": null,
+   "lang": "de",
+   "url": "https://ch.talent.com/view?id=638681314409844472",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://ch.talent.com/view?id=638681314409844472",
+     "seenAt": "2026-12-06T10:23:21.820Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-06T10:23:21.820Z",
+   "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "track": "other",
+   "excerpt": ""
+  },
+  {
+   "id": "j-f40306c74e",
+   "title": "Sachbearbeiter (m/w/d) 100%, ab Februar 2027 bis 31.05.2027",
+   "employer": "Job Solution AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/ed7c3ebf-d9c4-41e1-b9fa-3cc52f57af8a/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/ed7c3ebf-d9c4-41e1-b9fa-3cc52f57af8a/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-07T06:03:08.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-c70e8b6000",
+   "title": "Sachbearbeiter Administration (m/w/d)",
+   "employer": "Walo Bertschinger AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Dietikon",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/625e462c-9ac5-40cc-91e0-aa44b150d13a/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/625e462c-9ac5-40cc-91e0-aa44b150d13a/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-23T07:03:13.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-43f109feda",
+   "title": "Sachbearbeiter Finanz- und Rechnungswesen 80-100% (a) temporär, Zürich Nord",
+   "employer": "Freestar-People AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/08157acd-bc10-476a-98a2-58e8cbff1b2b/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/08157acd-bc10-476a-98a2-58e8cbff1b2b/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-18T17:33:26.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-788d927666",
+   "title": "Sachbearbeiter, Datenrecherche & Qualitätssicherung (Banking)",
+   "employer": "Interim Legal AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/5d5259a3-2192-4308-ba2d-272718c272b6/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/5d5259a3-2192-4308-ba2d-272718c272b6/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-18T08:46:21.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-3626d936af",
+   "title": "Sachbearbeiter:in Debitorenbuchhaltung",
+   "employer": "Universität Zürich",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    40,
+    40
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/c70774d8-bbcc-4e5d-8b23-4f65e2068230/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/c70774d8-bbcc-4e5d-8b23-4f65e2068230/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-08T03:03:08.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-578aa6e827",
+   "title": "Sachbearbeiter:in Projektadministration - Bau & Immobilien 80 - 100% (all genders)",
+   "employer": "Swiss Prime Site Management AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/f9521fd7-62e7-43da-afa8-7c92f1315ba1/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/f9521fd7-62e7-43da-afa8-7c92f1315ba1/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-23T13:12:58.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-5aefe8c279",
+   "title": "Sachbearbeiter:in Zentrale Dienste",
+   "employer": "BEP Baugenossenschaft des eidgenössischen Personals",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    70,
+    80
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/e5105f61-4619-46b0-ad54-942e8b803478/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/e5105f61-4619-46b0-ad54-942e8b803478/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-01T13:37:56.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-b4e98c6394",
+   "title": "Sachbearbeiter*in Consumer Finance 100% (Bank)",
+   "employer": "Asanti AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/2377e0e5-c823-4c97-b174-e7cb6bfef741/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/2377e0e5-c823-4c97-b174-e7cb6bfef741/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-10-29T13:03:50.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-2b711e9d3a",
+   "title": "Sachbearbeiter*in Repräsentation",
+   "employer": "",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    60,
+    60
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/a2bc128c-ad3f-438b-9fbf-bb681002aebe/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/a2bc128c-ad3f-438b-9fbf-bb681002aebe/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-13T18:03:19.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-c1882b280d",
+   "title": "Sachbearbeiter*in Verkehrslenkung Event",
+   "employer": "Stadt Zürich – Dienstabteilung Verkehr",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Zürich",
+   "percent": [
+    60,
+    80
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/fed0f281-0b10-4bea-9fe2-56301b62f349/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/fed0f281-0b10-4bea-9fe2-56301b62f349/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-13T18:03:19.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-4f458cec6d",
+   "title": "Sachbearbeiter/in Bauamt 80 – 100 %",
+   "employer": "Stadt Dietikon",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Dietikon",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/8fafdb0c-d9a3-4112-b0c0-5c00569cacb6/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/8fafdb0c-d9a3-4112-b0c0-5c00569cacb6/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-25T11:54:00.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-3430bd0717",
+   "title": "Sachbearbeiter/in mit Entwicklungsmöglichkeit zum/zur Mandatsleiter:in 80% - 100%",
+   "employer": "Graf Treuhand AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Uster",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/b4c23242-5ff6-4307-b372-06855e297d90/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/b4c23242-5ff6-4307-b372-06855e297d90/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-26T09:03:21.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 30,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
   },
   {
    "id": "j-5e9a416031",
@@ -1530,44 +1721,6 @@
    "excerpt": "Standort: Belgrade\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nThe Role\nZühlke is building its AI Factory: a production line for software in which AI agents turn an approved requirement into a verified change. People set the target, agents do the work, people assure the result. No agent approves, merges or deploys. Every quality gate produces evidence, and a named person decides.\nAs an Agentic Software Engineer you join the core team that builds this system, takes it into client projects and pushes it to production. You own the outcome: what you build is used by client teams and delivers the value it was built for. You design "
   },
   {
-   "id": "j-500f66bf9a",
-   "title": "Java Fullstack Engineer",
-   "employer": "Zühlke",
-   "employerId": "zuehlke",
-   "newEmployer": false,
-   "place": "Schlieren",
-   "percent": null,
-   "lang": "en",
-   "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Java-Fullstack-Engineer_JR100937",
-   "original": true,
-   "sources": [
-    {
-     "kind": "company",
-     "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Java-Fullstack-Engineer_JR100937",
-     "seenAt": "2026-12-07T09:12:17.039Z"
-    }
-   ],
-   "postedAt": "2026-09-28T00:00:00.000Z",
-   "firstSeen": "2026-09-28T13:22:29.547Z",
-   "lastSeen": "2026-12-07T09:12:17.039Z",
-   "online": false,
-   "tier": 2,
-   "score": 28,
-   "junior": false,
-   "stack": [
-    "java",
-    "spring boot",
-    "spring",
-    "typescript",
-    "react",
-    "azure"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Standort: Schlieren\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nJob Description\nImportant: To ensure a smooth review process, please submit all application documents (CV, cover letter) in English only .\n\nThe role\nAs part of a team, you will design & implement versatile customer projects in the web and enterprise environment that are tailored to customer needs using modern, agile project methods.\nHow you’ll make impact\n- Collaborate closely with customers to understand their business and translate requirements into high quality software. Expect to visit our customers around 2-3 times per week.\n- Engage with developers on your t"
-  },
-  {
    "id": "j-aea6a48ca2",
    "title": "React Frontend Engineer",
    "employer": "Zühlke",
@@ -1604,6 +1757,91 @@
    "red": [],
    "assessment": null,
    "excerpt": "Standort: Sofia\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nAbout the Role\nWe are looking for a skilled and motivated Frontend Developer to join our development team. In this role, you will be responsible for building modern, high-performance web applications using React and Next.js , with a strong focus on clean architecture, usability, and maintainability.\n\nResponsibilities\n- Develop and maintain frontend applications using React and Next.js\n- Write clean, well-structured, and type-safe code using TypeScript\n- Implement responsive and accessible user interfaces with MUI (Material UI)\n- Collaborate with designers to translate"
+  },
+  {
+   "id": "j-172d09926c",
+   "title": "Sachbearbeiter/-in Persönliche Ausrüstung Retablierung",
+   "employer": "Schweizer Armee - Logistikbasis der Armee LBA",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "other",
+   "place": "Hinwil",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://jobs.admin.ch/offene-stellen/sachbearbeiter-in-persoenliche-ausruestung-retablierung/0721999f-7b78-48c0-8666-16eb01984e4c",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsadmin",
+     "url": "https://jobs.admin.ch/offene-stellen/sachbearbeiter-in-persoenliche-ausruestung-retablierung/0721999f-7b78-48c0-8666-16eb01984e4c",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/6de8b175-21bd-4333-b3df-a1bff1bb9c2e/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-08T23:00:00.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 28,
+   "junior": true,
+   "stack": [],
+   "green": [
+    "selbständig"
+   ],
+   "red": [
+    "kundenkontakt"
+   ],
+   "assessment": null,
+   "excerpt": "Aufgaben\n- Instandhaltungsarbeiten an Armeematerial und Textilien vornehmen\n- Die Neuausrüstung der Rekruten und Kaderschulen mit Armeetextilien und Armeematerial verantworten\n- Textilien austauschen sowie Verantwortung für die Retablierung der Mannschafts- und Offizierausrüstungen übernehmen\n- Angehörige der Armee am Schalter bezüglich Abgabe, Rücknahme, Umtausch und Umrüstung von Armeetextilien kundenorientiert bedienen\n- Truppen mit Verbrauchsmaterial versorgen\n\nAnforderungen\n- Abgeschlossene Berufslehre als Detailhandelsfachmann/-frau EFZ im technischen oder handwerklichen Bereich\n- Physisch und körperlich belastbar sowie speditive und selbständige Arbeitsweise\n- Führerausweis der Kategorien B und Staplerausweis von Vorteil\n- Dienstleistungsorientierte Arbeitsweise im Kundenkontakt/Kundenberatung\n- Mündliche und schriftliche Kenntnisse in einer zweiten Amtssprache von Vorteil\n\nArbeitgeber\nDie Logistikbasis der Schweizer Armee (LBA) ist für die Truppe da. Sie erbringt sämtliche logistische Leistungen für die Schweizer Armee und bewirtschaftet mit ihren rund 3'500 Mitarbeitenden und 12'000 Milizangehörigen das Material, die Systeme und die Infrastrukturen der Schweizer Armee. Ob in der Werkstatt oder im Büro, ob drinnen oder draussen: Die LBA bietet schweizweit ein breites Spektrum an Arbeitsplätzen. Bei uns ist für alle etwas dabei.\n\nDie Schweizer Armee beschäftigt über 9'000 Mitarbeitende in vier militärischen und rund 200 zivilen Berufen – und dies an 110 Standorten schw"
+  },
+  {
+   "id": "j-0837e563cd",
+   "title": "Applikationsentwickler:in 50–60%",
+   "employer": "Bottstone (Schweiz) AG",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    50,
+    60
+   ],
+   "lang": "de",
+   "url": "https://ictjobs.ch/software-entwicklung/applikationsentwicklerin/?pg=3",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://ictjobs.ch/software-entwicklung/applikationsentwicklerin/?pg=3",
+     "seenAt": "2026-12-05T17:19:35.694Z"
+    }
+   ],
+   "postedAt": "2026-11-19T00:00:00.000Z",
+   "firstSeen": "2026-12-05T17:19:35.694Z",
+   "lastSeen": "2026-12-05T17:19:35.694Z",
+   "online": true,
+   "tier": null,
+   "score": 25,
+   "junior": true,
+   "stack": [
+    "c#"
+   ],
+   "green": [
+    "applikationsentwicklung"
+   ],
+   "red": [
+    "ansprechperson für"
+   ],
+   "assessment": null,
+   "track": "it",
+   "excerpt": "Du entwickelst gerne saubere Schnittstellen, behältst auch bei komplexen Systemlandschaften den Überblick und hast Freude am direkten Kundenkontakt? Dann bist du bei uns genau richtig!\nBottstone ist ein junges, dynamisches Cloud-Software-Unternehmen mit Hauptsitz in Hünenberg und Büros in Baden, Zürich und Mailand. Als zertifizierter Partner der SaaS-Lösung PQFORCE (www.pqforce.com) vereinen wir ein Team aus hochqualifizierten Software-Ingenieur:innen und Berater:innen. PQFORCE ist längst über die Schweiz hinaus international unterwegs und spricht mit einem flexiblen Abo-Modell auch kleinere, aufstrebende Unternehmen an – wir wachsen also mit.Deine Aufgaben:\n\nDu entwickelst und betreust Schnittstellen zwischen den Systemen unserer Kunden und PQFORCE.\nDu stellst Stabilität, Performance und Sicherheit dieser Lösungen sicher.\nDu bist zentrale Ansprechperson für unsere Kunden rund um PQFORCE-Integrationen und arbeitest eng mit deren Applikations- und IT-Verantwortlichen zusammen.\nDu entwickelst bestehende Applikationen im Bereich Schnittstellen- und Datenmanagement weiter.\nDu dokumentierst und testest deine Lösungen sorgfältig\n\nDein Profil:\n\nAbgeschlossene Ausbildung als Informatiker:in Applikationsentwicklung EFZ und erste Berufserfahrung\nFundierte Kenntnisse in C# und sicherer Umgang mit Visual Studio\nErfahrung mit Schnittstellentechnologien wie REST, SOAP, JSON oder XML\nEin grosses Plus: Erfahrung mit PHP, JavaScript, HTML, CSS und Tools wie WebStorm\nSelbstständige, lösungsori"
   },
   {
    "id": "j-37ea9397de",
@@ -1647,44 +1885,6 @@
    "excerpt": "Salary: CHF 100'000 - 120'000 per year\n\nRequirements:\n- Fundierte Erfahrung in Java/Kotlin (optional gerne auch Python)\n- Umfassende Erfahrung mit Spring (Boot) oder JEE\n- Umfassende Erfahrung mit Kafka Streams (und optional Flink)\n- Kenntnisse in Kubernetes/OpenShift + Docker und Cloud-Plattformen (AWS, Azure, GCP)\n- Praxiserfahrung mit CI/CD-Tools insbesondere GitLab (alternativ GitHub, Jenkins, AWS CodeBuild/CodePipeline, Azure DevOps)\n- Grundlagen der Softwarearchitektur und Clean Code\n-\n\nResponsibilities:\n- Konzeption und Entwicklung skalierbarer, cloud-nativer Anwendungen\n- Umsetzung von Data-streaming Applikationen unter Verwendung von Kafka (Streams) und Apache Flink\n- Implementierung von CI/CD-Pipelines und DevOps-Praktiken\n- Entwurf und Umsetzung von Software-Architekturen\n- Containerisierung bestehender und neuer Anwendungen\n- Enge Zusammenarbeit mit unseren Kunden zur Erarbeitung technischer Lösungen\n- Mitarbeit bei der Einführung und Integration von KI-Technologien in bestehende Systeme\n- Kontinuierliche Weiterentwicklung unserer internen Standards und Best Practices\n\nTechnologies:\n- AI\n- AWS\n- ArgoCD\n- Azure\n- CI/CD\n- Cloud\n- DevOps\n- Docker\n- Flink\n- GCP\n- Git\n- GitHub\n- GitLab\n- GitOps\n- IoT\n- Java\n- Jenkins\n- Kafka\n- Kotlin\n- Kubernetes\n- OpenShift\n- Python\n- Spring\n- Java EE\n- Podman\n- Spring Boot\n\nMore:\n\nPosition: Cloud Software Engineer\nOrt: Homeoffice ist grundsätzlich möglich, je nach Projekt kommt es zu Kundenterminen oder kundenseitigen Anwesenheitspfl"
   },
   {
-   "id": "j-e7af5abdc8",
-   "title": "DevOps // Cloud Software Engineer (50-100%)",
-   "employer": "Scalera AG",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Zürich",
-   "percent": [
-    50,
-    100
-   ],
-   "lang": "en",
-   "url": "https://swissdevjobs.ch/jobs/Scalera-AG-DevOps--Cloud-Software-Engineer-50-100",
-   "original": false,
-   "sources": [
-    {
-     "kind": "swissdevjobs",
-     "url": "https://swissdevjobs.ch/jobs/Scalera-AG-DevOps--Cloud-Software-Engineer-50-100",
-     "seenAt": "2026-12-07T09:10:35.685Z"
-    }
-   ],
-   "postedAt": "2026-08-28T11:46:17.000Z",
-   "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
-   "online": false,
-   "tier": null,
-   "score": 25,
-   "junior": false,
-   "stack": [
-    "postgresql",
-    "docker",
-    "azure"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Salary: CHF 90'000 - 120'000 per year\n\nRequirements:\n- To excel in this role, the ideal candidate should possess:\n- A minimum of four years of hands-on experience in DevOps and/or software engineering, especially in a complex and technical professional setting.\n- At least three years of experience with major public cloud services, particularly Google Cloud. (Other Clouds e.g. Azure, AWS are a plus.)\n- Expertise in Docker, Terraform, and Linux environments.\n- Familiarity with Python, particularly object-oriented programming, and preferably with Django web frameworks.\n- Proven track record in developing and maintaining automation tools for deployment, monitoring, and operational tasks.\n- Comprehensive knowledge of infrastructure as code principles, along with best practices in continuous integration and continuous deployment (CI/CD).\n- Demonstrated experience in formulating and executing disaster recovery strategies and performing system backups.\n- Capability in designing cloud-based systems that are highly available and fault-tolerant, utilizing tools such as load balancers, auto-scaling, and data replication services.\n- Expertise in setting up monitoring, logging, and alerting systems to ensure high operational standards.\n- A solid grasp of networking principles, database technologies, web technologies, and cybersecurity aspects.\n- Expertise in CI/CD and GitOps platforms, such as Github.\n- Direct involvement with agile development processes and a strong foundation in DevOps c"
-  },
-  {
    "id": "j-23588824d0",
    "title": "Full-Stack Software Engineer",
    "employer": "riok GmbH",
@@ -1724,31 +1924,29 @@
    "excerpt": "Salary: CHF 60'000 - 100'000 per year\n\nRequirements:\n- Erfahrung in der Entwicklung von Anwendungen im Frontend und Backend.\n- Ein Gespür für Design, Layout und Interaktion sowie der Wunsch, unstimmige Benutzeroberflächen zu verbessern.\n- Freude daran, selbstständig zu lernen, sich in neue Themen einzuarbeiten und Lösungen zu finden.\n- Eigeninitiative und Verlässlichkeit: dranbleiben, nachfragen und offen kommunizieren.\n- Sehr gute Deutschkenntnisse für den Austausch im Team und mit Kunden.\n\nResponsibilities:\n- Anwendungen im Frontend und Backend mit Technologien wie .NET, Angular oder React entwickeln.\n- Anforderungen in durchdachte, intuitive Benutzeroberflächen umsetzen.\n- Direkt mit dem Team und den Kunden zusammenarbeiten und eigene Ideen einbringen.\n- Technische Entscheidungen mitgestalten, Code reviewen und die Arbeitsweise weiterentwickeln.\n- Neben Kundenprojekten an Open-Source-Projekten und eigenen Produkten wie Mapperly und Kreya mitarbeiten können.\n\nTechnologies:\n- API\n- Angular\n- Backend\n- Frontend\n- React\n- ASP.NET\n- C#\n- JavaScript\n- UX UI Design\n- Fullstack\n\nMore:\n\nDu entwickelst gerne durch den ganzen Stack, eignest dir selbstständig Neues an und hast ein Auge für gute Benutzeroberflächen? Dann möchte riok dich kennenlernen.\n\nBei riok wird individuelle Software entwickelt – von der Datenbank über die API bis zur Benutzeroberfläche. Gesucht wird eine engagierte Person, die mitdenkt, Verantwortung übernimmt und technisch überzeugende, benutzerfreundliche Softwa"
   },
   {
-   "id": "j-646e78eb67",
-   "title": "Java Software Engineer",
-   "employer": "Zühlke",
-   "employerId": "zuehlke",
+   "id": "j-dcbb86a3f3",
+   "title": "Cloud-native Software Engineer",
+   "employer": "ti&m",
+   "employerId": "ti-and-m",
    "newEmployer": false,
    "track": "it",
-   "place": "Schlieren",
-   "percent": null,
-   "lang": "en",
-   "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Sofia/Advanced-Software-Java-Engineer_JR100974-2",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://career.ti8m.com/offene-stellen/cloud-native-software-engineer/6e62b0ca-d94a-48ef-a05e-9b2332650125",
    "original": true,
    "sources": [
     {
      "kind": "company",
-     "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Belgrade/Java-Software-Engineer_JR100931",
-     "seenAt": "2026-09-28T13:36:23.484Z"
-    },
-    {
-     "kind": "company",
-     "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Sofia/Advanced-Software-Java-Engineer_JR100974-2",
+     "url": "https://career.ti8m.com/offene-stellen/cloud-native-software-engineer/6e62b0ca-d94a-48ef-a05e-9b2332650125",
      "seenAt": "2026-12-09T09:56:43.330Z"
     }
    ],
-   "postedAt": "2026-10-12T00:00:00.000Z",
-   "firstSeen": "2026-09-28T13:22:29.547Z",
+   "postedAt": "2025-01-16T22:00:00.000Z",
+   "firstSeen": "2026-09-28T12:27:53.283Z",
    "lastSeen": "2026-12-09T09:56:43.330Z",
    "online": true,
    "tier": 2,
@@ -1756,13 +1954,97 @@
    "junior": false,
    "stack": [
     "java",
-    "spring boot",
-    "spring"
+    "c#"
    ],
-   "green": [],
+   "green": [
+    "coaching"
+   ],
    "red": [],
    "assessment": null,
-   "excerpt": "Standort: Belgrade\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nThe Role\n\nWe are looking for a Java Software Engineer to join a small, senior team building a business-critical product for a Swiss client. You will work on backend services alongside four colleagues split between our Belgrade office and Zurich.\nThis is a backend-focused engineering role on a deliberately modern stack. The team is small enough that your decisions matter and you will see them in production and the engagement is a long-running product build rather than a series of short projects, so you get to live with the consequences of your architecture and impro"
+   "excerpt": "Aufgaben\n- Du bist massgeblich bei der Implementierung und Ausarbeitung von Lösungsarchitekturen auf Basis von Cloud-Technologien beteiligt\n- Du berätst unsere Kunden und Projekte beim Einsatz von Cloud-Technologien\n- Du unterstützt unsere Kunden bei der Analyse, Konzeption, Umsetzung und Integration von Cloud-Projekten und -Lösungen\n- Du hinterfragst den Status quo und bringst Verbesserungsvorschläge für die heute bestehenden Cloud-Umgebungen ein\n- Du trägst massgeblich zur Verbreitung des Cloud-Spirits und -Know-how im Unternehmen und bei Kunden bei. Dabei motivierst, berätst, coachst und unterstützt du mithilfe der agilen Prinzipien um alle beteiligten Mitarbeiter, unsere Kunden zum Erfolg zu führen\n- Du hast die Möglichkeit, dich durch interne Coachings und externe Schulungen im Cloud-Bereich aus- und weiterzubilden\n\nAnforderungen\n- Hohes Interesse, Cloud-Native Apps zu bauen und Neues zu lernen\n- Erfahrung in der Applikations-Entwicklung in Java oder C#\n- Erfahrung mit Microservice Architektur und event driven architecture\n- Erfahrung mit Container Orchestration wie z.B. Kubernetes\n- Profunde Kenntnisse von Software Engineering-Methoden und Vorgehensweisen wie z.B. DDD, agile Architektur, Arc42, ATAM, DevOps, Event Storming\n- Erfahrung im Entwerfen von Schnittstellen und deren Autorisierung (OpenAPI, OAuth2, OpenID Connect, Active Directory)\n- Hohes Interesse dich ständig weiterzubilden, um technologisch auf dem Laufenden zu bleiben\n- Als Mitarbeiter eines IT-Anbieters s"
+  },
+  {
+   "id": "j-500f66bf9a",
+   "title": "Java Fullstack Engineer",
+   "employer": "Zühlke",
+   "employerId": "zuehlke",
+   "newEmployer": false,
+   "place": "Schlieren",
+   "percent": null,
+   "lang": "en",
+   "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Java-Fullstack-Engineer_JR100937",
+   "original": true,
+   "sources": [
+    {
+     "kind": "company",
+     "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Java-Fullstack-Engineer_JR100937",
+     "seenAt": "2026-12-07T09:12:17.039Z"
+    }
+   ],
+   "postedAt": "2026-09-28T00:00:00.000Z",
+   "firstSeen": "2026-09-28T13:22:29.547Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
+   "online": false,
+   "tier": 2,
+   "score": 23,
+   "junior": false,
+   "stack": [
+    "java",
+    "spring boot",
+    "spring",
+    "typescript",
+    "react",
+    "azure"
+   ],
+   "green": [],
+   "red": [
+    "asks 2 years of experience"
+   ],
+   "assessment": null,
+   "track": "it",
+   "excerpt": "Standort: Schlieren\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nJob Description\nImportant: To ensure a smooth review process, please submit all application documents (CV, cover letter) in English only .\n\nThe role\nAs part of a team, you will design & implement versatile customer projects in the web and enterprise environment that are tailored to customer needs using modern, agile project methods.\nHow you’ll make impact\n- Collaborate closely with customers to understand their business and translate requirements into high quality software. Expect to visit our customers around 2-3 times per week.\n- Engage with developers on your t"
+  },
+  {
+   "id": "j-f9dcd9fb5f",
+   "title": "Full-Stack Developer (PHP/Laravel & React), 80 - 100 % (m/w/d)",
+   "employer": "Konova AG",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zug",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://swissdevjobs.ch/jobs/Konova-AG-Full-Stack-Developer-PHPLaravel--React-80---100--mwd",
+   "original": false,
+   "sources": [
+    {
+     "kind": "swissdevjobs",
+     "url": "https://swissdevjobs.ch/jobs/Konova-AG-Full-Stack-Developer-PHPLaravel--React-80---100--mwd",
+     "seenAt": "2026-12-05T16:45:29.702Z"
+    }
+   ],
+   "postedAt": "2026-11-15T23:00:00.000Z",
+   "firstSeen": "2026-12-01T14:19:28.537Z",
+   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "online": false,
+   "tier": null,
+   "score": 20,
+   "junior": false,
+   "stack": [
+    "typescript",
+    "react",
+    "docker",
+    "git"
+   ],
+   "green": [
+    "code review"
+   ],
+   "red": [],
+   "assessment": null,
+   "track": "it",
+   "excerpt": "Salary: CHF 85'000 - 120'000 per year\n\nRequirements:\n- Mindestens 3 Jahre Erfahrung in der professionellen Softwareentwicklung, idealerweise im Full-Stack-Bereich\n- Fundierte praktische Erfahrung mit PHP und React in produktiven Anwendungen\n- Gute Kenntnisse in Laravel oder einem vergleichbaren PHP-Framework\n- Sicherer Umgang mit JavaScript, REST-APIs und relationalen Datenbanken\n- Erfahrung mit automatisierten Tests, Git, Docker und CI/CD-Prozessen\n- Verständnis für saubere Softwarearchitektur, wartbaren Code und sicherheitsbewusste Entwicklung\n- Interesse daran, KI-gestützte Tools sinnvoll und verantwortungsbewusst im Entwicklungsalltag einzusetzen\n- Selbstständige, lösungsorientierte und kommunikative Arbeitsweise sowie Freude an der Zusammenarbeit in einem kleinen Team\n- Gute Deutschkenntnisse und Wohnsitz in der Schweiz\n\nResponsibilities:\n- Konzeption, Entwicklung und Weiterentwicklung unserer SaaS-Plattform mit PHP/Laravel und React\n- Umsetzung innovativer Funktionen, beispielsweise KI-Integrationen, Online-Kollaboration und intelligente Datenauswertung\n- Mitarbeit bei technischen Entscheidungen und der Spezifikation neuer Features in enger Zusammenarbeit mit den Produktverantwortlichen\n- Entwicklung und Optimierung von REST-APIs, Datenbankmodellen und Geschäftslogik\n- Entwicklung benutzerfreundlicher, performanter und wartbarer Benutzeroberflächen mit React\n- Sicherheitsbewusste Entwicklung, gegenseitige Code Reviews sowie Schreiben und Pflegen automatisierter Tests\n- "
   },
   {
    "id": "j-8d54c031ed",
@@ -1802,49 +2084,6 @@
    "excerpt": "Salary: CHF 120'000 - 140'000 per year\n\nRequirements:\n- • B.Sc./M.Sc. in Informatik oder einem äquivalenten Abschluss.\n- • Solide Programmiergrundlagen mit Schwerpunkt auf Java und dessen Umfeld.\n- • Nachgewiesene Erfahrung von mindestens 3 Jahren im Full-Stack mit einem starken Fokus auf die Entwicklung robuster und skalierbarer Webanwendungen. Erfahrung mit Frontend-Frameworks wie Angular ist äußerst wünschenswert.\n- • Sprachkenntnisse der deutschen Sprache auf mindestens B2-Niveau, um eine effektive Kommunikation mit Teammitgliedern und Stakeholdern zu gewährleisten.\n\nResponsibilities:\n- • Design und Implementierung neuer Softwarefunktionen\n- • Wartung und Optimierung bestehender Softwarekomponenten, proaktive Identifizierung von Verbesserungsmöglichkeiten und gegebenenfalls Refaktorisierung.\n- • Aktive Teilnahme an Architekturentscheidungen und Beitrag zum Design und zur Weiterentwicklung des Softwaresystems.\n- • Enge Zusammenarbeit mit interdisziplinären Teams, um eine nahtlose Integration und Bereitstellung von Softwareprojekten sicherzustellen.\n- • Übernahme von komplexen Aufgaben im Datenmanagement, Arbeit mit großen Datensätzen und Implementierung effizienter Lösungen für die Datenverarbeitung und -speicherung.\n\nTechnologies:\n- Angular\n- Cloud\n- Frontend\n- Java\n- microservices\n- Docker\n- Java EE\n- Kubernetes\n- Oracle\n- SQL\n- Spring\n- Fullstack\n\nMore:\n\nHaftungsausschluss: Bei diesen Stellenangeboten handelt es sich um aktuelle Möglichkeiten bei unseren Kunden, Schweiz"
   },
   {
-   "id": "j-63c224f8ca",
-   "title": "Java Software Engineer Fullstack (Angular/Spring/Quarkus)",
-   "employer": "Akros AG",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "it",
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/014cffac-b284-4919-80ce-a6e2003047c0/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/014cffac-b284-4919-80ce-a6e2003047c0/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    },
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/530da96e-bd94-41ec-8ca8-5f659e64b5f5/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2025-12-13T09:55:57.000Z",
-   "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 20,
-   "junior": false,
-   "stack": [
-    "java",
-    "spring"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Wir suchen eine(n) Java Software Engineer Fullstack (Angular / Spring / Quarkus) zur Verstärkung unseres Teams."
-  },
-  {
    "id": "j-bae8dbb874",
    "title": "Software-Engineer Low Code",
    "employer": "ROCKEN",
@@ -1879,41 +2118,8 @@
    ],
    "red": [],
    "assessment": null,
+   "track": "it",
    "excerpt": "Software-Engineer Low Code\n\nEin führendes Unternehmen seiner Branche ist im Technologieumfeld tätig. Wir sind darauf spezialisiert, Fachkräfte in diesem Bereich mit den richtigen Unternehmen zu verbinden. Wenn du mehr über das Unternehmen und die Stelle erfahren möchtest, dann bewirb dich jetzt auf die Stelle.\n\nVerantwortung\n\nAktive Entwicklung und kontinuierliche Optimierung bestehender Softwareprodukte sowie Realisierung kundenindividueller Anwendungslösungen innerhalb eines erfahrenen Entwicklungsteams\nKonzeption und Implementierung von Benutzeroberflächen, Geschäftslogiken und funktionalen Erweiterungen mit Schwerpunkt auf der Low-Code-Entwicklungsplattform Uniface\nTechnische Begleitung kundenspezifischer Anforderungen von der Spezifikation über die Entwicklung und Qualitätssicherung bis zur erfolgreichen Abnahme\nUnterstützung des Kundenservices im 3rd-Level-Support sowie systematische Analyse und zeitnahe Behebung komplexer Softwarefehler\n\nQualifikationen\n\nAbgeschlossene IT-nahe Ausbildung oder Studium im Bereich Informatik beziehungsweise Softwareentwicklung\nErfahrung mit Uniface oder Bereitschaft zur Einarbeitung in die Low-Code-Entwicklungsplattform; Kenntnisse in Angular, JavaScript, HTML, .NET, C#, VBA oder weiteren Programmiersprachen von Vorteil\nGute SQL-Kenntnisse, idealerweise im Oracle-Datenbankumfeld, sowie wünschenswerte Erfahrung mit Warenwirtschaftssystemen oder Fachapplikationen der öffentlichen Verwaltung\nSelbstständige, strukturierte und qualitätsorienti"
-  },
-  {
-   "id": "j-300d8782a8",
-   "title": "Fullstack Software Engineer (Focus Frontend/Angular)",
-   "employer": "Zühlke",
-   "employerId": "zuehlke",
-   "newEmployer": false,
-   "place": "Schlieren",
-   "percent": null,
-   "lang": "en",
-   "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Fullstack-Software-Engineer--Focus-Frontend-Angular-_JR101027",
-   "original": true,
-   "sources": [
-    {
-     "kind": "company",
-     "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Fullstack-Software-Engineer--Focus-Frontend-Angular-_JR101027",
-     "seenAt": "2026-12-07T09:12:17.039Z"
-    }
-   ],
-   "postedAt": "2026-11-30T00:00:00.000Z",
-   "firstSeen": "2026-12-01T14:19:28.537Z",
-   "lastSeen": "2026-12-07T09:12:17.039Z",
-   "online": false,
-   "tier": 2,
-   "score": 18,
-   "junior": false,
-   "stack": [
-    "java",
-    "react"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Standort: Schlieren\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nThe role\nAs part of a team, you will design & implement versatile customer projects in the web and enterprise environment that are tailored to customer needs using modern, agile project methods.\n\nHow you’ll make impact\n- You design and implement modern web applications with a strong focus on Angular, working closely with your team and customers to translate their needs into high-quality software solutions.\n- You take ownership of technical tasks from kick-off to rollout, collaborating closely with your team and project management.\n- You write clean, maintainable c"
   },
   {
    "id": "j-014f955c76",
@@ -1944,79 +2150,6 @@
    "stack": [
     "java",
     "typescript"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-62782dfcf2",
-   "title": "Informatiker Webentwicklung / Applikationsentwickler (m/w) 60-100%",
-   "employer": "myitjob GmbH",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Döttingen AG",
-   "percent": [
-    60,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.myitjob.ch/job/informatiker-webentwicklung-applikationsentwickler-m-w-60-100",
-   "original": false,
-   "sources": [
-    {
-     "kind": "manual",
-     "url": "https://www.myitjob.ch/job/informatiker-webentwicklung-applikationsentwickler-m-w-60-100",
-     "seenAt": "2026-12-05T17:19:35.694Z"
-    }
-   ],
-   "postedAt": null,
-   "firstSeen": "2026-12-05T17:19:35.694Z",
-   "lastSeen": "2026-12-05T17:19:35.694Z",
-   "online": true,
-   "tier": null,
-   "score": 15,
-   "junior": false,
-   "stack": [],
-   "green": [
-    "teilzeit"
-   ],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Informatiker Webentwicklung / Applikationsentwickler (m/w) 60-100%\n-\n- PLZ: 5312\n- Aktiv bis: 2026-12-15\nJob Informationen\nArbeitsort: Döttingen AG\nPensum: 60-100%\nAufgaben:\nIn einem Druck- und Kommunikationsunternehmen entwickelst du die digitale Seite des Unternehmens weiter.\n- Verantwortung für die Weiterentwicklung der Webauftritte\n- Entwicklung von Anwendungen, die den Alltag an den Standorten vereinfachen\n- Begleitung der Lösungen von der Konzeption über die Umsetzung bis zum produktiven Einsatz und laufende Weiterentwicklung\n- Gestalterische Aufgaben ebenso wie Schnittstellen zu bestehenden Systemen\nProfil:\n- Fundierte Kenntnisse in HTML, CSS und JavaScript oder vergleichbaren Webtechnologien\n- Technisches Verständnis und Lust, sich in neue Systeme und Werkzeuge einzuarbeiten\n- Zuverlässigkeit, Verantwortungsbewusstsein sowie selbstständige, lösungsorientierte Arbeitsweise\nGeboten werden ein kleines, motiviertes Team mit kurzen Entscheidungswegen und flachen Hierarchien, ein direkter Draht zur Produktion, abwechslungsreiche Projekte mit Raum für eigene Ideen sowie viel Eigenverantwortung in einem familiären Arbeitsklima.\nBenötigte Skills\n- CSS3\n- HTML5\n- JavaScript\nJob Details\n-\nJob Status\nAktiv\n-\nPensum\nVoll-/Teilzeit"
-  },
-  {
-   "id": "j-47068332f9",
-   "title": "Professional Software Engineer (.NET, Web, AI)",
-   "employer": "VZ VermögensZentrum",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "it",
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/cea139c6-f583-40cd-a538-e3c8b226c7d5/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/cea139c6-f583-40cd-a538-e3c8b226c7d5/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-12-03T05:00:00.000Z",
-   "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 15,
-   "junior": false,
-   "stack": [
-    ".net"
    ],
    "green": [],
    "red": [],
@@ -2060,43 +2193,6 @@
    "excerpt": "Salary: CHF 90'000 - 120'000 per year\n\nRequirements:\n- Bachelor's degree or higher in computer science or a related field (or equivalent experience).\n- 3 years of experience in technical role, ideally linked to integrations and/or ERP systems\n- Proficiency in English, on top proficiency in German is preferred.\n- Experience with Go, Java, REST/SOAP, and SQL.\n- Ideally, professional experience in a client-facing role.\n-\n\nResponsibilities:\n- Collaborate with internal and external stakeholders to enable seamless ERP integration.\n- Work on our standard API’s using Go and Java, including further development and task execution.\n- Design and implement interfaces for diverse protocols (REST, SOAP, direct DB access, file transfers).\n- Translate and map incoming EDI and e-invoice formats to our standards.\n- Explore new ERP systems and determine optimal communication methods.\n- Document new interfaces and features.\n- Work with existing customers and maintain their interfaces.\n\nTechnologies:\n- AI\n- API\n- ERP\n- Java\n- REST\n- SOAP\n- SQL\n- Git\n- GitHub\n- Golang\n- MySQL\n\nMore:\n\nblp is a high-performance ETH and HSG spin-off redefining ERP automation with AI. We solve real enterprise problems with cutting-edge tech and a strong sense of ownership. Our solution is in production across 40+ countries, used by 20'000+ daily active users, automating 70'000+ processes every day.\n\nOur AI-driven ERP automation is transforming finance, procurement, logistics, sales, and more. As one of Switzerland's fa"
   },
   {
-   "id": "j-3feca0780b",
-   "title": "Software Engineer Java / Kotlin",
-   "employer": "ITech Consult AG",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "it",
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/366166c5-c725-421f-9f66-6647138eb47b/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/366166c5-c725-421f-9f66-6647138eb47b/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
-    }
-   ],
-   "postedAt": "2026-12-07T12:03:17.000Z",
-   "firstSeen": "2026-12-09T09:34:22.230Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
-   "tier": null,
-   "score": 15,
-   "junior": false,
-   "stack": [
-    "java"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
    "id": "j-2b13bafaa6",
    "title": "Software Entwickler*in",
    "employer": "Stadt Zürich OIZ",
@@ -2129,6 +2225,517 @@
    "excerpt": "Departement:\nFinanzdepartement\nDienstabteilung:\nOrganisation und Informatik\nReferenz-Nr.:\n52203\nSoftware Entwickler*in"
   },
   {
+   "id": "j-5827fae814",
+   "title": "Full Stack Software Engineer – Discovery Services (m/w/d) 80%, Zürich, unbefristet 23.11.2026 | ETH-Bibliothek",
+   "employer": "ETH Zürich",
+   "employerId": "eth-zuerich",
+   "newEmployer": false,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    80
+   ],
+   "lang": "de",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_JgR4JIaJdkH75PnpI6",
+   "original": true,
+   "sources": [
+    {
+     "kind": "company",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_JgR4JIaJdkH75PnpI6",
+     "seenAt": "2026-12-09T09:56:43.330Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-01T14:19:28.537Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
+   "online": true,
+   "tier": 1,
+   "score": 10,
+   "junior": false,
+   "stack": [
+    "typescript",
+    "docker",
+    "git"
+   ],
+   "green": [],
+   "red": [
+    "asks 3+ years of experience"
+   ],
+   "assessment": {
+    "at": "2026-12-03T09:13:42.877Z",
+    "model": "claude-haiku-5-5",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 2,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 3,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 4,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 5,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 6,
+      "answer": "no",
+      "quote": "Technische Lösungen verantworten"
+     },
+     {
+      "n": 7,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 8,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 9,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 10,
+      "answer": "no",
+      "quote": "Wir suchen eine erfahrene und engagierte Persönlichkeit"
+     },
+     {
+      "n": 11,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 12,
+      "answer": "unknown",
+      "quote": ""
+     },
+     {
+      "n": 13,
+      "answer": "unknown",
+      "quote": ""
+     }
+    ]
+   },
+   "excerpt": "chevron_left\nÜbersicht\nFull Stack Software Engineer – Discovery Services (m/w/d)\n80%, Zürich, unbefristet\nprint\nDrucken\nDie  ETH-Bibliothek , fördert Wissen, unterstützt Forschung und Lehre und macht als vertrauenswürdige Institution die Welt von gestern, heute und morgen für dich besser begreifbar. Unser Team Discovery and API Management in der Gruppe Digital Business Solutions entwickelt und betreut die dafür notwendigen Systeme.\nAuf den 1. März 2027 oder nach Vereinbarung suchen wir eine:n Full Stack Software Engineer – Discovery Services (m/w/d) mit einem 80 % Pensum.\nStellenbeschreibung\nWir suchen eine erfahrene und engagierte Persönlichkeit, die in einem kleinen Team technische Verantwortung für zwei zentrale Services übernimmt: das Suchportal «ETH swisscovery» und den Resource Information Bus, die API-Drehscheibe der ETH-Bibliothek.\nDeine Aufgaben\n- Suchportal weiterentwickeln : Du entwickelst ETH-spezifische Komponenten unseres Suchportals mit Angular und TypeScript. Ein Schwerpunkt ist die Einführung der neuen Plattformgeneration Primo Next Discovery Experience (NDE) im Jahr 2027, mit Anpassungen für die Bibliotheks- und Forschungssicht. Du integrierst Hersteller-Releases, koordinierst technische Anpassungen mit dem nationalen Bibliotheksverbund SLSP und betreust bis zur Ablösung im Sommer 2027 die bestehende AngularJS-Lösung.\n- Backend und Schnittstellen gestalten : Du betreibst und erweiterst den Resource Information Bus auf Basis von Node.js und Express. Du entwic"
+  },
+  {
+   "id": "j-63c224f8ca",
+   "title": "Java Software Engineer Fullstack (Angular/Spring/Quarkus)",
+   "employer": "Akros AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/014cffac-b284-4919-80ce-a6e2003047c0/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/014cffac-b284-4919-80ce-a6e2003047c0/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/530da96e-bd94-41ec-8ca8-5f659e64b5f5/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2025-12-13T09:55:57.000Z",
+   "firstSeen": "2026-09-28T12:27:53.283Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 10,
+   "junior": false,
+   "stack": [
+    "java",
+    "spring"
+   ],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": "Wir suchen eine(n) Java Software Engineer Fullstack (Angular / Spring / Quarkus) zur Verstärkung unseres Teams."
+  },
+  {
+   "id": "j-9e4d97e176",
+   "title": "Software Engineer - C# / .Net (m/w/d)",
+   "employer": "Schlatter Industries AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Schlieren",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/c19b893f-07e5-40c9-9ded-4bd27ec071c9/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/c19b893f-07e5-40c9-9ded-4bd27ec071c9/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-13T09:03:26.000Z",
+   "firstSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 10,
+   "junior": false,
+   "stack": [
+    "c#",
+    ".net"
+   ],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-953f41e5ea",
+   "title": "Applikationsmanager:in / Projektmitarbeiter:in HR Suite Integration 80-100%",
+   "employer": "Universitätsspital Zürich (USZ) ICT",
+   "employerId": "universitaetsspital-zuerich-ict",
+   "newEmployer": false,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/0eb5b1a1-3854-4e88-8394-a0d8180f1791/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/0eb5b1a1-3854-4e88-8394-a0d8180f1791/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-23T08:17:08.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": 2,
+   "score": 8,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [
+    "check the advert: open to an EFZ and a first job?"
+   ],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-ff9c225fd6",
+   "title": "Fullstack Software Engineer – Java / Angular",
+   "employer": "ti&m",
+   "employerId": "ti-and-m",
+   "newEmployer": false,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://career.ti8m.com/offene-stellen/fullstack-software-engineer-java-angular/1dea5df8-d261-4edf-9339-f7513956122a",
+   "original": true,
+   "sources": [
+    {
+     "kind": "company",
+     "url": "https://career.ti8m.com/offene-stellen/fullstack-software-engineer-java-angular/1dea5df8-d261-4edf-9339-f7513956122a",
+     "seenAt": "2026-12-09T09:56:43.330Z"
+    },
+    {
+     "kind": "company",
+     "url": "https://career.ti8m.com/offene-stellen/fullstack-software-engineer-java-angular/88cc2da4-7d74-484d-9286-5d1931f0a4f9",
+     "seenAt": "2026-12-09T09:56:43.330Z"
+    }
+   ],
+   "postedAt": "2025-05-28T06:33:56.000Z",
+   "firstSeen": "2026-09-28T12:27:53.283Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
+   "online": true,
+   "tier": 2,
+   "score": 8,
+   "junior": false,
+   "stack": [
+    "java",
+    "spring boot",
+    "spring",
+    "kanban",
+    "scrum"
+   ],
+   "green": [],
+   "red": [
+    "asks 5+ years of experience"
+   ],
+   "assessment": null,
+   "excerpt": "Aufgaben\n- Die Chance, die digitale Zukunft verschiedenster Branchen aktiv mitzugestalten\n- Spannende, agil geführte Projekte rund um moderne Web-Lösungen\n- Abwechslungsreiche Aufgaben von der Analyse über das Design bis hin zur Umsetzung komplexer Anforderungen\n- Aktive Mitwirkung bei smarten, technischen Lösungskonzepten für innovative Applikationen\n- Verantwortung über den gesamten Software-Lifecycle – von der Idee bis zum Release\n- Flexible Arbeitszeiten und die Möglichkeit, remote zu arbeiten\n- Attraktive Weiterentwicklung – fachlich wie persönlich, ganz nach deinem Stil\n- Ein motiviertes, selbstorganisiertes Team, das Zusammenhalt grossschreibt\n- Flache Hierarchien und direkte Wege\n\nAnforderungen\n- Mindestens 5 Jahre Praxiserfahrung in der Entwicklung moderner Web-Applikationen\n- Fundiertes Know-how im Java-Umfeld (Spring, Spring Boot, RESTful Services, JPA, Hibernate)\n- Mehrjährige Erfahrung mit Angular\n- Ein (Fach-)Hochschulabschluss in Informatik\n- Tiefes Verständnis für Software-Entwicklungs-Best-Practices (UML, Scrum, Kanban, Test- Driven Development)\n- Sehr gute Deutsch- und Englischkenntnisse\n- Eine strukturierte und effiziente Arbeitsweise, mit der du Herausforderungen zielgerichtet löst\n- Flexibilität, hohe Einsatzbereitschaft und Freude am Austausch mit Kunden und Kolleginnen\n- Bevorzugt: Erfahrung mit modernen KI-gestützten Entwicklungswerkzeugen wie Claude Code, Cursor, GitHub Copilot oder ähnlich\n\nBenefits\nDu erweiterst und verbesserst unsere bestehenden Pr"
+  },
+  {
+   "id": "j-21fa4213d6",
+   "title": "Professional Software Engineer Java/Spring Boot",
+   "employer": "ti&m",
+   "employerId": "ti-and-m",
+   "newEmployer": false,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://career.ti8m.com/offene-stellen/professional-software-engineer-java-spring-boot/925ca7a6-1461-407d-997e-8ac0cb5e0079",
+   "original": true,
+   "sources": [
+    {
+     "kind": "company",
+     "url": "https://career.ti8m.com/offene-stellen/professional-software-engineer-java-spring-boot/925ca7a6-1461-407d-997e-8ac0cb5e0079",
+     "seenAt": "2026-12-09T09:56:43.330Z"
+    }
+   ],
+   "postedAt": "2025-09-17T14:27:11.000Z",
+   "firstSeen": "2026-09-28T12:27:53.283Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
+   "online": true,
+   "tier": 2,
+   "score": 8,
+   "junior": false,
+   "stack": [
+    "java",
+    "spring boot",
+    "spring",
+    "react",
+    "docker",
+    "git",
+    "kanban",
+    "scrum"
+   ],
+   "green": [],
+   "red": [
+    "asks 3+ years of experience"
+   ],
+   "assessment": null,
+   "excerpt": "Aufgaben\n- Unterstützung bei der Analyse, Konzeption und der Umsetzung von komplexen Projekten im Bereich Java-basierter Server und Weblösungen\n- Umsetzung von Kundenanforderungen innerhalb von Java-Projekten - vom Lösungsdesign über das Unit-Testing bis hin zum Deployment der Komponenten\n- Mitarbeit bei technischen Lösungskonzepten sowie Abwicklung von Beratungsmandaten im Java -Umfeld\n- Konzeption und Implementation von CI/CD-Pipelines\n\nAnforderungen\n- (Fach-)Hochschulabschluss Stufe FH/UNI\n- Mehrjährige Erfahrung in der Umsetzung von Java/Spring Boot-basierten Lösungen unter Einsatz von REST, JPA und Hibernate.\n- Mehrjährige Erfahrungen in gängigen Entwicklungstools (Git, maven, CI/CD, Docker, Kubernetes von Vorteil)\n- Erfahrung in der Anwendung von Best Practices in der SW-Entwicklung (u.a. Unit Testing, Test-Driven Development, Vorgehensmodelle wie Scrum, Kanban, SAFe)\n- Idealerweise Kenntnisse von Web-Technologien wie Bsp. Angular und React sind erwünscht\n- Analytisches Denkvermögen und gute Kommunikationsfähigkeit in Deutsch und Englisch\n- Reisebereitschaft Grossraum Bern\n- Bevorzugt: Erfahrung mit modernen KI-gestützten Entwicklungswerkzeugen wie Claude Code, Cursor, GitHub Copilot oder ähnlich\n\nBenefits\nIm Rahmen unserer sehr guten Projektelage suchen dich als unseren zukünftigen Professional oder Senior Software Engineer Java / Spring Boot für unsere Bärner Niederlassung.\n\nIn unseren Projekten haben wir bereits der Öffentlichkeit den Einblick in den schweizerischen "
+  },
+  {
+   "id": "j-0d18bd8f80",
+   "title": "Frontend Engineer in Banking - longterm contract",
+   "employer": "Rockstar Recruiting AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": null,
+   "lang": "de",
+   "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
+   "original": false,
+   "sources": [
+    {
+     "kind": "swissdevjobs",
+     "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
+     "seenAt": "2026-12-09T09:56:43.330Z"
+    }
+   ],
+   "postedAt": "2026-10-08T22:00:00.000Z",
+   "firstSeen": "2026-10-10T09:00:00.463Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
+   "online": true,
+   "tier": null,
+   "score": 5,
+   "junior": false,
+   "stack": [
+    "java"
+   ],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": "Salary: CHF ? - ? per year\n\nRequirements:\n- Im Auftrag unseres Kunden, einer Privatbank in Zürich, suchen wir derzeit einen erfahrenen Fullstack Engineer mit Fokus Frontend für ein langfristiges Projekt mit Start nach Vereinbarung (rolling contract).\n- Für eine erfolgreiche Bewerbung bringen Sie idealerweise folgende Kenntnisse und Erfahrungen mit:\n- Erfahrung in allen Phasen der Softwareentwicklung: Analyse, Design, Implementierung, Testing und Deployment – idealerweise in agilen Teams oder DevOps-Strukturen\n- Entwicklung von Webanwendungen mit Angular, SCSS und Microservice-Architekturen auf Basis von Kotlin und Java\n- Vertraut mit dem Bankenumfeld, speziell E-Banking, und gutem Verständnis von Investmentprozessen\n- Sehr gute Deutsch- und Englischkenntnisse\n\nResponsibilities:\n- Als Fullstack Engineer hättest du folgende Verantwortungsbereiche:\n- Aktive Beteiligung an der Wartung und Weiterentwicklung produktiver Systeme durch die Übernahme von Second- und Third-Level-Support – inklusive Analyse und Behebung technischer Störungen\n- Entwicklung, Pflege und Optimierung automatisierter Abläufe in den Bereichen Build, Test und Deployment unter Einsatz moderner CI/CD-Tools zur Förderung von Effizienz und Softwarequalität\n- Verantwortung für alle Phasen des Softwareentwicklungszyklus – von der Bedarfsaufnahme über Architekturentscheidungen bis zur Implementierung, Qualitätssicherung, Auslieferung und dem laufenden Betrieb\n- Design und Implementierung funktionsübergreifender Softwa"
+  },
+  {
+   "id": "j-62782dfcf2",
+   "title": "Informatiker Webentwicklung / Applikationsentwickler (m/w) 60-100%",
+   "employer": "myitjob GmbH",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Döttingen AG",
+   "percent": [
+    60,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.myitjob.ch/job/informatiker-webentwicklung-applikationsentwickler-m-w-60-100",
+   "original": false,
+   "sources": [
+    {
+     "kind": "manual",
+     "url": "https://www.myitjob.ch/job/informatiker-webentwicklung-applikationsentwickler-m-w-60-100",
+     "seenAt": "2026-12-05T17:19:35.694Z"
+    }
+   ],
+   "postedAt": null,
+   "firstSeen": "2026-12-05T17:19:35.694Z",
+   "lastSeen": "2026-12-05T17:19:35.694Z",
+   "online": true,
+   "tier": null,
+   "score": 5,
+   "junior": false,
+   "stack": [],
+   "green": [
+    "teilzeit"
+   ],
+   "red": [],
+   "assessment": null,
+   "track": "it",
+   "excerpt": "Informatiker Webentwicklung / Applikationsentwickler (m/w) 60-100%\n-\n- PLZ: 5312\n- Aktiv bis: 2026-12-15\nJob Informationen\nArbeitsort: Döttingen AG\nPensum: 60-100%\nAufgaben:\nIn einem Druck- und Kommunikationsunternehmen entwickelst du die digitale Seite des Unternehmens weiter.\n- Verantwortung für die Weiterentwicklung der Webauftritte\n- Entwicklung von Anwendungen, die den Alltag an den Standorten vereinfachen\n- Begleitung der Lösungen von der Konzeption über die Umsetzung bis zum produktiven Einsatz und laufende Weiterentwicklung\n- Gestalterische Aufgaben ebenso wie Schnittstellen zu bestehenden Systemen\nProfil:\n- Fundierte Kenntnisse in HTML, CSS und JavaScript oder vergleichbaren Webtechnologien\n- Technisches Verständnis und Lust, sich in neue Systeme und Werkzeuge einzuarbeiten\n- Zuverlässigkeit, Verantwortungsbewusstsein sowie selbstständige, lösungsorientierte Arbeitsweise\nGeboten werden ein kleines, motiviertes Team mit kurzen Entscheidungswegen und flachen Hierarchien, ein direkter Draht zur Produktion, abwechslungsreiche Projekte mit Raum für eigene Ideen sowie viel Eigenverantwortung in einem familiären Arbeitsklima.\nBenötigte Skills\n- CSS3\n- HTML5\n- JavaScript\nJob Details\n-\nJob Status\nAktiv\n-\nPensum\nVoll-/Teilzeit"
+  },
+  {
+   "id": "j-47068332f9",
+   "title": "Professional Software Engineer (.NET, Web, AI)",
+   "employer": "VZ VermögensZentrum",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/cea139c6-f583-40cd-a538-e3c8b226c7d5/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/cea139c6-f583-40cd-a538-e3c8b226c7d5/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-03T05:00:00.000Z",
+   "firstSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 5,
+   "junior": false,
+   "stack": [
+    ".net"
+   ],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-3feca0780b",
+   "title": "Software Engineer Java / Kotlin",
+   "employer": "ITech Consult AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/366166c5-c725-421f-9f66-6647138eb47b/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/366166c5-c725-421f-9f66-6647138eb47b/",
+     "seenAt": "2026-12-09T10:00:00.934Z"
+    }
+   ],
+   "postedAt": "2026-12-07T12:03:17.000Z",
+   "firstSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "online": false,
+   "tier": null,
+   "score": 5,
+   "junior": false,
+   "stack": [
+    "java"
+   ],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-646e78eb67",
+   "title": "Java Software Engineer",
+   "employer": "Zühlke",
+   "employerId": "zuehlke",
+   "newEmployer": false,
+   "track": "it",
+   "place": "Schlieren",
+   "percent": null,
+   "lang": "en",
+   "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Sofia/Advanced-Software-Java-Engineer_JR100974-2",
+   "original": true,
+   "sources": [
+    {
+     "kind": "company",
+     "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Belgrade/Java-Software-Engineer_JR100931",
+     "seenAt": "2026-09-28T13:36:23.484Z"
+    },
+    {
+     "kind": "company",
+     "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Sofia/Advanced-Software-Java-Engineer_JR100974-2",
+     "seenAt": "2026-12-09T09:56:43.330Z"
+    }
+   ],
+   "postedAt": "2026-10-12T00:00:00.000Z",
+   "firstSeen": "2026-09-28T13:22:29.547Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
+   "online": true,
+   "tier": 2,
+   "score": 3,
+   "junior": false,
+   "stack": [
+    "java",
+    "spring boot",
+    "spring"
+   ],
+   "green": [],
+   "red": [
+    "asks 3+ years of experience"
+   ],
+   "assessment": null,
+   "excerpt": "Standort: Belgrade\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nThe Role\n\nWe are looking for a Java Software Engineer to join a small, senior team building a business-critical product for a Swiss client. You will work on backend services alongside four colleagues split between our Belgrade office and Zurich.\nThis is a backend-focused engineering role on a deliberately modern stack. The team is small enough that your decisions matter and you will see them in production and the engagement is a long-running product build rather than a series of short projects, so you get to live with the consequences of your architecture and impro"
+  },
+  {
    "id": "j-9baf041490",
    "title": "Agentic Software Engineer 80-100% (m/w)",
    "employer": "Mercedes-Benz Automobil AG (Merbag)",
@@ -2153,15 +2760,311 @@
    "postedAt": "2026-11-17T12:47:28.000Z",
    "firstSeen": "2026-12-05T16:45:29.702Z",
    "lastSeen": "2026-12-09T10:00:00.934Z",
-   "online": true,
+   "online": false,
    "tier": null,
-   "score": 10,
+   "score": 0,
    "junior": false,
    "stack": [],
    "green": [],
    "red": [],
    "assessment": null,
    "excerpt": ""
+  },
+  {
+   "id": "j-5a5a86ed27",
+   "title": "Application Manager Fleet & Leasing",
+   "employer": "Emil Frey AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Glattbrugg",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/2548cd4a-8abe-47fb-bc0b-0a3e5159f2e1/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/2548cd4a-8abe-47fb-bc0b-0a3e5159f2e1/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-16T00:47:21.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [
+    "check the advert: open to an EFZ and a first job?"
+   ],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-5a4629b8a5",
+   "title": "Application Manager/in mit Development-Erfahrung (80-100%)",
+   "employer": "BVK Personalvorsorge des Kantons Zürich",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/78c5e06f-d58a-49e4-b38e-8ed4fb64f95f/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/78c5e06f-d58a-49e4-b38e-8ed4fb64f95f/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-17T09:50:09.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [
+    "check the advert: open to an EFZ and a first job?"
+   ],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-10f6acdab3",
+   "title": "Application Support Specialist - 2nd Level Support 100% (f/m/d)",
+   "employer": "Bank Julius Bär & Co. AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/587f8a9f-518f-49fc-a7f6-fc3bbf7bdaab/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/587f8a9f-518f-49fc-a7f6-fc3bbf7bdaab/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-10-21T01:24:21.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-dae76b90f4",
+   "title": "Applikationsmanager Abacus Bau und Werkhof 50‒100% (m/w/d)",
+   "employer": "Walo Bertschinger AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Dietikon",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/97593dc4-5553-4690-92aa-88d17a599541/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/97593dc4-5553-4690-92aa-88d17a599541/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-22T05:00:00.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [
+    "check the advert: open to an EFZ and a first job?"
+   ],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-7bc718b538",
+   "title": "Business Application Manager Einzel- & Kollektivversicherung (w/m/d) 80-100%",
+   "employer": "Swiss Life AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/4e9b9411-ed75-49d9-bc38-c343f00551e8/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/4e9b9411-ed75-49d9-bc38-c343f00551e8/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-12T04:03:18.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [
+    "check the advert: open to an EFZ and a first job?"
+   ],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-e7af5abdc8",
+   "title": "DevOps // Cloud Software Engineer (50-100%)",
+   "employer": "Scalera AG",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    50,
+    100
+   ],
+   "lang": "en",
+   "url": "https://swissdevjobs.ch/jobs/Scalera-AG-DevOps--Cloud-Software-Engineer-50-100",
+   "original": false,
+   "sources": [
+    {
+     "kind": "swissdevjobs",
+     "url": "https://swissdevjobs.ch/jobs/Scalera-AG-DevOps--Cloud-Software-Engineer-50-100",
+     "seenAt": "2026-12-07T09:10:35.685Z"
+    }
+   ],
+   "postedAt": "2026-08-28T11:46:17.000Z",
+   "firstSeen": "2026-09-28T12:27:53.283Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "online": false,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [
+    "postgresql",
+    "docker",
+    "azure"
+   ],
+   "green": [],
+   "red": [
+    "asks 4+ years of experience"
+   ],
+   "assessment": null,
+   "track": "it",
+   "excerpt": "Salary: CHF 90'000 - 120'000 per year\n\nRequirements:\n- To excel in this role, the ideal candidate should possess:\n- A minimum of four years of hands-on experience in DevOps and/or software engineering, especially in a complex and technical professional setting.\n- At least three years of experience with major public cloud services, particularly Google Cloud. (Other Clouds e.g. Azure, AWS are a plus.)\n- Expertise in Docker, Terraform, and Linux environments.\n- Familiarity with Python, particularly object-oriented programming, and preferably with Django web frameworks.\n- Proven track record in developing and maintaining automation tools for deployment, monitoring, and operational tasks.\n- Comprehensive knowledge of infrastructure as code principles, along with best practices in continuous integration and continuous deployment (CI/CD).\n- Demonstrated experience in formulating and executing disaster recovery strategies and performing system backups.\n- Capability in designing cloud-based systems that are highly available and fault-tolerant, utilizing tools such as load balancers, auto-scaling, and data replication services.\n- Expertise in setting up monitoring, logging, and alerting systems to ensure high operational standards.\n- A solid grasp of networking principles, database technologies, web technologies, and cybersecurity aspects.\n- Expertise in CI/CD and GitOps platforms, such as Github.\n- Direct involvement with agile development processes and a strong foundation in DevOps c"
+  },
+  {
+   "id": "j-306825d216",
+   "title": "Fullstack Developer - AI & Digital Health - DE",
+   "employer": "Swiss Medical Network",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/e5ce43b5-b97a-46cc-a783-93eff2bf064f/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/e5ce43b5-b97a-46cc-a783-93eff2bf064f/",
+     "seenAt": "2026-12-05T16:45:29.702Z"
+    }
+   ],
+   "postedAt": "2026-11-29T05:00:00.000Z",
+   "firstSeen": "2026-10-04T09:00:01.231Z",
+   "lastSeen": "2026-12-05T16:45:29.702Z",
+   "online": false,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "track": "it",
+   "excerpt": "Wir suchen eine(n) Fullstack Developer - AI & Digital Health - DE zur Verstärkung unseres Teams."
+  },
+  {
+   "id": "j-300d8782a8",
+   "title": "Fullstack Software Engineer (Focus Frontend/Angular)",
+   "employer": "Zühlke",
+   "employerId": "zuehlke",
+   "newEmployer": false,
+   "place": "Schlieren",
+   "percent": null,
+   "lang": "en",
+   "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Fullstack-Software-Engineer--Focus-Frontend-Angular-_JR101027",
+   "original": true,
+   "sources": [
+    {
+     "kind": "company",
+     "url": "https://zuehlke.wd3.myworkdayjobs.com/Zuhlke-Careers/job/Schlieren/Fullstack-Software-Engineer--Focus-Frontend-Angular-_JR101027",
+     "seenAt": "2026-12-07T09:12:17.039Z"
+    }
+   ],
+   "postedAt": "2026-11-30T00:00:00.000Z",
+   "firstSeen": "2026-12-01T14:19:28.537Z",
+   "lastSeen": "2026-12-07T09:12:17.039Z",
+   "online": false,
+   "tier": 2,
+   "score": 0,
+   "junior": false,
+   "stack": [
+    "java",
+    "react"
+   ],
+   "green": [],
+   "red": [
+    "asks 3+ years of experience"
+   ],
+   "assessment": null,
+   "track": "it",
+   "excerpt": "Standort: Schlieren\nPensum: Full time\nFounded in Switzerland in 1968, Zühlke is owned by its partners and located across Europe and Asia. We are a global transformation partner, with engineering and innovation in our DNA. We're trusted to help clients envision and build their businesses for the future – to run smarter today while adapting for tomorrow’s markets, customers, and communities. Our multidisciplinary teams specialise in tech strategy and business innovation, digital solutions and applications, and device and systems engineering. We excel in complex, regulated spaces including health and finance, connecting strategy, tech implementation, and operational services to help clients become more effective, resilient businesses.\n\nIf you share our values and want to do the best work, for the right reasons, we can offer you the chance to do it on a global scale and play a real role in shaping our exciting journey.\n\nThe role\nAs part of a team, you will design & implement versatile customer projects in the web and enterprise environment that are tailored to customer needs using modern, agile project methods.\n\nHow you’ll make impact\n- You design and implement modern web applications with a strong focus on Angular, working closely with your team and customers to translate their needs into high-quality software solutions.\n- You take ownership of technical tasks from kick-off to rollout, collaborating closely with your team and project management.\n- You write clean, maintainable c"
   },
   {
    "id": "j-be2d646c49",
@@ -2212,187 +3115,13 @@
     {
      "kind": "jobsch",
      "url": "https://www.jobs.ch/de/stellenangebote/detail/d685dca6-2ac4-4df1-8252-0e7d6729f2e7/",
-     "seenAt": "2026-12-09T10:00:00.934Z"
+     "seenAt": "2026-12-10T09:15:08.102Z"
     }
    ],
    "postedAt": "2026-12-07T04:08:16.000Z",
    "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T10:00:00.934Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
    "online": true,
-   "tier": null,
-   "score": 10,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Wir suchen eine(n) Fullstack Software Engineer mit DevOps Mindset (a) (80-100%) zur Verstärkung unseres Teams."
-  },
-  {
-   "id": "j-9e4d97e176",
-   "title": "Software Engineer - C# / .Net (m/w/d)",
-   "employer": "Schlatter Industries AG",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Schlieren",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/c19b893f-07e5-40c9-9ded-4bd27ec071c9/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/c19b893f-07e5-40c9-9ded-4bd27ec071c9/",
-     "seenAt": "2026-12-05T16:45:29.702Z"
-    }
-   ],
-   "postedAt": "2026-11-13T09:03:26.000Z",
-   "firstSeen": "2026-12-05T16:45:29.702Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
-   "online": false,
-   "tier": null,
-   "score": 10,
-   "junior": false,
-   "stack": [
-    "c#",
-    ".net"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-d503f9edfc",
-   "title": "Software Entwickler*in",
-   "employer": "Stadt Zürich – Organisation und Informatik",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "en",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/71a419c2-ec48-419f-9b9f-a3c694e56eaa/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/71a419c2-ec48-419f-9b9f-a3c694e56eaa/",
-     "seenAt": "2026-12-07T09:10:35.685Z"
-    }
-   ],
-   "postedAt": "2026-11-23T04:03:15.000Z",
-   "firstSeen": "2026-12-07T09:10:35.685Z",
-   "lastSeen": "2026-12-07T09:10:35.685Z",
-   "online": false,
-   "tier": null,
-   "score": 10,
-   "junior": false,
-   "stack": [],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": ""
-  },
-  {
-   "id": "j-0d18bd8f80",
-   "title": "Frontend Engineer in Banking - longterm contract",
-   "employer": "Rockstar Recruiting AG",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "it",
-   "place": "Zürich",
-   "percent": null,
-   "lang": "de",
-   "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
-   "original": false,
-   "sources": [
-    {
-     "kind": "swissdevjobs",
-     "url": "https://swissdevjobs.ch/jobs/Rockstar-Recruiting-AG-Frontend-Engineer-in-Banking---longterm-contract",
-     "seenAt": "2026-12-09T09:56:43.330Z"
-    }
-   ],
-   "postedAt": "2026-10-08T22:00:00.000Z",
-   "firstSeen": "2026-10-10T09:00:00.463Z",
-   "lastSeen": "2026-12-09T09:56:43.330Z",
-   "online": true,
-   "tier": null,
-   "score": 5,
-   "junior": false,
-   "stack": [
-    "java"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Salary: CHF ? - ? per year\n\nRequirements:\n- Im Auftrag unseres Kunden, einer Privatbank in Zürich, suchen wir derzeit einen erfahrenen Fullstack Engineer mit Fokus Frontend für ein langfristiges Projekt mit Start nach Vereinbarung (rolling contract).\n- Für eine erfolgreiche Bewerbung bringen Sie idealerweise folgende Kenntnisse und Erfahrungen mit:\n- Erfahrung in allen Phasen der Softwareentwicklung: Analyse, Design, Implementierung, Testing und Deployment – idealerweise in agilen Teams oder DevOps-Strukturen\n- Entwicklung von Webanwendungen mit Angular, SCSS und Microservice-Architekturen auf Basis von Kotlin und Java\n- Vertraut mit dem Bankenumfeld, speziell E-Banking, und gutem Verständnis von Investmentprozessen\n- Sehr gute Deutsch- und Englischkenntnisse\n\nResponsibilities:\n- Als Fullstack Engineer hättest du folgende Verantwortungsbereiche:\n- Aktive Beteiligung an der Wartung und Weiterentwicklung produktiver Systeme durch die Übernahme von Second- und Third-Level-Support – inklusive Analyse und Behebung technischer Störungen\n- Entwicklung, Pflege und Optimierung automatisierter Abläufe in den Bereichen Build, Test und Deployment unter Einsatz moderner CI/CD-Tools zur Förderung von Effizienz und Softwarequalität\n- Verantwortung für alle Phasen des Softwareentwicklungszyklus – von der Bedarfsaufnahme über Architekturentscheidungen bis zur Implementierung, Qualitätssicherung, Auslieferung und dem laufenden Betrieb\n- Design und Implementierung funktionsübergreifender Softwa"
-  },
-  {
-   "id": "j-9e809df9eb",
-   "title": "Software Engineer",
-   "employer": "Intonate",
-   "employerId": null,
-   "newEmployer": true,
-   "track": "it",
-   "place": "Zürich",
-   "percent": null,
-   "lang": "en",
-   "url": "https://swissdevjobs.ch/jobs/Intonate-Software-Engineer",
-   "original": false,
-   "sources": [
-    {
-     "kind": "swissdevjobs",
-     "url": "https://swissdevjobs.ch/jobs/Intonate-Software-Engineer",
-     "seenAt": "2026-12-09T09:56:43.330Z"
-    }
-   ],
-   "postedAt": "2025-11-13T23:00:00.000Z",
-   "firstSeen": "2026-09-28T12:27:53.283Z",
-   "lastSeen": "2026-12-09T09:56:43.330Z",
-   "online": true,
-   "tier": null,
-   "score": 5,
-   "junior": false,
-   "stack": [
-    "java",
-    "azure"
-   ],
-   "green": [],
-   "red": [],
-   "assessment": null,
-   "excerpt": "Salary: CHF 70'000 - 90'000 per year\n\nRequirements:\n- •⁠ ⁠Bachelor’s degree in Computer Science, related technical field, or equivalent practical experience.\n- •⁠ ⁠2+ year of experience with software development in one or more programming languages (e.g., Python, C, C++, Java, JavaScript).\n- •⁠ ⁠Demonstrated software engineer experience via an internship, work experience, coding competitions, or widely used contributions in open source repositories (e.g. GitHub.)\n- •⁠ ⁠Interpersonal experience: cross-group and cross-functional collaboration.\n- •⁠ ⁠⁠EU/EFTA citizen or Swiss Work Permit.\n-\n\nResponsibilities:\n- •⁠ ⁠Full stack web/mobile application development with a variety of coding languages.\n- •⁠ ⁠Complete medium to large features (each with multiple tasks) independently with limited guidance.\n- •⁠ ⁠Work closely with operations and infrastructure to build and scale back-end services.\n- •⁠ ⁠Proactively identify and drive changes as needed for assigned codebase and product area.\n-\n\nTechnologies:\n- API\n- AWS\n- Azure\n- Cloud\n- GitHub\n- Java\n- JavaScript\n- Mobile\n- Python\n- Web\n- Android\n- iOS\n\nMore:\n\nIntonate is a technology startup based in Zürich and aims to reduce the administrative burdens in Europe’s healthcare systems. Our first product revolutionizes the way doctors document their work by generating medical reports in real-time directly from doctor-patient consultations. We are currently in the process of rolling out our solution to multiple EHR systems to reach doctors a"
-  },
-  {
-   "id": "j-306825d216",
-   "title": "Fullstack Developer - AI & Digital Health - DE",
-   "employer": "Swiss Medical Network",
-   "employerId": null,
-   "newEmployer": true,
-   "place": "Zürich",
-   "percent": [
-    80,
-    100
-   ],
-   "lang": "de",
-   "url": "https://www.jobs.ch/de/stellenangebote/detail/e5ce43b5-b97a-46cc-a783-93eff2bf064f/",
-   "original": false,
-   "sources": [
-    {
-     "kind": "jobsch",
-     "url": "https://www.jobs.ch/de/stellenangebote/detail/e5ce43b5-b97a-46cc-a783-93eff2bf064f/",
-     "seenAt": "2026-12-05T16:45:29.702Z"
-    }
-   ],
-   "postedAt": "2026-11-29T05:00:00.000Z",
-   "firstSeen": "2026-10-04T09:00:01.231Z",
-   "lastSeen": "2026-12-05T16:45:29.702Z",
-   "online": false,
    "tier": null,
    "score": 0,
    "junior": false,
@@ -2400,7 +3129,7 @@
    "green": [],
    "red": [],
    "assessment": null,
-   "excerpt": "Wir suchen eine(n) Fullstack Developer - AI & Digital Health - DE zur Verstärkung unseres Teams."
+   "excerpt": "Wir suchen eine(n) Fullstack Software Engineer mit DevOps Mindset (a) (80-100%) zur Verstärkung unseres Teams."
   },
   {
    "id": "j-cc931176dc",
@@ -2423,6 +3152,481 @@
    "postedAt": null,
    "firstSeen": "2026-12-06T10:23:21.820Z",
    "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "track": "it",
+   "excerpt": ""
+  },
+  {
+   "id": "j-2f5299515b",
+   "title": "ICT Service Desk Spezialist:in befristet (a)",
+   "employer": "CH Media",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/6cbf1097-b26e-4b27-ac12-b36c5687a1c2/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/6cbf1097-b26e-4b27-ac12-b36c5687a1c2/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-01T15:33:16.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-57d2a4bed7",
+   "title": "ICT-Supporter/in 1st & 2nd Level",
+   "employer": "yellowshark",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/02211ea7-84e5-4da9-8bdc-e606f9c5a13e/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/02211ea7-84e5-4da9-8bdc-e606f9c5a13e/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-07T13:16:47.000Z",
+   "firstSeen": "2026-12-09T09:56:43.330Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-d389061462",
+   "title": "IT Application Manager (a) 80-100%",
+   "employer": "Swiss Casinos",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/9d9030bd-02ce-4bfb-b169-49cb22cdee28/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/9d9030bd-02ce-4bfb-b169-49cb22cdee28/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-26T16:33:12.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [
+    "check the advert: open to an EFZ and a first job?"
+   ],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-616a238d75",
+   "title": "IT Application Manager Zahlungsverkehr 100% (gn)",
+   "employer": "SPS Switzerland AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Glattbrugg",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/13e1bea0-1bab-4fef-a761-d91f4f8c2a0e/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/13e1bea0-1bab-4fef-a761-d91f4f8c2a0e/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-08T09:37:13.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [
+    "check the advert: open to an EFZ and a first job?"
+   ],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-018a0c0935",
+   "title": "IT Service Desk Mitarbeiter (m/w)",
+   "employer": "LANDERT Group AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Bülach",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/a046489b-4daa-4f32-9e94-eca580b7cf23/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/a046489b-4daa-4f32-9e94-eca580b7cf23/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-25T09:33:21.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-380a4cc9dc",
+   "title": "IT Software Engineer Backend WMS (m/w/d)",
+   "employer": "Planzer",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Dietikon",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/45297798-ecc4-4d08-9593-7c546bb4543a/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/45297798-ecc4-4d08-9593-7c546bb4543a/",
+     "seenAt": "2026-10-19T09:00:01.119Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/d4c478b6-c181-4ba5-bc3f-526c1bbda07f/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-06T05:16:42.000Z",
+   "firstSeen": "2026-10-09T09:00:01.274Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": "Wir suchen eine(n) IT Software Engineer Backend WMS (m/w/d) zur Verstärkung unseres Teams."
+  },
+  {
+   "id": "j-35319eef94",
+   "title": "IT Software Engineer Frontend WMS (m/w/d)",
+   "employer": "Planzer",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Dietikon",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/4b24dfeb-4571-4ff8-981b-49beb3b33b88/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/4b24dfeb-4571-4ff8-981b-49beb3b33b88/",
+     "seenAt": "2026-10-19T09:00:01.119Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/997bfed7-6e05-4721-8976-619123231980/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-06T05:16:45.000Z",
+   "firstSeen": "2026-10-09T09:00:01.274Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": "Wir suchen eine(n) IT Software Engineer Frontend WMS (m/w/d) zur Verstärkung unseres Teams."
+  },
+  {
+   "id": "j-58bca055b2",
+   "title": "IT Support & Infrastructure Specialist (a)",
+   "employer": "LHH",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/61b062e0-ee73-4daf-8ac5-e9c4695586a9/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/61b062e0-ee73-4daf-8ac5-e9c4695586a9/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-01T07:33:13.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-6200cefc88",
+   "title": "IT Support 1st und 2nd Level",
+   "employer": "Andeo AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Winterthur",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/113e5053-cbd8-46ea-a729-72c165053f91/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/113e5053-cbd8-46ea-a729-72c165053f91/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-04-01T13:03:42.000Z",
+   "firstSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-84e7bf366c",
+   "title": "IT Support und Digitalisierung",
+   "employer": "Tischlein deck dich",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Winterthur",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/dcf5a91d-2d32-4713-976d-760489293b8f/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/dcf5a91d-2d32-4713-976d-760489293b8f/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-02T11:03:16.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-d672c206be",
+   "title": "IT Supporter:in (a) 100% [Ref:2724]",
+   "employer": "Freestar-Informatik AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/b56514dc-bce0-4c50-b98e-bd1fcb7ca6ca/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/b56514dc-bce0-4c50-b98e-bd1fcb7ca6ca/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    },
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/14061092-1391-4af2-a13c-41263ee5c06b/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-25T05:00:00.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-4e5d53e2da",
+   "title": "IT Supporter:in 1st & 2nd Level (a) 80-100% [Ref:2200]",
+   "employer": "Freestar-Informatik AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/66c9e5df-5cf5-4388-94fd-255102249585/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/66c9e5df-5cf5-4388-94fd-255102249585/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-14T05:00:00.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-0811df78c0",
+   "title": "Koordinator/in Abacus ERP und KI-Transformation 60-100%",
+   "employer": "Penzel Valier AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    60,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/2a529383-7ccd-44a9-8252-659cb5b56d1a/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/2a529383-7ccd-44a9-8252-659cb5b56d1a/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-09T14:02:18.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
    "online": true,
    "tier": null,
    "score": 0,
@@ -2462,29 +3666,34 @@
    "green": [],
    "red": [],
    "assessment": null,
+   "track": "it",
    "excerpt": ""
   },
   {
-   "id": "j-9c2c055ff7",
-   "title": "Quality Assurance Associate (m/f/d)",
-   "employer": "Hays",
+   "id": "j-ad0dfbd00e",
+   "title": "Projektmanagement - IT-Support",
+   "employer": "Zürichsee-Fähre Horgen-Meilen AG",
    "employerId": null,
    "newEmployer": true,
-   "place": "Solothurn",
-   "percent": null,
+   "track": "it",
+   "place": "Horgen",
+   "percent": [
+    60,
+    100
+   ],
    "lang": "de",
-   "url": "https://ch.talent.com/view?id=638681314409844472",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/c5798716-d0a4-4cf1-9f7a-a85dcca5a7e3/",
    "original": false,
    "sources": [
     {
-     "kind": "manual",
-     "url": "https://ch.talent.com/view?id=638681314409844472",
-     "seenAt": "2026-12-06T10:23:21.820Z"
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/c5798716-d0a4-4cf1-9f7a-a85dcca5a7e3/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
     }
    ],
-   "postedAt": null,
-   "firstSeen": "2026-12-06T10:23:21.820Z",
-   "lastSeen": "2026-12-06T10:23:21.820Z",
+   "postedAt": "2026-12-02T14:42:57.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
    "online": true,
    "tier": null,
    "score": 0,
@@ -2524,6 +3733,7 @@
    "green": [],
    "red": [],
    "assessment": null,
+   "track": "it",
    "excerpt": ""
   },
   {
@@ -2547,6 +3757,79 @@
    "postedAt": null,
    "firstSeen": "2026-12-06T10:23:21.820Z",
    "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "track": "it",
+   "excerpt": ""
+  },
+  {
+   "id": "j-9e809df9eb",
+   "title": "Software Engineer",
+   "employer": "Intonate",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": null,
+   "lang": "en",
+   "url": "https://swissdevjobs.ch/jobs/Intonate-Software-Engineer",
+   "original": false,
+   "sources": [
+    {
+     "kind": "swissdevjobs",
+     "url": "https://swissdevjobs.ch/jobs/Intonate-Software-Engineer",
+     "seenAt": "2026-12-09T09:56:43.330Z"
+    }
+   ],
+   "postedAt": "2025-11-13T23:00:00.000Z",
+   "firstSeen": "2026-09-28T12:27:53.283Z",
+   "lastSeen": "2026-12-09T09:56:43.330Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [
+    "java",
+    "azure"
+   ],
+   "green": [],
+   "red": [
+    "asks 2 years of experience"
+   ],
+   "assessment": null,
+   "excerpt": "Salary: CHF 70'000 - 90'000 per year\n\nRequirements:\n- •⁠ ⁠Bachelor’s degree in Computer Science, related technical field, or equivalent practical experience.\n- •⁠ ⁠2+ year of experience with software development in one or more programming languages (e.g., Python, C, C++, Java, JavaScript).\n- •⁠ ⁠Demonstrated software engineer experience via an internship, work experience, coding competitions, or widely used contributions in open source repositories (e.g. GitHub.)\n- •⁠ ⁠Interpersonal experience: cross-group and cross-functional collaboration.\n- •⁠ ⁠⁠EU/EFTA citizen or Swiss Work Permit.\n-\n\nResponsibilities:\n- •⁠ ⁠Full stack web/mobile application development with a variety of coding languages.\n- •⁠ ⁠Complete medium to large features (each with multiple tasks) independently with limited guidance.\n- •⁠ ⁠Work closely with operations and infrastructure to build and scale back-end services.\n- •⁠ ⁠Proactively identify and drive changes as needed for assigned codebase and product area.\n-\n\nTechnologies:\n- API\n- AWS\n- Azure\n- Cloud\n- GitHub\n- Java\n- JavaScript\n- Mobile\n- Python\n- Web\n- Android\n- iOS\n\nMore:\n\nIntonate is a technology startup based in Zürich and aims to reduce the administrative burdens in Europe’s healthcare systems. Our first product revolutionizes the way doctors document their work by generating medical reports in real-time directly from doctor-patient consultations. We are currently in the process of rolling out our solution to multiple EHR systems to reach doctors a"
+  },
+  {
+   "id": "j-a4a6eb991e",
+   "title": "Software Engineer",
+   "employer": "Defensia Security AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zurich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/f96ec3c4-ff64-4558-934f-7c9fd4fcb5b9/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/f96ec3c4-ff64-4558-934f-7c9fd4fcb5b9/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-25T10:41:11.000Z",
+   "firstSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
    "online": true,
    "tier": null,
    "score": 0,
@@ -2586,6 +3869,184 @@
    "green": [],
    "red": [],
    "assessment": null,
+   "track": "it",
+   "excerpt": ""
+  },
+  {
+   "id": "j-90942ea0fd",
+   "title": "Software Engineer - Technical Support (m/f/d) 80% - 100%",
+   "employer": "LEGIC Identsystems AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Wetzikon",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/e198d03b-7b3d-4688-8082-17a61091b5a0/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/e198d03b-7b3d-4688-8082-17a61091b5a0/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-11-28T12:03:28.000Z",
+   "firstSeen": "2026-12-05T16:45:29.702Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-7aa1b42efd",
+   "title": "Software Engineer - Trading Systems (Rust / C++)",
+   "employer": "Academic Work Switzerland SA",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/aca1c80d-de8a-414d-baa5-4686457de0bf/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/aca1c80d-de8a-414d-baa5-4686457de0bf/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-08T16:33:20.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-f2522ed5fe",
+   "title": "Software Engineer (m/f) - 100%",
+   "employer": "AutoForm Development GmbH",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    100,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/e602ec15-aea6-4aba-adb1-322fb2f0e231/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/e602ec15-aea6-4aba-adb1-322fb2f0e231/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-08T09:34:13.000Z",
+   "firstSeen": "2026-12-09T09:34:22.230Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "excerpt": ""
+  },
+  {
+   "id": "j-d503f9edfc",
+   "title": "Software Entwickler*in",
+   "employer": "Stadt Zürich – Organisation und Informatik",
+   "employerId": null,
+   "newEmployer": true,
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "en",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/71a419c2-ec48-419f-9b9f-a3c694e56eaa/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/71a419c2-ec48-419f-9b9f-a3c694e56eaa/",
+     "seenAt": "2026-12-07T09:10:35.685Z"
+    }
+   ],
+   "postedAt": "2026-11-23T04:03:15.000Z",
+   "firstSeen": "2026-12-07T09:10:35.685Z",
+   "lastSeen": "2026-12-07T09:10:35.685Z",
+   "online": false,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "track": "it",
+   "excerpt": ""
+  },
+  {
+   "id": "j-3be60b4792",
+   "title": "Solution Engineer Application Manager POS",
+   "employer": "Denner AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Zürich",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/2905e696-16cf-4090-9cb7-d4b47e0cf4a8/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/2905e696-16cf-4090-9cb7-d4b47e0cf4a8/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-03T15:33:15.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [
+    "check the advert: open to an EFZ and a first job?"
+   ],
+   "assessment": null,
    "excerpt": ""
   },
   {
@@ -2609,6 +4070,42 @@
    "postedAt": null,
    "firstSeen": "2026-12-06T10:23:21.820Z",
    "lastSeen": "2026-12-06T10:23:21.820Z",
+   "online": true,
+   "tier": null,
+   "score": 0,
+   "junior": false,
+   "stack": [],
+   "green": [],
+   "red": [],
+   "assessment": null,
+   "track": "it",
+   "excerpt": ""
+  },
+  {
+   "id": "j-0cb7f621d0",
+   "title": "Verantwortliche/r Digitale Transformation, ERP und KI 80-100 %",
+   "employer": "Piya AG",
+   "employerId": null,
+   "newEmployer": true,
+   "track": "it",
+   "place": "Winterthur",
+   "percent": [
+    80,
+    100
+   ],
+   "lang": "de",
+   "url": "https://www.jobs.ch/de/stellenangebote/detail/290783f0-71d1-42df-89ed-9975cd5ef3b9/",
+   "original": false,
+   "sources": [
+    {
+     "kind": "jobsch",
+     "url": "https://www.jobs.ch/de/stellenangebote/detail/290783f0-71d1-42df-89ed-9975cd5ef3b9/",
+     "seenAt": "2026-12-10T09:15:08.102Z"
+    }
+   ],
+   "postedAt": "2026-12-09T14:30:31.000Z",
+   "firstSeen": "2026-12-10T09:15:08.102Z",
+   "lastSeen": "2026-12-10T09:15:08.102Z",
    "online": true,
    "tier": null,
    "score": 0,

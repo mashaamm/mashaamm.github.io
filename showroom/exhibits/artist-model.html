@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The artist's own machine · AI Showroom</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%231d1f24%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2720%27 text-anchor=%27middle%27 fill=%27%23ffc21a%27%3E★%3C/text%3E%3C/svg%3E" />
+<meta name="description" content="In December 2026 Emily Xie wove small AI images by hand into a collage shown at Art Basel Miami Beach." />
+<style>/* Shared with the exhibit pages: scripts/pages.ts inlines the .x-* rules. */
+:root {
+  --ink: #1d1f24;
+  --soft: #5a5f6b;
+  --line: #e6e3dc;
+  --paper: #ffffff;
+  --accent: #2f6bff;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #f3f1ec; }
+#app canvas { display: block; cursor: grab; touch-action: none; }
+#app canvas:active { cursor: grabbing; }
+button { font: inherit; cursor: pointer; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #2f6bff; outline-offset: 2px; }
+
+/* intro */
+#intro { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(243, 241, 236, 0.72); backdrop-filter: blur(6px); transition: opacity .5s; z-index: 20; }
+#intro.gone { opacity: 0; pointer-events: none; }
+#intro .card { background: var(--paper); border-radius: 20px; padding: 36px 40px; max-width: 440px; box-shadow: 0 20px 60px rgba(30, 30, 40, .12); }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--soft); margin: 0 0 6px; font-weight: 600; }
+#intro h1 { font-size: 40px; margin: 0 0 12px; letter-spacing: -0.02em; }
+#intro p { line-height: 1.55; color: var(--soft); margin: 0 0 16px; }
+.how { list-style: none; padding: 0; margin: 0 0 22px; display: grid; gap: 6px; color: var(--soft); font-size: 14px; }
+.how b { color: var(--ink); }
+#enter { background: var(--ink); color: #fff; border: 0; border-radius: 999px; padding: 12px 26px; font-weight: 600; font-size: 16px; }
+#enter:hover { background: #000; }
+
+/* panel */
+#panel { position: fixed; top: 16px; right: 16px; bottom: 16px; width: min(420px, calc(100vw - 32px)); background: var(--paper); border-radius: 18px; box-shadow: 0 18px 50px rgba(30, 30, 40, .16); display: flex; flex-direction: column; transform: translateX(calc(100% + 24px)); transition: transform .35s ease; z-index: 10; border-top: 6px solid var(--accent); }
+#panel.open { transform: none; }
+#panel header { display: grid; grid-template-columns: auto 1fr auto auto; gap: 10px; align-items: center; padding: 16px 18px 12px; border-bottom: 1px solid var(--line); }
+#panel-num { font-weight: 800; font-size: 14px; }
+#panel h2 { margin: 0; font-size: 20px; letter-spacing: -0.01em; }
+#star { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 12px; font-size: 14px; font-weight: 600; }
+#star.on { background: #fff4d1; border-color: #ffc21a; }
+#close { border: 0; background: transparent; font-size: 18px; width: 32px; height: 32px; border-radius: 8px; color: var(--soft); }
+#close:hover { background: #f1efe9; }
+#panel-body { overflow-y: auto; padding: 4px 18px 20px; }
+
+/* exhibit body (panel and full page) */
+.lede { font-size: 17px; line-height: 1.5; font-weight: 600; margin: 14px 0 6px; }
+.kind { color: var(--soft); margin: 0 0 6px; font-size: 14px; }
+#panel-body h3, .page h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: var(--soft); margin: 20px 0 8px; }
+.steps { margin: 0; padding-left: 20px; line-height: 1.55; font-size: 15px; }
+.cases { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.case { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.case-title { font-weight: 600; line-height: 1.35; }
+.case-meta { color: var(--soft); font-size: 13px; margin: 3px 0 8px; }
+.real { display: inline-block; font-size: 13px; font-weight: 600; text-decoration: none; background: var(--accent); color: #fff; border-radius: 999px; padding: 5px 12px; }
+.real:hover { filter: brightness(1.1); }
+.tools { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tool { display: inline-flex; gap: 8px; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: 4px 6px 4px 12px; font-size: 14px; }
+.cost { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; border-radius: 999px; padding: 3px 8px; }
+.cost-free { background: #dff5e3; color: #1e6b2d; }
+.cost-cheap { background: #fff1c9; color: #7a5600; }
+.cost-paid { background: #fde0e4; color: #9b1c30; }
+.cost-key { font-size: 12px; color: var(--soft); margin: 8px 0 0; }
+.res { padding-left: 18px; margin: 0; line-height: 1.8; font-size: 15px; }
+.full { display: block; margin-top: 22px; text-align: center; border: 1px solid var(--ink); border-radius: 999px; padding: 10px; text-decoration: none; font-weight: 600; }
+.full:hover { background: var(--ink); color: #fff; }
+
+/* favourites */
+#favs { position: fixed; top: 16px; left: 16px; z-index: 9; }
+#fav-chip { background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font-weight: 600; box-shadow: 0 6px 18px rgba(30, 30, 40, .08); }
+#fav-chip.has { border-color: #ffc21a; background: #fff8e1; }
+#fav-list { display: none; list-style: none; margin: 8px 0 0; padding: 8px; background: var(--paper); border-radius: 12px; box-shadow: 0 10px 30px rgba(30, 30, 40, .12); min-width: 240px; }
+#favs.open #fav-list { display: block; }
+#fav-list li { padding: 6px 8px; }
+#fav-list .empty { color: var(--soft); font-size: 14px; }
+
+#help { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); background: rgba(29, 31, 36, .78); color: #fff; font-size: 13px; padding: 8px 14px; border-radius: 999px; pointer-events: none; z-index: 5; }
+#tip { position: fixed; left: 0; top: 0; pointer-events: none; background: var(--ink); color: #fff; font-size: 13px; font-weight: 600; padding: 5px 10px; border-radius: 8px; opacity: 0; transition: opacity .15s; z-index: 6; }
+
+@media (max-width: 700px) {
+  #panel { top: auto; height: 62vh; width: auto; left: 8px; right: 8px; bottom: 8px; transform: translateY(calc(100% + 24px)); }
+  #help { display: none; }
+}
+
+html, body { overflow: auto; height: auto; }
+body { background: #f3f1ec; }
+.page { max-width: 680px; margin: 0 auto; padding: 28px 20px 60px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; }
+.back { text-decoration: none; font-weight: 600; }
+.sheet { background: #fff; border-radius: 20px; padding: 26px 28px 30px; border-top: 6px solid var(--accent); box-shadow: 0 14px 40px rgba(30,30,40,.08); }
+.num { font-weight: 800; color: var(--accent); margin: 0; }
+.page h1 { font-size: 34px; margin: 4px 0 0; letter-spacing: -0.02em; }
+#star { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 8px 14px; font-weight: 600; }
+#star.on { background: #fff4d1; border-color: #ffc21a; }
+.nav { display: flex; justify-content: space-between; margin-top: 20px; font-weight: 600; }
+.nav a { text-decoration: none; }
+</style>
+</head>
+<body style="--accent:#d64fd6">
+<main class="page">
+  <div class="top">
+    <a class="back" href="../index.html">← Back to the gallery</a>
+    <button id="star" type="button" aria-pressed="false">☆ Save</button>
+  </div>
+  <article class="sheet">
+    <p class="num">07 · art</p>
+    <h1>The artist's own machine</h1>
+    
+    <p class="lede">In December 2026 Emily Xie wove small AI images by hand into a collage shown at Art Basel Miami Beach.</p>
+    <p class="kind">Artists using AI as one stage of a hand-made process</p>
+    <h3>How it is done</h3>
+    <ol class="steps"><li>Collect your own past work or sketches</li><li>Generate or train on it to get raw material</li><li>Choose, cut and rework by hand</li><li>Show the process, not just the result</li></ol>
+    <h3>Three real examples</h3>
+    <ul class="cases">
+    <li class="case">
+      <div class="case-title">AI images woven by hand into collage at Art Basel Miami Beach</div>
+      <div class="case-meta">Emily Xie · Dec 2026</div>
+      <a class="real" href="https://www.malaymail.com/news/life/2026/12/04/a-deeply-human-process-contemporary-art-explores-and-questions-ai-at-art-basel-fair/245945" target="_blank" rel="noopener">See the real thing ↗</a>
+    </li>
+    <li class="case">
+      <div class="case-title">A model trained on his own paintings, shown in Venice</div>
+      <div class="case-meta">David Salle, with engineer Grant Davis · May 2026</div>
+      <a class="real" href="https://www.finestresullarte.info/en/contemporary-art/david-salle-on-display-in-venice-i-train-artificial-intelligence-on-my-visual-archive" target="_blank" rel="noopener">See the real thing ↗</a>
+    </li>
+    <li class="case">
+      <div class="case-title">Photos, sketches and AI combined at Miami Art Week</div>
+      <div class="case-meta">Ming Shiu (Genesis Kai) · Dec 2026</div>
+      <a class="real" href="https://www.wlrn.org/arts-culture/2026-12-08/miami-art-week-doubled-down-on-ai-but-artists-have-mixed-feelings" target="_blank" rel="noopener">See the real thing ↗</a>
+    </li></ul>
+    <h3>Tools and what they cost</h3>
+    <ul class="tools"><li class="tool"><span>ComfyUI</span><span class="cost cost-free" title="Free">free</span></li><li class="tool"><span>Runway</span><span class="cost cost-cheap" title="Under $25 a month, or under $250 once">cheap</span></li><li class="tool"><span>Krea</span><span class="cost cost-cheap" title="Under $25 a month, or under $250 once">cheap</span></li></ul>
+    <p class="cost-key">free: no charge · cheap: under $25 a month or $250 once · paid: more than that</p>
+    <h3>Start learning</h3>
+    <ul class="res"><li><a href="https://comfy.org/" target="_blank" rel="noopener">ComfyUI ↗</a></li><li><a href="https://runwayml.com/" target="_blank" rel="noopener">Runway ↗</a></li><li><a href="https://www.krea.ai/" target="_blank" rel="noopener">Krea ↗</a></li></ul>
+    
+  </article>
+  <nav class="nav">
+    <span><a href="robot-teach.html">← Teach a robot by showing it</a></span>
+    <span><a href="family-access.html">Built for someone we love →</a></span>
+  </nav>
+</main>
+<script>
+(() => {
+  const KEY = 'ai-showroom-favourites', id = "artist-model"
+  const b = document.getElementById('star')
+  const get = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]') } catch { return [] } }
+  const sync = () => { const on = get().includes(id); b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '★ Saved' : '☆ Save' }
+  b.addEventListener('click', () => { const f = new Set(get()); f.has(id) ? f.delete(id) : f.add(id); localStorage.setItem(KEY, JSON.stringify([...f])); sync() })
+  sync()
+})()
+</script>
+</body>
+</html>
